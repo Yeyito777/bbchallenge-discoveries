@@ -1,0 +1,91 @@
+N=75 ok ref=30d7e97bcf5716a4
+N=4097 ok ref=d4f1abaab9831f38
+N=100003 ok ref=7e680f670fe92cb5
+N=3333333 ok ref=4f335a3684d0dc4d
+N=25000001 ok ref=d4c3db75fb746f16
+70 checks, 0 failures
+[v1 -p 16384 (v1 default)] N=1073741824 bits=628098706 mod4=0 time=15.940 maxrss_mb=4128.8
+[v1 -p 16384 (v1 default)] N=1073741824 bits=628098706 mod4=0 time=15.878 maxrss_mb=4130.3
+[v1 -p 16384 (v1 default)] N=1073741824 bits=628098706 mod4=0 time=16.062 maxrss_mb=4130.4
+[v1 -p 1024 (v1 best)] N=1073741824 bits=628098706 mod4=0 time=9.874 maxrss_mb=4133.0
+[v1 -p 1024 (v1 best)] N=1073741824 bits=628098706 mod4=0 time=10.057 maxrss_mb=4132.0
+[v1 -p 1024 (v1 best)] N=1073741824 bits=628098706 mod4=0 time=10.061 maxrss_mb=4131.3
+[v2 all on] N=1073741824 bits=628098706 mod4=0 time=3.028 maxrss_mb=1905.0
+[v2 all on] N=1073741824 bits=628098706 mod4=0 time=2.985 maxrss_mb=1944.8
+[v2 all on] N=1073741824 bits=628098706 mod4=0 time=2.989 maxrss_mb=1900.0
+[v2 - cached transforms] N=1073741824 bits=628098706 mod4=0 time=3.182 maxrss_mb=2293.9
+[v2 - cached transforms] N=1073741824 bits=628098706 mod4=0 time=3.185 maxrss_mb=2376.3
+[v2 - cached transforms] N=1073741824 bits=628098706 mod4=0 time=3.182 maxrss_mb=2273.0
+[v2 - background powers] N=1073741824 bits=628098706 mod4=0 time=3.951 maxrss_mb=1901.7
+[v2 - background powers] N=1073741824 bits=628098706 mod4=0 time=3.993 maxrss_mb=1904.5
+[v2 - background powers] N=1073741824 bits=628098706 mod4=0 time=3.975 maxrss_mb=1902.0
+[v2 - needed-only powers] N=1073741824 bits=628098706 mod4=0 time=4.649 maxrss_mb=5706.3
+[v2 - needed-only powers] N=1073741824 bits=628098706 mod4=0 time=4.694 maxrss_mb=5709.7
+[v2 - needed-only powers] N=1073741824 bits=628098706 mod4=0 time=4.757 maxrss_mb=5699.9
+[v2 - spinning workers] N=1073741824 bits=628098706 mod4=0 time=3.121 maxrss_mb=1897.1
+[v2 - spinning workers] N=1073741824 bits=628098706 mod4=0 time=3.155 maxrss_mb=1968.3
+[v2 - spinning workers] N=1073741824 bits=628098706 mod4=0 time=3.172 maxrss_mb=1902.6
+[v2 - pinning] N=1073741824 bits=628098706 mod4=0 time=3.727 maxrss_mb=1896.3
+[v2 - pinning] N=1073741824 bits=628098706 mod4=0 time=3.794 maxrss_mb=1894.8
+[v2 - pinning] N=1073741824 bits=628098706 mod4=0 time=3.841 maxrss_mb=1904.8
+[v2 - per-depth fft threads] N=1073741824 bits=628098706 mod4=0 time=4.193 maxrss_mb=1899.4
+[v2 - per-depth fft threads] N=1073741824 bits=628098706 mod4=0 time=4.125 maxrss_mb=1896.3
+[v2 - per-depth fft threads] N=1073741824 bits=628098706 mod4=0 time=4.158 maxrss_mb=1896.3
+[v2 - parallel adds] N=1073741824 bits=628098706 mod4=0 time=3.006 maxrss_mb=1922.8
+[v2 - parallel adds] N=1073741824 bits=628098706 mod4=0 time=3.065 maxrss_mb=1966.1
+[v2 - parallel adds] N=1073741824 bits=628098706 mod4=0 time=3.021 maxrss_mb=1902.3
+[v2 - timers off at small K] N=1073741824 bits=628098706 mod4=0 time=3.085 maxrss_mb=1903.6
+[v2 - timers off at small K] N=1073741824 bits=628098706 mod4=0 time=3.032 maxrss_mb=1973.5
+[v2 - timers off at small K] N=1073741824 bits=628098706 mod4=0 time=3.072 maxrss_mb=1965.7
+[v2 - workers at small depths (PARK 16384)] N=1073741824 bits=628098706 mod4=0 time=13.715 maxrss_mb=1906.6
+[v2 - workers at small depths (PARK 16384)] N=1073741824 bits=628098706 mod4=0 time=13.602 maxrss_mb=1906.7
+[v2 - workers at small depths (PARK 16384)] N=1073741824 bits=628098706 mod4=0 time=13.583 maxrss_mb=1903.7
+[v2 - everything (~v1)] N=1073741824 bits=628098706 mod4=0 time=15.927 maxrss_mb=2552.7
+[v2 - everything (~v1)] N=1073741824 bits=628098706 mod4=0 time=15.872 maxrss_mb=2538.1
+[v2 - everything (~v1)] N=1073741824 bits=628098706 mod4=0 time=15.841 maxrss_mb=2578.4
+[E=30 split 1 0] N=1073741824 bits=628098706 mod4=0 time=3.025 maxrss_mb=1951.0
+[E=30 split 1 0] N=1073741824 bits=628098706 mod4=0 time=3.022 maxrss_mb=1970.7
+[E=30 split 1 0] N=1073741824 bits=628098706 mod4=0 time=2.983 maxrss_mb=1965.8
+[E=30 split 128 2048] N=1073741824 bits=628098706 mod4=0 time=2.928 maxrss_mb=1966.9
+[E=30 split 128 2048] N=1073741824 bits=628098706 mod4=0 time=2.932 maxrss_mb=1907.7
+[E=30 split 128 2048] N=1073741824 bits=628098706 mod4=0 time=2.935 maxrss_mb=1908.4
+[E=30 split 256 1024] N=1073741824 bits=628098706 mod4=0 time=2.916 maxrss_mb=1902.0
+[E=30 split 256 1024] N=1073741824 bits=628098706 mod4=0 time=2.857 maxrss_mb=1901.6
+[E=30 split 256 1024] N=1073741824 bits=628098706 mod4=0 time=2.862 maxrss_mb=1898.5
+[E=30 split 64 4096] N=1073741824 bits=628098706 mod4=0 time=3.105 maxrss_mb=1902.6
+[E=30 split 64 4096] N=1073741824 bits=628098706 mod4=0 time=3.061 maxrss_mb=1947.3
+[E=30 split 64 4096] N=1073741824 bits=628098706 mod4=0 time=3.122 maxrss_mb=1900.7
+[E=30 split 128 8192] N=1073741824 bits=628098706 mod4=0 time=2.910 maxrss_mb=1927.6
+[E=30 split 128 8192] N=1073741824 bits=628098706 mod4=0 time=2.914 maxrss_mb=1948.2
+[E=30 split 128 8192] N=1073741824 bits=628098706 mod4=0 time=2.926 maxrss_mb=1904.1
+[E=32 split 1 0] N=4294967296 bits=2512394814 mod4=1 time=12.678 maxrss_mb=6849.8
+[E=32 split 1 0] N=4294967296 bits=2512394814 mod4=1 time=12.310 maxrss_mb=6726.1
+[E=32 split 1 0] N=4294967296 bits=2512394814 mod4=1 time=12.451 maxrss_mb=6722.8
+[E=32 split 128 2048] N=4294967296 bits=2512394814 mod4=1 time=12.197 maxrss_mb=6720.8
+[E=32 split 128 2048] N=4294967296 bits=2512394814 mod4=1 time=12.680 maxrss_mb=6593.9
+[E=32 split 128 2048] N=4294967296 bits=2512394814 mod4=1 time=12.523 maxrss_mb=6648.7
+[E=32 split 256 1024] N=4294967296 bits=2512394814 mod4=1 time=11.864 maxrss_mb=6609.2
+[E=32 split 256 1024] N=4294967296 bits=2512394814 mod4=1 time=12.079 maxrss_mb=6641.5
+[E=32 split 256 1024] N=4294967296 bits=2512394814 mod4=1 time=11.877 maxrss_mb=6718.1
+[E=32 split 64 4096] N=4294967296 bits=2512394814 mod4=1 time=12.642 maxrss_mb=6720.8
+[E=32 split 64 4096] N=4294967296 bits=2512394814 mod4=1 time=12.873 maxrss_mb=6607.6
+[E=32 split 64 4096] N=4294967296 bits=2512394814 mod4=1 time=13.227 maxrss_mb=6691.4
+[E=32 split 128 8192] N=4294967296 bits=2512394814 mod4=1 time=12.284 maxrss_mb=6600.5
+[E=32 split 128 8192] N=4294967296 bits=2512394814 mod4=1 time=12.972 maxrss_mb=6735.0
+[E=32 split 128 8192] N=4294967296 bits=2512394814 mod4=1 time=12.088 maxrss_mb=6599.7
+[E=34 split 1 0] N=17179869184 bits=10049579244 mod4=1 time=51.670 maxrss_mb=27618.1
+[E=34 split 1 0] N=17179869184 bits=10049579244 mod4=1 time=52.198 maxrss_mb=26645.4
+[E=34 split 1 0] N=17179869184 bits=10049579244 mod4=1 time=51.550 maxrss_mb=26852.1
+[E=34 split 128 2048] N=17179869184 bits=10049579244 mod4=1 time=49.385 maxrss_mb=26699.5
+[E=34 split 128 2048] N=17179869184 bits=10049579244 mod4=1 time=52.494 maxrss_mb=26702.3
+[E=34 split 128 2048] N=17179869184 bits=10049579244 mod4=1 time=51.685 maxrss_mb=26977.0
+[E=34 split 256 1024] N=17179869184 bits=10049579244 mod4=1 time=50.495 maxrss_mb=26704.7
+[E=34 split 256 1024] N=17179869184 bits=10049579244 mod4=1 time=49.433 maxrss_mb=26693.9
+[E=34 split 256 1024] N=17179869184 bits=10049579244 mod4=1 time=50.334 maxrss_mb=26701.5
+[E=34 split 64 4096] N=17179869184 bits=10049579244 mod4=1 time=55.256 maxrss_mb=26704.7
+[E=34 split 64 4096] N=17179869184 bits=10049579244 mod4=1 time=54.115 maxrss_mb=26711.0
+[E=34 split 64 4096] N=17179869184 bits=10049579244 mod4=1 time=53.347 maxrss_mb=26390.6
+[E=34 split 128 8192] N=17179869184 bits=10049579244 mod4=1 time=50.879 maxrss_mb=26649.2
+[E=34 split 128 8192] N=17179869184 bits=10049579244 mod4=1 time=51.048 maxrss_mb=26528.7
+[E=34 split 128 8192] N=17179869184 bits=10049579244 mod4=1 time=50.814 maxrss_mb=27726.9
+DONE

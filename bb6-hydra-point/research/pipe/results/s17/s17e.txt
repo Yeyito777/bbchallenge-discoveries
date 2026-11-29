@@ -1,0 +1,11 @@
+pipetest S=26 c=16 mode=1 local0=1 kmax=256: 3000 cases (n <= c 647, short 626, long 1030, at capacity 697), 7405 nodes, 300 also vs plain iteration, 0 chains cut, 0 failures (2.1 s)
+== pipebench_stats
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=0 pf=0 K=256 n=256: 11.865 us/node, 0.724 ns/step, 0.742 us/block; leaf 0.532 us/block, stage product 17x26 0.309 us, short product 0.088 us
+  wall 8.001 s, processor 208.029 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 93.811 s, spinning in nodes 80.281 s, between nodes 25.548 s, napping 0.000 s; core-ns per step (S threads) 18.83, (processor) 18.83
+  stage 0: busy 89.7% (leaf 73.2%), waiting 10.3%; per block busy 0.664 us, leaf 0.542 us, wait 0.077 us
+  stage busy%: 1:60 2:62 3:65 4:65 5:64 6:65 7:67 8:66 9:67 10:67 11:69 12:70 13:72 14:70 15:69 16:65 17:60 18:51 19:45 20:39 21:30 22:22 23:17 24:9 25:1
+== pipebench_rec
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=0 pf=0 K=256 n=256: 11.027 us/node, 0.673 ns/step, 0.689 us/block; leaf 0.532 us/block, stage product 17x26 0.297 us, short product 0.087 us
+  wall 8.003 s, processor 208.057 s (26.0 cores busy of 26 threads), maxrss 1.8 MB; stages 1..25: working 103.536 s, spinning in nodes 80.566 s, between nodes 15.523 s, napping 0.000 s; core-ns per step (S threads) 17.50, (processor) 17.50
+  stage 0: busy 70.9% (leaf 56.2%), waiting 29.1%; per block busy 0.488 us, leaf 0.387 us, wait 0.200 us
+  stage busy%: 1:69 2:73 3:71 4:70 5:71 6:70 7:71 8:71 9:71 10:71 11:71 12:72 13:72 14:72 15:72 16:66 17:61 18:51 19:43 20:39 21:31 22:21 23:17 24:9 25:1

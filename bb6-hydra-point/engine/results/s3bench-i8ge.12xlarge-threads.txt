@@ -1,0 +1,12 @@
+test files ready (64 x 4096 MiB) in 168 s
+N=  1 PUT         aggregate   0.12 GB/s in   37.1 s; per stream min/median/max 0.116/0.116/0.116 GB/s; 0.1 cores busy
+N=  1 GET->null   aggregate   0.10 GB/s in   43.0 s; per stream min/median/max 0.100/0.100/0.100 GB/s; 0.1 cores busy
+N=  4 PUT         aggregate   0.46 GB/s in   37.2 s; per stream min/median/max 0.116/0.116/0.116 GB/s; 0.5 cores busy
+N=  4 GET->null   aggregate   0.38 GB/s in   44.7 s; per stream min/median/max 0.096/0.100/0.100 GB/s; 0.5 cores busy
+N= 16 PUT         aggregate   1.83 GB/s in   37.5 s; per stream min/median/max 0.115/0.115/0.115 GB/s; 2.1 cores busy
+N= 16 GET->null   aggregate   1.60 GB/s in   43.0 s; per stream min/median/max 0.100/0.100/0.100 GB/s; 2.9 cores busy
+N= 32 PUT         aggregate   3.63 GB/s in   37.9 s; per stream min/median/max 0.113/0.114/0.114 GB/s; 5.0 cores busy
+N= 32 GET->null   aggregate   1.53 GB/s in   89.8 s; per stream min/median/max 0.048/0.051/0.073 GB/s; 3.6 cores busy
+N= 64 PUT         aggregate   4.39 GB/s in   62.6 s; per stream min/median/max 0.069/0.112/0.113 GB/s; 6.4 cores busy
+N= 64 GET->null   aggregate   1.30 GB/s in  211.8 s; per stream min/median/max 0.020/0.021/0.035 GB/s; 3.5 cores busy
+(killed during N=64 GET: thread pool, GIL-bound)

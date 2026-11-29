@@ -1,0 +1,64 @@
+make: 'bin/hydra_ref' is up to date.
+In file included from hydra.c:439:
+dlevel.c: In function ‘dadd’:
+dlevel.c:167:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  167 |     if (ra) *ra = sa; if (rb) *rb = sb;
+      |     ^~
+dlevel.c:167:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  167 |     if (ra) *ra = sa; if (rb) *rb = sb;
+      |                       ^~
+dlevel.c: In function ‘prod_plan’:
+dlevel.c:223:7: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  223 |       if (L2.thread_bytes > tb) tb = L2.thread_bytes; if (L2.oh_bytes > fx) fx = L2.oh_bytes;
+      |       ^~
+dlevel.c:223:55: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  223 |       if (L2.thread_bytes > tb) tb = L2.thread_bytes; if (L2.oh_bytes > fx) fx = L2.oh_bytes;
+      |                                                       ^~
+dlevel.c: In function ‘dmul’:
+dlevel.c:272:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  272 |     if (ra) *ra = rx; if (rb) *rb = ry;
+      |     ^~
+dlevel.c:272:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  272 |     if (ra) *ra = rx; if (rb) *rb = ry;
+      |                       ^~
+dlevel.c:304:3: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  304 |   if (ra) *ra = st.ra; if (rb) *rb = st.rb;
+      |   ^~
+dlevel.c:304:24: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  304 |   if (ra) *ra = st.ra; if (rb) *rb = st.rb;
+      |                        ^~
+dlevel.c: At top level:
+dlevel.c:18:37: warning: ‘DSTAT_IO’ defined but not used [-Wunused-variable]
+   18 | static double DSTAT_MUL, DSTAT_ADD, DSTAT_IO, DSTAT_ADDB, DSTAT_ADDT; static size_t DSTAT_NMUL, DSTAT_BYTES;
+      |                                     ^~~~~~~~
+dlevel.c: In function ‘main’:
+dlevel.c:425:76: warning: ‘%s’ directive output may be truncated writing up to 79 bytes into a region of size 64 [-Wformat-truncation=]
+  425 |       dnum_t *d = calloc(1, sizeof *d); snprintf(d->name, sizeof d->name, "%s", file);
+      |                                                                            ^~   ~~~~
+In file included from /usr/include/stdio.h:980,
+                 from deps/flint/include/flint/flint.h:16,
+                 from hydra.c:20:
+In function ‘snprintf’,
+    inlined from ‘man_load’ at dlevel.c:425:41,
+    inlined from ‘main’ at hydra.c:560:28:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin_snprintf’ output between 1 and 80 bytes into a destination of size 64
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+dlevel.c: In function ‘main’:
+dlevel.c:429:54: warning: ‘%s’ directive output may be truncated writing up to 79 bytes into a region of size 72 [-Wformat-truncation=]
+  429 |       snprintf(MAN[NMAN].key, sizeof MAN[NMAN].key, "%s", key); MAN[NMAN].d = d; NMAN++;
+      |                                                      ^~   ~~~
+In function ‘snprintf’,
+    inlined from ‘man_load’ at dlevel.c:429:7,
+    inlined from ‘main’ at hydra.c:560:28:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin_snprintf’ output between 1 and 80 bytes into a destination of size 72
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~

@@ -1,0 +1,12 @@
+14:16:09 s24 built
+14:16:26 s24 crttest: 138600 products, 0 mismatches
+14:16:40 s24 test.sh: 3 of 3 at 0 failures
+14:17:30 s24 teambench: 24 points, 0 mismatches
+14:17:44 s24 B256 flat range CRT: time=13.789
+14:17:58 s24 B256 flat range CRT no timers: time=13.734
+14:18:12 s24 B256 hub range CRT: time=14.457
+14:18:26 s24 B256 teams 8 flat range CRT: time=14.103
+14:18:41 s24 B512 flat range CRT: time=14.398
+14:19:01 s24 B512 flat range CRT pools on free cpus: time=19.495
+14:19:15 s24 B512 hub range CRT: time=14.502
+14:19:15 SESSION DONE

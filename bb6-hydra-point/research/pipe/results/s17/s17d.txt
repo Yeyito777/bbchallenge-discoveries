@@ -1,0 +1,10 @@
+(b)+(c)                                          0 mismatches; independent 0.427 us/block, dependent 0.430 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.478 us/block, dependent 0.483 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.432 us/block, dependent 0.436 us/block
+per pass + index recurrence (b)+(c)+rec          0 mismatches; independent 0.386 us/block, dependent 0.389 us/block
+same, next pass's rounds before the limb multiply 0 mismatches; independent 0.379 us/block, dependent 0.382 us/block
+(b)+(c)                                          0 mismatches; independent 0.427 us/block, dependent 0.430 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.475 us/block, dependent 0.481 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.432 us/block, dependent 0.436 us/block
+per pass + index recurrence (b)+(c)+rec          0 mismatches; independent 0.385 us/block, dependent 0.389 us/block
+same, next pass's rounds before the limb multiply 0 mismatches; independent 0.379 us/block, dependent 0.382 us/block

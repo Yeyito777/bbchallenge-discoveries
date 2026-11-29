@@ -1,0 +1,4 @@
+02:29:56 bootstrap done
+02:30:33 s10 test.sh: 2 of 2 at 0 failures
+02:35:51 s10 2^34: time=55.838 time=67.622 time=69.843 time=57.446 time=66.897 
+02:35:51 SESSION DONE

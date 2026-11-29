@@ -1,0 +1,8 @@
+N=100003 ok (disk depths 0; disk products per config: 0 0 0 0 0 0 0 0)
+N=1000037 ok (disk depths 2; disk products per config: 12 0 0 4 4 4 4 0)
+N=3333333 ok (disk depths 4; disk products per config: 59 0 0 27 27 27 27 11)
+N=16777216 ok (disk depths 6; disk products per config: 246 0 10 119 119 119 119 56)
+N=25000001 ok (disk depths 7; disk products per config: 508 0 28 252 252 252 252 124)
+disk products per config over all sizes: 825 0 38 402 402 402 402 191 
+50 checks, 0 failures
+test_disk exit 0

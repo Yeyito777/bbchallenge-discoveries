@@ -1,0 +1,21 @@
+== 04:58:25 E=34 in RAM
+checked RAM products: 65503 (prime 1321045163909925869)
+N=17179869184 bits=10049579244 mod4=1 time=79.071 maxrss_mb=28188.1
+  sha 07d89812fdf8ba6a3fe9d6c5ac7a5e49f44c9c13af509ab53c1a26e4cd8a048e
+== 04:59:45 E=34 disk depths for K > 4194304 limbs 
+checked RAM products: 65451 (prime 1741205113901818129)
+disk depths 6 (RAMK 4194304 limbs): 56 products 1765.4 s (371.4 GB moved), adds 67.6 s; cached 3^K transforms 4 built, 48 reused (9.3 GB); prime 1741205113901818129
+N=17179869184 bits=10049579244 mod4=1 time=893.258 maxrss_mb=10957.4
+  sha 07d89812fdf8ba6a3fe9d6c5ac7a5e49f44c9c13af509ab53c1a26e4cd8a048e
+  MATCH
+== 05:14:40 E=36 in RAM
+checked RAM products: 262107 (prime 1484713696980991849)
+N=68719476736 bits=40198316963 mod4=2 time=401.265 maxrss_mb=98047.7
+  sha 8ede2668fe3c996f2c19cfd3bf97ef61b7d3173ab4e16de6e488c47135f3f07a
+== 05:21:25 E=36 disk depths for K > 16777216 limbs 
+checked RAM products: 262055 (prime 2237344532280330799)
+disk depths 6 (RAMK 16777216 limbs): 56 products 5750.0 s (1440.6 GB moved), adds 226.9 s; cached 3^K transforms 4 built, 48 reused (38.3 GB); prime 2237344532280330799
+N=68719476736 bits=40198316963 mod4=2 time=3318.123 maxrss_mb=32235.3
+  sha 8ede2668fe3c996f2c19cfd3bf97ef61b7d3173ab4e16de6e488c47135f3f07a
+  MATCH
+DONE

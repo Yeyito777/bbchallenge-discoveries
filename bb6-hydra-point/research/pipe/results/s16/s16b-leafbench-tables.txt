@@ -1,0 +1,30 @@
+LL2_TB 10, 40 steps per pass, 26 passes
+base (ll2_A as today)                            0 mismatches; independent 0.493 us/block, dependent 0.497 us/block
+(a) scalar LDR/STR                               0 mismatches; independent 0.541 us/block, dependent 0.542 us/block
+(a) pairs aligned to the buffer                  0 mismatches; independent 0.546 us/block, dependent 0.550 us/block
+(b) no normalization, worst-case lengths         0 mismatches; independent 0.518 us/block, dependent 0.520 us/block
+(c) passes unrolled, constant shifts             0 mismatches; independent 0.483 us/block, dependent 0.485 us/block
+(b)+(c)                                          0 mismatches; independent 0.468 us/block, dependent 0.471 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.497 us/block, dependent 0.501 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.475 us/block, dependent 0.478 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.328 us/block, dependent 0.354 us/block
+LL2_TB 12, 36 steps per pass, 29 passes
+base (ll2_A as today)                            0 mismatches; independent 0.522 us/block, dependent 0.524 us/block
+(a) scalar LDR/STR                               0 mismatches; independent 0.590 us/block, dependent 0.591 us/block
+(a) pairs aligned to the buffer                  0 mismatches; independent 0.541 us/block, dependent 0.543 us/block
+(b) no normalization, worst-case lengths         0 mismatches; independent 0.499 us/block, dependent 0.502 us/block
+(c) passes unrolled, constant shifts             0 mismatches; independent 0.474 us/block, dependent 0.477 us/block
+(b)+(c)                                          0 mismatches; independent 0.433 us/block, dependent 0.436 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.539 us/block, dependent 0.542 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.441 us/block, dependent 0.444 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.259 us/block, dependent 0.272 us/block
+LL2_TB 13, 39 steps per pass, 27 passes
+base (ll2_A as today)                            0 mismatches; independent 0.478 us/block, dependent 0.488 us/block
+(a) scalar LDR/STR                               0 mismatches; independent 0.527 us/block, dependent 0.529 us/block
+(a) pairs aligned to the buffer                  0 mismatches; independent 0.488 us/block, dependent 0.495 us/block
+(b) no normalization, worst-case lengths         0 mismatches; independent 0.574 us/block, dependent 0.581 us/block
+(c) passes unrolled, constant shifts             0 mismatches; independent 0.438 us/block, dependent 0.441 us/block
+(b)+(c)                                          0 mismatches; independent 0.427 us/block, dependent 0.431 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.476 us/block, dependent 0.481 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.432 us/block, dependent 0.436 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.256 us/block, dependent 0.279 us/block

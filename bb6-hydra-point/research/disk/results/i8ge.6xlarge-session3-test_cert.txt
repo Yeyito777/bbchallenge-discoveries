@@ -1,0 +1,9 @@
+1. true runs: 32 accepted with the reference output, 0 bad
+2. injected faults: 12 caught, 0 missed (4 runs where the hook did not fire)
+  killed at 49 checkpoints
+  killed at 136 checkpoints
+  killed at 257 checkpoints
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+3. kill and resume: 3 of 3 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed
+test_cert exit 0

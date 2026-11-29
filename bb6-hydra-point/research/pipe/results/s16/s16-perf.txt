@@ -1,0 +1,42 @@
+== variant 0
+base (ll2_A as today): dependent 0.513 us/block, 1949000 blocks
+2699075689,,cycles,600316901,60.00,,
+10259150980,,instructions,600387197,60.00,,
+26919,,branch-misses,600412744,60.00,,
+864674195,,stalled-cycles-backend,400036223,39.00,,
+3631950,,stalled-cycles-frontend,400010676,39.00,,
+== variant 1
+(a) scalar LDR/STR: dependent 0.559 us/block, 1790000 blocks
+2699567128,,cycles,600625303,60.00,,
+12729553970,,instructions,600628110,60.00,,
+49070,,branch-misses,600643753,60.00,,
+848363364,,stalled-cycles-backend,400013697,39.00,,
+1688526,,stalled-cycles-frontend,399998054,39.00,,
+== variant 3
+(b) no normalization, worst-case lengths: dependent 0.537 us/block, 1861000 blocks
+2698962013,,cycles,600559248,60.00,,
+9331512878,,instructions,600422869,60.00,,
+33077,,branch-misses,600452202,60.00,,
+950860506,,stalled-cycles-backend,400061029,39.00,,
+1352927,,stalled-cycles-frontend,400031696,39.00,,
+== variant 4
+(c) passes unrolled, constant shifts: dependent 0.503 us/block, 1988000 blocks
+2698791347,,cycles,600680340,60.00,,
+9304804017,,instructions,600531148,60.00,,
+28338,,branch-misses,600552853,60.00,,
+707390964,,stalled-cycles-backend,400058386,39.00,,
+2126925,,stalled-cycles-frontend,400036681,39.00,,
+== variant 5
+(b)+(c): dependent 0.487 us/block, 2052000 blocks
+2699301329,,cycles,600471184,60.00,,
+6631093165,,instructions,600303048,60.00,,
+21002,,branch-misses,600283156,60.00,,
+1096727880,,stalled-cycles-backend,400046609,39.00,,
+1259976,,stalled-cycles-frontend,400066501,39.00,,
+== variant 7
+(a aligned)+(b)+(c): dependent 0.495 us/block, 2022000 blocks
+2700027148,,cycles,600663682,60.00,,
+6584249885,,instructions,600512654,60.00,,
+22191,,branch-misses,600488150,60.00,,
+1099502954,,stalled-cycles-backend,400054882,39.00,,
+1133480,,stalled-cycles-frontend,400079386,39.00,,

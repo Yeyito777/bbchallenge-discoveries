@@ -1,0 +1,13 @@
+08:00:45 built; 48 cores
+08:01:50 E=34 []: N=17179869184 bits=10049579244 mod4=1 time=64.887 maxrss_mb=28285.2 TIME wall 64.99 s user 2159.07 s sys 112.48 s maxrss 28964072 KB
+08:03:19 E=34 [-SM 1]: N=17179869184 bits=10049579244 mod4=1 time=88.235 maxrss_mb=43647.7 TIME wall 88.35 s user 2249.97 s sys 106.19 s maxrss 44695288 KB
+08:08:28 E=36 []: N=68719476736 bits=40198316963 mod4=2 time=309.172 maxrss_mb=107836.4 TIME wall 309.33 s user 9630.51 s sys 480.35 s maxrss 110424476 KB
+08:10:16 built; 48 cores
+08:12:15 built; 48 cores
+08:12:19 s1 and s2 runs stopped (overlap), restarting s2
+08:13:33 built; 48 cores
+08:14:37 E=34 [-SM 1]: N=17179869184 bits=10049579244 mod4=1 time=63.972 maxrss_mb=27895.2 TIME wall 64.08 s user 2163.15 s sys 80.48 s maxrss 28564680 KB
+08:15:41 E=34 []: N=17179869184 bits=10049579244 mod4=1 time=64.569 maxrss_mb=28186.6 TIME wall 64.68 s user 2156.61 s sys 113.37 s maxrss 28863084 KB
+08:16:46 E=34 [-SM 1 -SMB 2]: N=17179869184 bits=10049579244 mod4=1 time=64.345 maxrss_mb=27793.1 TIME wall 64.45 s user 2170.57 s sys 81.16 s maxrss 28460112 KB
+08:16:46 SESSION DONE
+08:16:46 built; 48 cores

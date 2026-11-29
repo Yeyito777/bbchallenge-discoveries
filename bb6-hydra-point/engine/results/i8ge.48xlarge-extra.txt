@@ -1,0 +1,14 @@
+== 03:39:10 ooc 2^32 -t 96
+an=4294967296 bn=4294967296 np=8 bits=176 l1=12 l2=20 Rout=3072 time=58.491 (p1 22.465 p2 19.307 p3 13.136 fix 3.565) store=412.32 GB io=1512.22 GB (22.0x out) 25.85 GB/s
+== 03:40:42 overlap: hydra 2^36 alone was 141.1 s; ooc 2^33 -t 96 alone measured next
+an=8589934592 bn=8589934592 np=8 bits=176 l1=12 l2=21 Rout=3072 time=111.836 (p1 43.775 p2 40.202 p3 20.813 fix 7.022) store=824.63 GB io=3024.44 GB (22.0x out) 27.04 GB/s
+== 03:43:41 overlap: both at once
+  hydra: cpus 192, cores 192, ccx 96, spinning threads 27, teams 5 of size 6, cores used 52
+  hydra: main thread: user 114.076 sys 33.408 s, voluntary cs 94739, involuntary cs 619
+  hydra: N=68719476736 bits=40198316963 mod4=2 time=158.812 maxrss_mb=106712.4
+  ooc: an=8589934592 bn=8589934592 np=8 bits=176 l1=12 l2=21 Rout=3072 time=121.310 (p1 45.749 p2 46.797 p3 21.624 fix 7.116) store=824.63 GB io=3024.44 GB (22.0x out) 24.93 GB/s
+== 03:46:53 hydra E=38
+cpus 192, cores 192, ccx 96, spinning threads 29, teams 5 of size 6, cores used 54
+main thread: user 441.467 sys 114.054 s, voluntary cs 237574, involuntary cs 1495
+N=274877906944 bits=160793267843 mod4=3 time=570.253 maxrss_mb=411584.2
+DONE

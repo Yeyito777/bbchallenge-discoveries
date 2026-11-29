@@ -1,0 +1,8 @@
+00:33:36 start, 192 cores
+00:33:56 built
+00:34:10 test.sh with -PK 512 -PC 16 -TF 1 8 -PI 1000: 272 checks, 0 failures
+00:39:06 runs done: time=38.990 time=35.551 time=35.068 time=35.168 time=139.192 
+00:39:06 SESSION DONE
+00:39:08 THP: [always] madvise never
+00:41:35 THP runs done: time=34.944 time=26.614 time=84.966 
+00:41:35 THP DONE

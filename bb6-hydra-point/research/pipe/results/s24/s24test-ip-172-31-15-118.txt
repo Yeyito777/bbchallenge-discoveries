@@ -1,0 +1,19 @@
+K=256 np 5 bits 112: 9240 products, 0 mismatches
+K=256 np 5 bits 112: 9240 products, 0 mismatches
+K=256 np 6 bits 136: 9240 products, 0 mismatches
+K=256 np 7 bits 160: 9240 products, 0 mismatches
+K=256 np 8 bits 152: 9240 products, 0 mismatches
+K=512 np 6 bits 136: 9240 products, 0 mismatches
+K=512 np 6 bits 136: 9240 products, 0 mismatches
+K=512 np 6 bits 136: 9240 products, 0 mismatches
+K=512 np 7 bits 160: 9240 products, 0 mismatches
+K=512 np 8 bits 152: 9240 products, 0 mismatches
+K=1024 np 6 bits 136: 9240 products, 0 mismatches
+K=1024 np 6 bits 136: 9240 products, 0 mismatches
+K=1024 np 6 bits 136: 9240 products, 0 mismatches
+K=1024 np 7 bits 164: 9240 products, 0 mismatches
+K=1024 np 8 bits 168: 9240 products, 0 mismatches
+138600 products, 0 mismatches
+== test.sh PIPE=-PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000 -UW 1 -TK 4096 4 -TC 1: 42 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000 -UW 1 -TK 4096 4 -TF 2 8 -TQ 1 -TC 1: 42 checks, 0 failures
+== test.sh PIPE=-PK 512 -PC 16 -TF 1 8 -PI 1000 -UW 1 -TK 4096 4 -TH 512 -s 2048 -R 0 -TQ 1 -TC 1: 42 checks, 0 failures

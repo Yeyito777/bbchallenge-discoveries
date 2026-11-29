@@ -1,0 +1,7 @@
+fusetest: 500 products, 0 bad, 0 not applicable, 425 chunk carries
+fusetest: 500 products, 0 bad, 0 not applicable, 1165 chunk carries
+fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries
+fusetest: 500 products, 0 bad, 0 not applicable, 3610 chunk carries
+== test.sh SM block with teams, -SMTS, -SMF: 272 checks, 0 failures
+[-PK 64 -PC 16 -SM 1 -SMTS 16 -T 4 -TL 64 -TH 100000 -k 64] N=67108864 bits=39256173 mod4=1 time=0.215 maxrss_mb=152.2 | cpus 48, cores 48, ccx 48, spinning threads 22, teams 10 of size 2, cores used 32 | team sums 32706, fused 0
+[-PK 64 -PC 16 -SM 1 -SMF 1 -T 4 -TL 64 -TH 100000 -k 64] N=67108864 bits=39256173 mod4=1 time=0.209 maxrss_mb=152.4 | cpus 48, cores 48, ccx 48, spinning threads 22, teams 10 of size 2, cores used 32 | team sums 0, fused 32706

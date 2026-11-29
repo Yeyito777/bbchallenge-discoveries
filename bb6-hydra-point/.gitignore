@@ -1,0 +1,31 @@
+# research worktrees and repositories of the engine: the engine that ran is ../engine/; their history is release v4
+research/engine/
+research/engine-*/
+# third-party papers (copyright) and a Python virtualenv
+research/lit/dl/
+research/formula/venv/
+# large generated data (parity dumps, constants) and build outputs
+research/formula/*.bits
+research/formula/c_dec.txt
+research/formula/c_fixed.hex
+bin/
+*.o
+*.so
+__pycache__/
+# compiled programs (build them from their .c files)
+research/formula/ceiling_bench
+research/formula/hydra_par
+research/formula/repdist
+research/formula/seqtests
+research/formula/serial
+research/formula/subword
+research/lit/bench/one_digit
+research/lit/bench/radix_bench
+research/math/hydra_trunc
+research/naive/hydra_naive
+research/opt/bench_tau
+research/opt/handoff
+research/opt/kary
+research/formula/*.raw
+# third-party repositories cloned for the hardware survey (see research/hw/ext.txt)
+research/hw/ext/

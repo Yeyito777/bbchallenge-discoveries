@@ -1,0 +1,14 @@
+== 12:26:05 2^38 in RAM
+N=274877906944 bits=160793267843 mod4=3 time=577.429 maxrss_mb=411856.3
+== 12:35:44 2^38 disk RAMK 2^28
+disk adds: 272.5 GB in 6.4 s (42.9 GB/s); background pauses 384; thread-s read a 38, read b 54, compute 47, write 41
+disk depths 4 (RAMK 268435456 limbs): 10 products 201.8 s (2631.9 GB moved), adds 6.4 s; cached 3^K transforms 2 built, 6 reused (120.3 GB); prime 1268020192307128219
+N=274877906944 bits=160793267843 mod4=3 time=591.083 maxrss_mb=221338.2
+  2^38 MATCH
+== 12:45:44 2^40 disk RAMK 2^29 (was 2952 s, adds 463 s)
+disk adds: 1944.0 GB in 44.7 s (43.5 GB/s); background pauses 1295; thread-s read a 255, read b 390, compute 333, write 292
+disk depths 5 (RAMK 536870912 limbs): 25 products 1416.5 s (16792.3 GB moved), adds 44.7 s; cached 3^K transforms 3 built, 19 reused (575.5 GB); prime 1874299801217890591
+N=1099511627776 bits=643173071360 mod4=1 time=2444.714 maxrss_mb=539637.5
+fd433b6f4370b632
+  (earlier runs: fd433b6f4370b632)
+DONE

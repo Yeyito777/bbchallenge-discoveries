@@ -1,0 +1,57 @@
+  135 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+  135 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+  158 |         if (o->fd[i] < 0) { perror(p); exit(1); }
+  189 |             if (r < 0) { fprintf(stderr, "DRIVE I/O ERROR on %s, drive %d: %s; resume from the last checkpoint (a failed drive means a new box and the off-box copy)\n", wr ? "write" : "read", f, strerror(errno)); exit(errno == ENOSPC ? 4 : 5); }
+  288 |     for (int i = 0; i < IO_NTH; i++) { pthread_t t; if (pthread_create(&t, &at, io_worker, 0)) { perror("ooc io thread"); exit(1); } pthread_detach(t); }
+d0
+d1
+THP: [always] madvise never
+24
+ls: cannot access '/home/ubuntu/engine/bin/oocbench': No such file or directory
+ls: cannot access '/home/ubuntu/engine/bin/hydra': No such file or directory
+/home/ubuntu/engine-prev/bin/oocbench
+/usr/bin/gdb
+/usr/bin/perf
+01:40:00 (1) test_disk.sh and test_cert.sh on the drives, at once
+./test_disk.sh: line 15: bin/hydra_ref: No such file or directory
+test_disk exit 127
+  killed at 0 checkpoints
+BAD resume after 250 ckpts rc=127: 
+MISSED fault before kill at 5: rc=127 
+MISSED fault before kill at 20: rc=127 
+3. kill and resume: 0 of 3 accepted with the reference low limb; faults before the kill: 0 caught, 2 missed
+test_cert exit 1
+01:40:01 (2) before (edge pages, session 2 code) and after (8x8 row transposes, fused packing, pass 3 read-ahead)
+prev t=8                       t=   93.3s wall   161.4s 2.715 s/GB  io  471.4 GB = 13.72 B/B    5.1 GB/s  cpu    587 core-s (17.1 core-s/GB)  RSS   6.0 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.739 p2 38.768 p3 27.766 fix 0.001) stores ram 0.00 disk 80.53 GB residues ok 
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+new t=8                        t=    0.0s wall   161.4s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu      0 core-s ( 0.0 core-s/GB)  RSS   6.0 GB  disk peak    0.0 GB (operands+product  68.7)    
+prev t=24                      t=   78.5s wall   146.5s 2.285 s/GB  io  471.4 GB = 13.72 B/B    6.0 GB/s  cpu    677 core-s (19.7 core-s/GB)  RSS  14.6 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.745 p2 26.743 p3 25.014 fix 0.001) stores ram 0.00 disk 80.53 GB residues ok 
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+new t=24                       t=    0.0s wall   146.5s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu      0 core-s ( 0.0 core-s/GB)  RSS  14.6 GB  disk peak    0.0 GB (operands+product  68.7)    
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+new t=24, pass-3 ring 32 deep  t=    0.0s wall   146.5s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu      0 core-s ( 0.0 core-s/GB)  RSS  14.6 GB  disk peak    0.0 GB (operands+product  68.7)    
+01:45:11 (3) 51 KB tiles (1 row) against 200 KB (4 rows), same shape otherwise
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+new t=8 G=4 (200 KB tiles)     t=    0.0s wall   146.5s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu      0 core-s ( 0.0 core-s/GB)  RSS  14.6 GB  disk peak    0.0 GB (operands+product  68.7)    
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+new t=8 G=1 (51 KB tiles)      t=    0.0s wall   146.5s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu      0 core-s ( 0.0 core-s/GB)  RSS  14.6 GB  disk peak    0.0 GB (operands+product  68.7)    
+01:45:11 (4) compute only, RAM, 2^29 x 2^29, 8 threads: before and after; profile of after
+/home/ubuntu/engine-prev/bin/oocbench: product cpu 123.6 time=15.617 (p1 3.816 p2 6.422 p3 5.303 fix 0.004) 
+bin/oocbench: 
+01:45:35 (5) OOC_IOTH=256 under gdb
+bin/oocbench: No such file or directory.
+No executable file specified.
+Use the "file" or "exec-file" command.
+No stack.
+No threads.
+01:45:35 done

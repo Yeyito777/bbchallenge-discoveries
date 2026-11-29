@@ -1,0 +1,13 @@
+04:08:03 DISK bigbox: 192 cores, 16 drives, THP [always] madvise never, code bdb0554 integration: inttests SHORT=1 (the all-on suites), int38 measu
+async t=48                           product    95.7 s  0.696 s/GB  13.72 B/B   19.7 GB/s  product cpu 3477.5 core-s = 25.30 core-s per GB of output  wall/user/sys/RSS_KB 166.07 3942.73 1020.13 39005388  (p1 21.114 p2 28.129 p3 46.444 fix 0.014) residues ok
+async t=192                          product    98.4 s  0.716 s/GB  13.72 B/B   19.2 GB/s  product cpu 6426.8 core-s = 46.76 core-s per GB of output  wall/user/sys/RSS_KB 175.21 8780.99 1524.91 116803372  (p1 20.222 p2 32.135 p3 46.054 fix 0.012) residues ok
+04:13:44 three products at once, 48 threads each
+  x3 #1 t=48                         product   198.2 s  1.442 s/GB  13.72 B/B    9.5 GB/s  product cpu 5948.6 core-s = 43.28 core-s per GB of output  wall/user/sys/RSS_KB 330.04 7655.06 1754.60 39446460  (p1 44.610 p2 61.582 p3 92.038 fix 0.015) residues ok
+  x3 #2 t=48                         product   201.2 s  1.464 s/GB  13.72 B/B    9.4 GB/s  product cpu 5411.5 core-s = 39.37 core-s per GB of output  wall/user/sys/RSS_KB 329.33 6879.08 1742.96 39483360  (p1 49.827 p2 56.234 p3 95.146 fix 0.014) residues ok
+  x3 #3 t=48                         product   197.2 s  1.435 s/GB  13.72 B/B    9.6 GB/s  product cpu 5801.0 core-s = 42.21 core-s per GB of output  wall/user/sys/RSS_KB 329.33 7629.84 1771.95 39187024  (p1 43.068 p2 61.847 p3 92.254 fix 0.015) residues ok
+04:19:14   x3 together: 330.049419884 s wall including fill and transform builds
+old code (1c03431) t=192             product    99.1 s  0.721 s/GB  19.01 B/B   26.4 GB/s  product cpu - core-s =  0.00 core-s per GB of output  wall/user/sys/RSS_KB 174.95 4551.00 849.37 113765972  (p1 26.901 p2 30.729 p3 32.099 fix 9.383) residues ok
+04:22:09 done
+04:22:10 extra: one product, 48 threads, OOC_IOTH=256 (I/O pool 16 per drive)
+async t=48 OOC_IOTH=256: residues ok product cpu 3804.5 time=234.599 (p1 53.529 p2 28.263 p3 152.791 fix 0.013) io=1885.69 GB (13.7x out) 8.04 GB/s 
+04:27:51 EXTRADONE

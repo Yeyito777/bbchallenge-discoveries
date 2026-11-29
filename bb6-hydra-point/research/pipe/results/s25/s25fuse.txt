@@ -1,0 +1,1 @@
+fusetest: 500 products, 0 bad, 0 not applicable, 4672 chunk carries; plain team products 0 bad (flat 1, range CRT 1)

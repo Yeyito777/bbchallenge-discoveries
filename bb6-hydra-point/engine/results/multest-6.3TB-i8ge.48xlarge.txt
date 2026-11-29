@@ -1,0 +1,13 @@
+== 21:48:27 1. multest 76212567702 x 710866916950
+MULTEST 76212567702 x 710866916950 limbs (0.61 + 5.69 -> 6.30 TB): 8 primes, 176 bits, l1 16 l2 23, Lt 39, 2-adic 41, headroom 10.8 bits, stores 36.83 TB, 192 threads x 4.29 GB + overhang 15.7 GB: inside the limits
+MULTEST operands written in 386.5 s
+MULTEST product in 6006.8 s = 0.954 s per GB of product (123143.4 GB moved by all products so far)
+MULTEST residues streamed in 268.1 s; primes 1941324596196986437, 1218809916500950673
+PRETEST A, B as read by the product == as written (p1)             ok
+PRETEST Z mod p1 == A B mod p1                                     ok
+PRETEST Z mod p2 == A B mod p2                                     ok
+PRETEST Z low 1024 limbs == (A mod 2^65536)(B mod 2^65536) mod 2^65536 ok
+PRETEST Z top 32 limbs == those of (A top 64 limbs)(B top 64 limbs) ok
+MULTEST PASSED (0 failures)
+multest maxrss_mb=802246.4
+DONE

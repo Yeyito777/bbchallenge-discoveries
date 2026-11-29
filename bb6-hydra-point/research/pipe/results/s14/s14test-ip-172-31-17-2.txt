@@ -1,0 +1,2 @@
+== test.sh PIPE=-PK 512 -PC 16 -PI 1000 -TF 1 8 -PH -PX: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000: 272 checks, 0 failures

@@ -1,0 +1,51 @@
+test files ready (64 x 4096 MiB) in 0 s; procs
+N=  1 PUT         aggregate   0.12 GB/s in   37.1 s; per stream min/median/max 0.116/0.116/0.116 GB/s; 0.1 cores busy
+N=  1 GET->null   aggregate   0.10 GB/s in   43.0 s; per stream min/median/max 0.100/0.100/0.100 GB/s; 0.1 cores busy
+N= 16 PUT         aggregate   1.85 GB/s in   37.1 s; per stream min/median/max 0.116/0.116/0.116 GB/s; 2.0 cores busy
+N= 16 GET->null   aggregate   1.60 GB/s in   43.0 s; per stream min/median/max 0.100/0.100/0.100 GB/s; 2.0 cores busy
+N= 32 PUT         aggregate   3.70 GB/s in   37.1 s; per stream min/median/max 0.116/0.116/0.116 GB/s; 4.1 cores busy
+N= 32 GET->null   aggregate   3.19 GB/s in   43.0 s; per stream min/median/max 0.100/0.100/0.100 GB/s; 4.3 cores busy
+N= 64 PUT         aggregate   3.24 GB/s in   84.8 s; per stream min/median/max 0.051/0.116/0.116 GB/s; 3.7 cores busy
+N= 64 GET->null   aggregate   5.08 GB/s in   54.1 s; per stream min/median/max 0.080/0.099/0.100 GB/s; 7.3 cores busy
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "bench/s3bench.py", line 33, in put
+    t = time.time(); sha, n = ST.put_stream("obj/%06d" % (i % NOBJ), cs.file_blocks(PATHS[i % len(PATHS)], 0, G), G); assert n == G
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bench/ckpt_store.py", line 80, in put_stream
+    raise IOError("upload failed: %s HTTP %d" % (key, r.status))
+OSError: upload failed: obj/000001 HTTP 503
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "bench/s3bench.py", line 87, in <module>
+    main()
+  File "bench/s3bench.py", line 77, in main
+    dt, agg, r, cores = run(n, fn, procs)
+                        ^^^^^^^^^^^^^^^^^
+  File "bench/s3bench.py", line 59, in run
+    per = list(ex.map(fn, range(n)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+OSError: upload failed: obj/000001 HTTP 503

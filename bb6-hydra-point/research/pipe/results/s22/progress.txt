@@ -1,0 +1,4 @@
+10:07:30 s22 tests: 4 of 4 at 0 failures
+10:08:12 s22 leaf: dependent 0.397 us/block dependent 0.382 us/block dependent 0.395 us/block dependent 0.380 us/block dependent 0.477 us/block dependent 0.484 us/block dependent 0.386 us/block dependent 0.390 us/block dependent 0.380 us/block dependent 0.384 us/block 
+10:08:44 s22 pipebench: 0.683 us/block; 0.689 us/block; 0.677 us/block; 0.692 us/block; 0.687 us/block; 0.686 us/block; 
+10:08:44 SESSION DONE

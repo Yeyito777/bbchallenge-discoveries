@@ -1,0 +1,3 @@
+08:59:15 s20 tests: 4 of 4 at 0 failures
+09:00:26 s20 pipebench: 0.681 us/block; 0.688 us/block; 0.714 us/block; 1.198 us/block; 0.710 us/block; 1.126 us/block; 0.682 us/block; 0.687 us/block; 0.686 us/block; 0.715 us/block; 0.859 us/block; 0.719 us/block; 0.915 us/block; 
+09:00:26 SESSION DONE

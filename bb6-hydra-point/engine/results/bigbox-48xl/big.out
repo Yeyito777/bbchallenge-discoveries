@@ -1,0 +1,17 @@
+== 03:41:52 setup
+d7
+d8
+d9
+THP: [always] madvise never
+192
+16
+/home/ubuntu/disk-engine-base/bin/oocbench
+/home/ubuntu/engine/bin/hydra
+/home/ubuntu/engine/bin/oocbench
+== 03:44:07 a. inttests (short)
+inttests exit 0
+== 03:54:46 b. int38
+int38 exit 0
+== 04:08:02 c. bigbox
+bigbox exit 0
+== 04:22:09 ALLDONE

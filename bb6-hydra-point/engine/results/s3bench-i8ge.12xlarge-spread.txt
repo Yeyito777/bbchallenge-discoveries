@@ -1,0 +1,8 @@
+test files ready (128 x 4096 MiB) in 169 s; procs
+N= 64 PUT         aggregate   7.39 GB/s in   37.2 s; per stream min/median/max 0.116/0.116/0.116 GB/s; 8.5 cores busy
+N= 64 GET->null   aggregate   4.52 GB/s in   60.8 s; per stream min/median/max 0.071/0.100/0.100 GB/s; 7.6 cores busy
+N= 96 PUT         aggregate   7.90 GB/s in   52.2 s; per stream min/median/max 0.082/0.108/0.116 GB/s; 9.2 cores busy
+N= 96 GET->null   aggregate   6.77 GB/s in   60.9 s; per stream min/median/max 0.071/0.100/0.100 GB/s; 12.2 cores busy
+N=128 PUT         aggregate   4.40 GB/s in  124.9 s; per stream min/median/max 0.034/0.087/0.116 GB/s; 5.1 cores busy
+N=128 GET->null   aggregate   8.06 GB/s in   68.2 s; per stream min/median/max 0.063/0.081/0.100 GB/s; 13.7 cores busy
+N=128 GET->drives aggregate   5.75 GB/s in   95.6 s; per stream min/median/max 0.045/0.048/0.058 GB/s; 9.0 cores busy

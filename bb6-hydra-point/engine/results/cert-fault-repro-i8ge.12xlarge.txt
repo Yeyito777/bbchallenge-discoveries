@@ -1,0 +1,7 @@
+# Reconstructed from the console output (file lost, see inttests). The disk-product fault before a kill
+# (OOC_FAULT=1 with -Q 1, kill after the first T entry + w checkpoints, resume without the fault), N = 25,000,001,
+# -M 2048 -DS 2048 -b 1 -Z 2 -C, output's low limb against the reference.
+PIPE=[] w=0: products in the manifest at the kill [Tr000010 tr000010 10711]; resume rc=3, low limb equal to the reference: 0; INTEGRITY FAILURE: certificate segment does not check (r0)
+PIPE=[] w=5: products in the manifest at the kill []; resume rc=3, low limb equal to the reference: 0; INTEGRITY FAILURE: certificate segment does not check (r0)
+PIPE=[-PK 256 -PC 16] w=0: products in the manifest at the kill [Tr000010 tr000010 10699]; resume rc=0, low limb equal to the reference: 1; certificate: OK (25000001 steps, 9 segments, 23271 leaves)
+PIPE=[-PK 256 -PC 16] w=5: products in the manifest at the kill []; resume rc=3, low limb equal to the reference: 1; INTEGRITY FAILURE: certificate segment does not check (r10)

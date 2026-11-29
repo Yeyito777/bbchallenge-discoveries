@@ -1,0 +1,3 @@
+== test.sh PIPE=-M3 3 -M3K 2048: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -M3 3 -M3K 4096: 272 checks, 0 failures
+== test.sh PIPE=-M3 2 -M3K 8192 -Z 2: 272 checks, 0 failures

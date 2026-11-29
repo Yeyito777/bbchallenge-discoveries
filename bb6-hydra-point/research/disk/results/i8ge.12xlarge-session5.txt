@@ -1,0 +1,13 @@
+# Reconstructed from the console output (file lost: a zsh glob on the remote path broke the copy before teardown).
+# i8ge.12xlarge, 48 Graviton4 cores, 4 NVMe, THP always. prev = disk 45181f4 (session-4 code), new = disk e1c-era
+# (pass 2 streams the cached transform, NEON 8x8 transposes, Garner CRT by default).
+(0) arm64 bit-exact vs flint_mpn_mul (files, O_DIRECT): 1000003 x 700001 (np 5); 300001 x 170000 at G x M = 4x1024,
+    2x512, 1x256 (np 6); 100003 x 900000 -bhat 2 -l2 8 -G 4 -M 64 -M3 512; 2000003 x 1500001 -np 5 and -np 7;
+    4194304 x 6648000 -bhat 2 (np 8); 16777216 x 26591232 -bhat 2 -mem 0.2: all "residues ok ... ok"; OOC_FAULT caught.
+(1) files, 2^31 x 2^31, cached transform, -mem 1, 8 threads (product s, s/GB, B/B, product core-s, passes):
+prev t=8                 76.4 s  2.224 s/GB  13.72 B/B  574 core-s = 16.7 core-s/GB  RSS 7.6 GB  p1 16.6 p2 34.4 p3 25.4
+new t=8 (Garner)         78.7 s  2.292       13.72      603         = 17.6           RSS 7.6     p1 17.8 p2 33.1 p3 27.9
+new t=8 fft_small CRT    75.6 s  2.199       13.72      587         = 17.1           RSS 7.6     p1 16.7 p2 32.8 p3 26.0
+new t=8 (Garner, repeat) 78.7 s  2.289       13.72      604         = 17.6           RSS 7.6     p1 17.6 p2 33.0 p3 28.1
+(2) RAM only, 2^30 x 2^30, 8 threads, product processor time:
+prev 262.7 core-s (sys 2.6), 33.4 s; new (Garner) 277.7 core-s (sys 2.9), 35.0 s; new fft_small CRT 269.4 core-s, 34.0 s; RSS 123 GB each

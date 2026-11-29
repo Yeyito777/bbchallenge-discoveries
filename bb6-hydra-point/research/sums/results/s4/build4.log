@@ -1,0 +1,153 @@
+bench/fusetest.c: In function ‘main’:
+bench/fusetest.c:41:7: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   41 |       for (int k = 0; k < ns; k++) free(sp[k]); free(Q); free(z);
+      |       ^~~
+bench/fusetest.c:41:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   41 |       for (int k = 0; k < ns; k++) free(sp[k]); free(Q); free(z);
+      |                                                 ^~~~
+In file included from hydra.c:626:
+sums.c: In function ‘sm_job’:
+sums.c:87:31: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   87 |                               if (!(cond)) fnap(&SMSEQ, _v); atomic_fetch_sub(&SMSLEEPERS, 1); } } while (0)
+      |                               ^~
+sums.c:111:5: note: in expansion of macro ‘SM_WWAIT’
+  111 |     SM_WWAIT(atomic_load_explicit(&b->done, memory_order_acquire) >= v);
+      |     ^~~~~~~~
+In file included from hydra.c:27:
+sums.c:87:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   87 |                               if (!(cond)) fnap(&SMSEQ, _v); atomic_fetch_sub(&SMSLEEPERS, 1); } } while (0)
+      |                                                              ^~~~~~~~~~~~~~~~
+sums.c:111:5: note: in expansion of macro ‘SM_WWAIT’
+  111 |     SM_WWAIT(atomic_load_explicit(&b->done, memory_order_acquire) >= v);
+      |     ^~~~~~~~
+sums.c:87:31: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   87 |                               if (!(cond)) fnap(&SMSEQ, _v); atomic_fetch_sub(&SMSLEEPERS, 1); } } while (0)
+      |                               ^~
+sums.c:126:5: note: in expansion of macro ‘SM_WWAIT’
+  126 |     SM_WWAIT(atomic_load_explicit(&ob->rd[(j->over - 1) % SM_RDV], memory_order_acquire) == 0);
+      |     ^~~~~~~~
+sums.c:87:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   87 |                               if (!(cond)) fnap(&SMSEQ, _v); atomic_fetch_sub(&SMSLEEPERS, 1); } } while (0)
+      |                                                              ^~~~~~~~~~~~~~~~
+sums.c:126:5: note: in expansion of macro ‘SM_WWAIT’
+  126 |     SM_WWAIT(atomic_load_explicit(&ob->rd[(j->over - 1) % SM_RDV], memory_order_acquire) == 0);
+      |     ^~~~~~~~
+sums.c:87:31: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   87 |                               if (!(cond)) fnap(&SMSEQ, _v); atomic_fetch_sub(&SMSLEEPERS, 1); } } while (0)
+      |                               ^~
+sums.c:165:3: note: in expansion of macro ‘SM_WWAIT’
+  165 |   SM_WWAIT(atomic_load_explicit(&ob->rd[(j->over - 1) % SM_RDV], memory_order_acquire) == 0);
+      |   ^~~~~~~~
+sums.c:87:62: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   87 |                               if (!(cond)) fnap(&SMSEQ, _v); atomic_fetch_sub(&SMSLEEPERS, 1); } } while (0)
+      |                                                              ^~~~~~~~~~~~~~~~
+sums.c:165:3: note: in expansion of macro ‘SM_WWAIT’
+  165 |   SM_WWAIT(atomic_load_explicit(&ob->rd[(j->over - 1) % SM_RDV], memory_order_acquire) == 0);
+      |   ^~~~~~~~
+sums.c: In function ‘sm_watchdog’:
+sums.c:206:7: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+  206 |       for (int k = 0; k < SM_RDV; k++) fprintf(stderr, " %ld", (long)SMB[b].rd[k]); fprintf(stderr, "\n"); }
+      |       ^~~
+sums.c:206:85: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  206 |       for (int k = 0; k < SM_RDV; k++) fprintf(stderr, " %ld", (long)SMB[b].rd[k]); fprintf(stderr, "\n"); }
+      |                                                                                     ^~~~~~~
+In file included from hydra.c:628:
+dlevel.c: In function ‘dadd’:
+dlevel.c:179:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  179 |     if (ra) *ra = sa; if (rb) *rb = sb;
+      |     ^~
+dlevel.c:179:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  179 |     if (ra) *ra = sa; if (rb) *rb = sb;
+      |                       ^~
+dlevel.c: In function ‘prod_plan’:
+dlevel.c:246:7: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  246 |       if (L2.thread_bytes > tb) tb = L2.thread_bytes; if (L2.oh_bytes > fx) fx = L2.oh_bytes;
+      |       ^~
+dlevel.c:246:55: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  246 |       if (L2.thread_bytes > tb) tb = L2.thread_bytes; if (L2.oh_bytes > fx) fx = L2.oh_bytes;
+      |                                                       ^~
+dlevel.c: In function ‘dmul’:
+dlevel.c:295:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  295 |     if (ra) *ra = rx; if (rb) *rb = ry;
+      |     ^~
+dlevel.c:295:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  295 |     if (ra) *ra = rx; if (rb) *rb = ry;
+      |                       ^~
+dlevel.c:331:3: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  331 |   if (ra) *ra = st.ra; if (rb) *rb = st.rb;
+      |   ^~
+dlevel.c:331:24: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  331 |   if (ra) *ra = st.ra; if (rb) *rb = st.rb;
+      |                        ^~
+dlevel.c: At top level:
+dlevel.c:18:37: warning: ‘DSTAT_IO’ defined but not used [-Wunused-variable]
+   18 | static double DSTAT_MUL, DSTAT_ADD, DSTAT_IO, DSTAT_ADDB, DSTAT_ADDT; static size_t DSTAT_NMUL, DSTAT_BYTES;
+      |                                     ^~~~~~~~
+dlevel.c: In function ‘dcert_final’:
+dlevel.c:812:78: warning: ‘%s’ directive output may be truncated writing up to 192511 bytes into a region of size 152 [-Wformat-truncation=]
+  812 |       if ((j == DD) != g->last) { ok = 0; snprintf(why, sizeof why, "segment %s: wrong kind", g->key); break; }
+      |                                                                              ^~
+In file included from /usr/include/stdio.h:980,
+                 from deps/flint/include/flint/flint.h:16,
+                 from hydra.c:20:
+In function ‘snprintf’,
+    inlined from ‘dcert_final’ at dlevel.c:812:43:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin___snprintf_chk’ output between 21 and 192532 bytes into a destination of size 160
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+dlevel.c: In function ‘dcert_final’:
+dlevel.c:811:125: warning: ‘%s’ directive output may be truncated writing up to 192511 bytes into a region of size 152 [-Wformat-truncation=]
+  811 |       if (g->s.steps != g->steps || !cert_check(CERT, g->rin, g->rout, &g->s)) { ok = 0; snprintf(why, sizeof why, "segment %s", g->key); break; }
+      |                                                                                                                             ^~
+In function ‘snprintf’,
+    inlined from ‘dcert_final’ at dlevel.c:811:90:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin___snprintf_chk’ output between 9 and 192520 bytes into a destination of size 160
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+dlevel.c: In function ‘dcert_final’:
+dlevel.c:810:93: warning: ‘%s’ directive output may be truncated writing up to 192511 bytes into a region of size 152 [-Wformat-truncation=]
+  810 |       if (memcmp(g->rin, prev, sizeof g->rin)) { ok = 0; snprintf(why, sizeof why, "segment %s does not start where the one before ends", g->key); break; }
+      |                                                                                             ^~
+In function ‘snprintf’,
+    inlined from ‘dcert_final’ at dlevel.c:810:58:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin___snprintf_chk’ output between 50 and 192561 bytes into a destination of size 160
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+dlevel.c: In function ‘man_load’:
+dlevel.c:515:76: warning: ‘%s’ directive output may be truncated writing up to 79 bytes into a region of size 64 [-Wformat-truncation=]
+  515 |       dnum_t *d = calloc(1, sizeof *d); snprintf(d->name, sizeof d->name, "%s", file);
+      |                                                                            ^~   ~~~~
+In function ‘snprintf’,
+    inlined from ‘man_load’ at dlevel.c:515:41:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin_snprintf’ output between 1 and 80 bytes into a destination of size 64
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+dlevel.c: In function ‘man_load’:
+dlevel.c:519:54: warning: ‘%s’ directive output may be truncated writing up to 79 bytes into a region of size 72 [-Wformat-truncation=]
+  519 |       snprintf(MAN[NMAN].key, sizeof MAN[NMAN].key, "%s", key); MAN[NMAN].d = d; NMAN++;
+      |                                                      ^~   ~~~
+In function ‘snprintf’,
+    inlined from ‘man_load’ at dlevel.c:519:7:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin_snprintf’ output between 1 and 80 bytes into a destination of size 72
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~

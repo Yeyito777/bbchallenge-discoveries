@@ -1,0 +1,30 @@
+== 23:47:31 2. chain 2^34 in RAM, without / with -Z 3, twice
+[] N=17179869184 bits=10049579244 mod4=1 time=71.964 maxrss_mb=28153.1 
+[-Z 3] certificate: 3 checker threads (unpinned) certificate: OK (17179869184 steps in 16777216 leaves, 3 checker threads, chain waited 0 times, drain 0.000 s) N=17179869184 bits=10049579244 mod4=1 time=96.309 maxrss_mb=28081.6 
+[] N=17179869184 bits=10049579244 mod4=1 time=71.862 maxrss_mb=28191.8 
+[-Z 3] certificate: 3 checker threads (unpinned) certificate: OK (17179869184 steps in 16777216 leaves, 3 checker threads, chain waited 0 times, drain 0.000 s) N=17179869184 bits=10049579244 mod4=1 time=94.948 maxrss_mb=28164.2 
+== 23:53:33 3. forced disk 2^34, RAMK 2^24, -b 1 -Z 3: uninterrupted
+certificate: 3 checker threads (unpinned)
+certificate segment r0: OK (8589934592 steps, 0.00 TB out, residues 0.4 s)
+certificate segment r10: OK (4294967296 steps, 0.00 TB out, residues 1.0 s)
+certificate segment r110: OK (2147483648 steps, 0.00 TB out, residues 0.8 s)
+certificate segment r1110: OK (1073741824 steps, 0.00 TB out, residues 0.4 s)
+certificate segment r1111: OK (1073741824 steps, 0.00 TB out, residues 0.2 s)
+certificate: OK (17179869184 steps, 5 segments, 16777216 leaves, 3 checker threads, chain waited 0 times, residues 2.8 s, final 0.0 s)
+disk depths 4 (RAMK 16777216 limbs): 8 products 40.3 s (140.2 GB moved), adds 2.5 s; cached 3^K transforms 2 built, 4 reused (8.1 GB); prime 2065531995291323233
+N=17179869184 bits=64 mod4=1 time=103.011 maxrss_mb=13891.7
+  low limb = RAM run
+== 23:55:16 3b. killed at ~50%, resumed
+  killed after 27 checkpoints
+certificate: 3 checker threads (unpinned)
+certificate: OK (17179869184 steps, 5 segments, 8388608 leaves, 3 checker threads, chain waited 0 times, residues 0.5 s, final 0.0 s)
+N=17179869184 bits=64 mod4=1 time=55.371 maxrss_mb=13759.1
+  low limb = RAM run
+DONE
+idle
+== 00:05-00:25 (d) again, with spinners leaving free cpus (-p 1024: 20 spinning, 4 free) [transcribed from the session]
+[] time=127.730
+[-Z 3, unpinned: the old rule pinned only with > 16 + 3 free cpus] time=153.289
+[] time=127.527
+[-Z 3, on their own cpus (rule now: pin when the free cpus allow)] time=128.446
+[-Z 1, on its own cpu] time=128.906

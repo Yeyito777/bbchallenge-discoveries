@@ -1,0 +1,9 @@
+c,1,Thue-Morse(2/3)                      n= 3 log10|coef|  401 @1500,  802 @3000  (generic ~400, ~800)  none
+c,1,Rudin-Shapiro(2/3)                   n= 3 log10|coef|  401 @1500,  801 @3000  (generic ~400, ~800)  none
+c,1,period-doubling(2/3)                 n= 3 log10|coef|  401 @1500,  802 @3000  (generic ~400, ~800)  none
+c,1,sum z^(2^k)                          n= 3 log10|coef|  401 @1500,  802 @3000  (generic ~400, ~800)  none
+c,1,sum z^(3^k)                          n= 3 log10|coef|  401 @1500,  802 @3000  (generic ~400, ~800)  none
+c,1,Sturmian log2 3 (2/3)                n= 3 log10|coef|  318 @1500,  318 @3000  (generic ~400, ~800)  STABLE
+c,1,Sturmian golden (2/3)                n= 3 log10|coef|  401 @1500,  802 @3000  (generic ~400, ~800)  none
+c,1,all seven                            n= 9 log10|coef|  134 @1500,  267 @3000  (generic ~133, ~266)  none
+c,1,K3,tm,stl,lac                        n= 6 log10|coef|    1 @1500,    1 @3000  (generic ~200, ~400)  STABLE

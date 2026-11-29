@@ -1,0 +1,10 @@
+== test.sh PIPE=: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16: 272 checks, 0 failures
+== test.sh PIPE=-Z 2: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -Z 2: 272 checks, 0 failures
+== test.sh PIPE=-PK 512 -PC 32 -Z 2: 272 checks, 0 failures
+== test.sh PIPE=-M3 1: 272 checks, 0 failures
+== test.sh PIPE=-M3 2: 272 checks, 0 failures
+== test.sh PIPE=-M3 3: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -M3 3: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -M3 3 -Z 2: 272 checks, 0 failures

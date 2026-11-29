@@ -1,0 +1,8 @@
+MUL   x8 independent: 0.50 cycles per MUL
+UMULH x8 independent: 0.50 cycles per UMULH
+MUL+UMULH pairs (inputs fixed): 0.50 cycles per multiply
+MADD  x8 (accumulate from the next chain): 1.00 cycles per MADD
+MUL   latency: 2.01 cycles
+UMULH latency (+1 ORR): 4.01 cycles
+MADD  latency through the accumulate input: 1.00 cycles
+[1]

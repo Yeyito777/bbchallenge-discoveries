@@ -1,0 +1,11 @@
+01:49:49 built
+01:51:45 test.sh: 10 of 10 at 0 failures
+01:53:15 test_engine plain: 1. true runs: 117 accepted with identical output, 0 bad 2. injected faults: 43 caught, 0 missed (2 runs where the hook did not fire) 3. forced disk mode: 6 accepted with identical output, 0 bad 
+01:54:53 test_engine pipeline+M3: 1. true runs: 117 accepted with identical output, 0 bad 2. injected faults: 36 caught, 0 missed (9 runs where the hook did not fire) 3. forced disk mode: 6 accepted with identical output, 0 bad 
+01:54:54 PIPE_FAULT: 2 of 6 caught
+01:58:02 test_disk with pipeline+M3: 40 checks, 0 failures
+01:58:03 m3addtest: m3addtest: 3000 trials, 10490 checks (final values and readers following the progress), 0 bad; mutant nowait: m3addtest: 300 trials, 1038 checks (final values and readers following the progress), 547 bad mutant early: m3addtest: 300 trials, 1038 checks (final values and readers following the progress), 60 bad 
+01:58:03 SESSION DONE
+02:03:33 2^32: time=12.676 time=13.823 time=13.106 time=14.793 time=14.654 time=14.385 
+02:08:36 2^34: time=55.774 time=63.389 time=64.182 time=63.531 time=55.302 
+02:08:36 SESSION DONE

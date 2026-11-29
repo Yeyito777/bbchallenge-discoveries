@@ -1,0 +1,2 @@
+burn-hydra https://github.com/archbirdplus/burn-hydra 7d23e728ed9c870b5ebfe4f5b98cffd5bad3a447
+sisyphus_tm_accelerator https://github.com/Laturas/sisyphus_tm_accelerator 1237654c58c3f9876b1252219b736e062d7fad38

@@ -1,0 +1,8 @@
+23:52:24 start, 48 cores
+23:52:35 built
+23:52:38 tests: 12 runs with 0 failures, 0 problems
+23:53:52 bench done
+23:54:34 engine tests: 4 of 4 suites at 0 failures
+23:56:02 engine 2^32 done
+00:00:16 engine 2^34 done
+00:00:16 SESSION DONE

@@ -1,0 +1,4 @@
+08:45:19 s19 tests: 9 of 9 at 0 failures
+08:46:10 s19 pipebench: 0.687 us/block 0.537 us/block 0.680 us/block 0.533 us/block 0.708 us/block 0.533 us/block 0.715 us/block 0.533 us/block 0.674 us/block 0.534 us/block 0.665 us/block 0.534 us/block 0.722 us/block 0.540 us/block 0.691 us/block 0.534 us/block 
+08:46:32 s19 engine test.sh -PM 3 -PE 1: 272 checks, 0 failures
+08:46:32 SESSION DONE

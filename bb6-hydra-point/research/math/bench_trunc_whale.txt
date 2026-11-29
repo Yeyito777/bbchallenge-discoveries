@@ -1,0 +1,13 @@
+# whale (shared, nice -n 19, one thread), GMP mpz. w=-1: full value; w=2: H^N(10) mod 4 only. split = top-level split fraction.
+# naive = ../naive/hydra_naive (same recursion, full value)
+N=4194304   naive time=0.153
+N=4194304   w=-1 split=0.500 time=0.142 | w=2 split=0.500 time=0.144 | w=2 split=0.631 time=0.162
+N=16777216  naive time=0.832
+N=16777216  w=-1 split=0.500 time=0.764 | w=2 split=0.500 time=0.701 | w=2 split=0.631 time=0.714
+N=67108864  naive time=3.529 / 3.703 rss=42308kB
+N=67108864  w=-1 split=0.500 time=3.579 | w=2 split=0.500 time=3.347 / 3.361 rss=29672kB | w=2 split=0.4 time=3.411 rss=39616kB | w=2 split=0.631 time=3.688 rss=46504kB
+N=268435456 naive time=18.405 rss=159884kB
+N=268435456 w=-1 split=0.500 mod4=2 time=20.111 rss=160056kB
+N=268435456 w=2  split=0.500 mod4=2 time=17.442 rss=110640kB   (also 17.021 rss=110468kB)
+N=1073741824 w=-1 split=0.500 mod4=0 time=90.508 rss=630724kB
+N=1073741824 w=2  split=0.500 mod4=0 time=85.839 rss=429592kB

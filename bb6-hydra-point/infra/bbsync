@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# rsync to/from the shared box: bbsync SRC DST, with the box written as box:PATH
+D=/home/yeyito/Workspace/research/bbchallenge-discoveries/aws
+S=state; [ "${BBBOX:-box}" != box ] && S=state-${BBBOX}
+[ -s $D/$S/ip ] || { echo "no box up" >&2; exit 1; }
+ip=$(cat $D/$S/ip)
+args=(); for a in "$@"; do args+=("${a/#box:/ubuntu@$ip:}"); done
+exec rsync -e "ssh -i $HOME/.ssh/id_ed25519 -o BatchMode=yes -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=$D/$S/known_hosts" "${args[@]}"

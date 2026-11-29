@@ -1,0 +1,15 @@
+== 06:51:18 test
+64 checks, 0 failures
+== 06:51:23 test_disk
+another disk test is running
+== 06:51:23 ooc 2^33^2, new fix-up (was 109.9 s, 22.0x)
+residues ok an=8589934592 bn=8589934592 np=8 bits=176 l1=13 l2=20 Rout=6144 time=98.938 (p1 44.044 p2 28.943 p3 23.434 fix 2.495) store=824.63 GB io=2749.34 GB (20.0x out) 27.79 GB/s
+== 06:54:07 ooc 2^33^2, + cached B transform (2nd product timed)
+bhat build 48.867 s residues ok an=8589934592 bn=8589934592 np=8 bits=176 l1=13 l2=20 Rout=7168 time=80.288 (p1 26.050 p2 31.900 p3 19.851 fix 2.485) store=481.04 GB io=2818.23 GB (20.5x out) 35.10 GB/s
+== 06:58:55 2^38 in RAM, checks off
+N=274877906944 bits=160793267843 mod4=3 time=574.870 maxrss_mb=411588.0
+== 07:08:31 2^38 in RAM, checks on
+checked RAM products: 1048535 (prime 1278425869425336101)
+N=274877906944 bits=160793267843 mod4=3 time=575.705 maxrss_mb=411533.0
+415a3a259f59e223ab22a98c6cb00539efb2dbddca1cba25b5d76fd8e20c3942
+== 07:18:23 2^38 disk, RAMK 2^28

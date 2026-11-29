@@ -1,0 +1,68 @@
+In file included from leafbench.c:14:
+In function ‘ll2_mul1c’,
+    inlined from ‘leaf16’ at leafbench.c:88:43,
+    inlined from ‘v_nn_cs’ at leafbench.c:103:1:
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+In function ‘ll2_mul1c’,
+    inlined from ‘mul1c_aligned’ at leafbench.c:44:10,
+    inlined from ‘leaf16’ at leafbench.c:88:43,
+    inlined from ‘v_al_nn_cs’ at leafbench.c:105:1:
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~
+../engine/fftp/ll_kern2.h:111:48: warning: iteration 2305843009213693951 invokes undefined behavior [-Waggressive-loop-optimizations]
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |                                                ^
+../engine/fftp/ll_kern2.h:111:12: note: within this loop
+  111 |   for (; i < n; i++) { ll2_u128 t = (ll2_u128)p[i] * C + c; p[i] = (ll2_limb)t; c = (ll2_limb)(t >> 64); }
+      |          ~~^~~

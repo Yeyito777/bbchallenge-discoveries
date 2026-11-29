@@ -1,0 +1,6 @@
+0
+disk product shapes (70), per-thread buffers up to 4.3 GB, 80 threads per product, 117.7 TB free on 16 drives, -U 60.0 TB
+kind    d              K       an limbs       bn limbs       bl limbs  out TB | np bits l1 l2 Lt 2adic Pbits  head idxbt store TB thr GB  OH GB thr RAM GB
+largest transform store 33.26 TB; 0 shapes outside the limits
+product buffers: 633.8 GB if a product runs at every disk depth and a power build at once, 80 threads each; RAM budget 637.9 GB (-XB)
+88.80 s

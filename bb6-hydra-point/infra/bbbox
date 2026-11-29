@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# ssh to the shared bbch spot box: bbbox [command]
+D=/home/yeyito/Workspace/research/bbchallenge-discoveries/aws
+S=state; [ "${BBBOX:-box}" != box ] && S=state-${BBBOX}
+[ -s $D/$S/ip ] || { echo "no box up (box.sh up)" >&2; exit 1; }
+exec ssh -i $HOME/.ssh/id_ed25519 -o BatchMode=yes -o ConnectTimeout=10 -o ServerAliveInterval=30 \
+  -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=$D/$S/known_hosts ubuntu@"$(cat $D/$S/ip)" "$@"

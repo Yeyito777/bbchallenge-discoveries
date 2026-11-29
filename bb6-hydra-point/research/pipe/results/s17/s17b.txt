@@ -1,0 +1,12 @@
+LL2_TB 13, 39 steps per pass, 27 passes
+base (ll2_A as today)                            0 mismatches; independent 0.505 us/block, dependent 0.513 us/block
+(b)+(c)                                          0 mismatches; independent 0.634 us/block, dependent 0.640 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.476 us/block, dependent 0.481 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.433 us/block, dependent 0.437 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.256 us/block, dependent 0.279 us/block
+generated, rounds of 4 passes                    0 mismatches; independent 0.485 us/block, dependent 0.487 us/block
+generated, rounds of 8 passes                    0 mismatches; independent 0.486 us/block, dependent 0.489 us/block
+v2 (rows, recurrence), 1 pass per round          0 mismatches; independent 0.583 us/block, dependent 0.585 us/block
+v2, rounds of 2 passes                           0 mismatches; independent 0.684 us/block, dependent 0.684 us/block
+v2, rounds of 4 passes                           0 mismatches; independent 0.697 us/block, dependent 0.697 us/block
+v2, rounds of 8 passes                           0 mismatches; independent 0.707 us/block, dependent 0.707 us/block

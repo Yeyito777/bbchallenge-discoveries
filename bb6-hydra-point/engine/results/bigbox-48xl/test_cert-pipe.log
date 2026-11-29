@@ -1,0 +1,12 @@
+1. true runs: 32 accepted with the reference output, 0 bad
+2. injected faults: 6 caught, 0 missed (10 runs where the hook did not fire)
+  killed at 47 checkpoints
+  killed at 133 checkpoints
+  killed at 253 checkpoints
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  control, engine checks on: INTEGRITY FAILURE: product residue (s12192)
+  not tested: the fault did not change the result (w=0, products Tr000010; resume gives the reference low limb, certificate OK)
+  not tested: no disk product had finished at the kill (w=5)
+  not tested: no disk product had finished at the kill (w=20)
+3. kill and resume: 3 of 3 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed (RAM product), 0 caught, 0 bad, 3 not tested (disk product; control 1)

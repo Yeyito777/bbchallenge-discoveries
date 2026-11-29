@@ -1,0 +1,5 @@
+00:17:07 start, 48 cores
+00:17:23 built
+00:18:37 prodbench done
+00:19:34 engine runs done
+00:19:34 SESSION DONE

@@ -1,0 +1,24 @@
+== leaf variant _lm0
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=1 pf=0 K=256 n=256: 14.124 us/node, 0.862 ns/step, 0.883 us/block; leaf 0.532 us/block, stage product 17x26 0.316 us, short product 0.088 us
+  leaf: pipeline's 0.555 us/block (ll2_A 0.532), 0 mismatches against ll2_A
+  kernels (us, GMP / unrolled): stage product 0.297 / 0.316, overflow product 0.206 / 0.217, short product 0.087 / 0.088; 0 mismatches
+  wall 10.001 s, processor 260.029 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 99.820 s, spinning in nodes 100.025 s, between nodes 49.754 s, napping 0.000 s; core-ns per step (S threads) 22.41, (processor) 22.41
+  stage 0: busy 94.7% (leaf 80.5%), waiting 5.3%; per block busy 0.836 us, leaf 0.710 us, wait 0.046 us
+  stage busy%: 1:51 2:52 3:52 4:55 5:56 6:58 7:58 8:59 9:61 10:62 11:65 12:65 13:67 14:70 15:69 16:66 17:60 18:51 19:43 20:37 21:29 22:21 23:17 24:8 25:1
+  stage node time / stage-0 node time: 1:0.94 2:0.93 3:0.91 4:0.89 5:0.87 6:0.86 7:0.85 8:0.86 9:0.84 10:0.82 11:0.81 12:0.79 13:0.77 14:0.75 15:0.74 16:0.74 17:0.74 18:0.73 19:0.74 20:0.75 21:0.75 22:0.74 23:0.73 24:0.73 25:0.72
+== leaf variant _lm1
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=1 pf=0 K=256 n=256: 11.710 us/node, 0.715 ns/step, 0.732 us/block; leaf 0.540 us/block, stage product 17x26 0.317 us, short product 0.088 us
+  leaf: pipeline's 0.525 us/block (ll2_A 0.540), 0 mismatches against ll2_A
+  kernels (us, GMP / unrolled): stage product 0.296 / 0.317, overflow product 0.210 / 0.217, short product 0.088 / 0.088; 0 mismatches
+  wall 10.001 s, processor 260.034 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 125.228 s, spinning in nodes 99.725 s, between nodes 24.556 s, napping 0.000 s; core-ns per step (S threads) 18.58, (processor) 18.58
+  stage 0: busy 86.4% (leaf 72.9%), waiting 13.6%; per block busy 0.632 us, leaf 0.533 us, wait 0.099 us
+  stage busy%: 1:64 2:67 3:68 4:68 5:68 6:70 7:71 8:69 9:71 10:71 11:71 12:70 13:70 14:70 15:70 16:68 17:62 18:53 19:45 20:40 21:30 22:22 23:17 24:9 25:2
+  stage node time / stage-0 node time: 1:0.94 2:0.94 3:0.93 4:0.92 5:0.92 6:0.91 7:0.91 8:0.91 9:0.91 10:0.91 11:0.90 12:0.91 13:0.90 14:0.89 15:0.89 16:0.88 17:0.88 18:0.88 19:0.88 20:0.88 21:0.89 22:0.89 23:0.88 24:0.88 25:0.88
+== leaf variant _lm2
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=1 pf=0 K=256 n=256: 11.878 us/node, 0.725 ns/step, 0.742 us/block; leaf 0.548 us/block, stage product 17x26 0.317 us, short product 0.088 us
+  leaf: pipeline's 0.571 us/block (ll2_A 0.548), 0 mismatches against ll2_A
+  kernels (us, GMP / unrolled): stage product 0.296 / 0.317, overflow product 0.209 / 0.216, short product 0.088 / 0.088; 0 mismatches
+  wall 10.001 s, processor 260.034 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 121.127 s, spinning in nodes 100.349 s, between nodes 28.039 s, napping 0.000 s; core-ns per step (S threads) 18.85, (processor) 18.85
+  stage 0: busy 89.2% (leaf 73.7%), waiting 10.8%; per block busy 0.662 us, leaf 0.547 us, wait 0.080 us
+  stage busy%: 1:61 2:64 3:66 4:67 5:66 6:67 7:68 8:69 9:69 10:68 11:69 12:70 13:71 14:71 15:71 16:66 17:60 18:52 19:46 20:40 21:29 22:21 23:17 24:9 25:1
+  stage node time / stage-0 node time: 1:0.94 2:0.93 3:0.92 4:0.92 5:0.92 6:0.91 7:0.91 8:0.89 9:0.90 10:0.89 11:0.89 12:0.89 13:0.88 14:0.88 15:0.88 16:0.88 17:0.87 18:0.88 19:0.85 20:0.86 21:0.86 22:0.86 23:0.86 24:0.85 25:0.85

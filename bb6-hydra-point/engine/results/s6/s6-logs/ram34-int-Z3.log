@@ -1,0 +1,44 @@
+pipeline: K <= 256, c 16, mode 0, 26 stages, splits in units of 16, B(r, K) nodes
+chain pool and disk products on 1 cpus free of spinning threads
+cpus 48, cores 48, ccx 48, spinning threads 47, teams 0 of size 2, cores used 47
+team sizes by K:
+certificate: 3 checker threads (unpinned)
+certificate: OK (17179869184 steps: the first 0 by the checker, 17179869184 certified in 16777216 leaves, 3 checker threads, chain waited 0 times, drain 0.000 s)
+main thread: user 31.470 sys 21.546 s, voluntary cs 59363, involuntary cs 10235
+processor: user 2152.0 s, sys 126.4 s, 25.3 cores on average over 89.922 s; peak RSS 27.6 GB; page faults 184579 minor, 0 major
+main thread: setup before the recursion 0.024 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3380
+pipeline: 26 stages; stage threads 1..25 working 149.8 s, spinning in nodes 265.6 s, spinning between nodes 799.8 s, napping 1031.7 s; stage 0 (main) in nodes 21.1 s, of it leaf 9.1 s, waiting 8.8 s
+checked RAM products: 65503 (prime 1403580965471432771)
+precomp 11776.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0    268435456            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1    134217728            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2     67108864            4      0.000      0.022     10.665      0.000            0      0.000      0.000      0.000
+P  3     33554432            8      0.000      0.042      7.290      0.000            0      0.000      0.000      0.000
+P  4     16777216           16      0.000      0.046     10.285      0.000            0      0.000      0.000      0.000
+P  5      8388608           32      0.000      0.047     12.201      0.000            0      0.000      0.000      0.000
+P  6      4194304           64      0.000      0.047     12.833      0.000            0      0.000      0.000      0.000
+P  7      2097152          128      0.000      0.057     13.361      0.000            0      0.000      0.000      0.000
+P  8      1048576          256      0.000      0.068     13.911      0.000            0      0.000      0.000      0.000
+P  9       524288          512      0.000      0.077     17.213      0.000            0      0.000      0.000      0.000
+P 10       262144         1024      0.000      0.081     15.293      0.000            0      0.000      0.000      0.000
+P 11       131072         2048      0.000      0.117     14.564      0.000            0      0.000      0.000      0.000
+P 12        65536         4096      0.000      0.316     15.077      0.000            0      0.000      0.000      0.000
+P 13        32768         8192      0.000      0.262     17.042      0.084            0      0.000      0.000      0.000
+P 14        16384        16384      0.000      0.250     18.493      1.333            0      0.000      0.000      0.000
+P 15         8192        32768      0.000      0.254     21.090      5.463            0      0.000      0.000      0.000
+P 16         4096        65536      0.000      0.266     31.597      0.591            0      0.000      0.000      0.000
+P 17         2048       131072      0.000      0.324     30.847      1.298            0      0.000      0.000      0.000
+P 18         1024       262144      0.000      0.352     34.056      2.010            0      0.000      0.000      0.000
+P 19          512       524288      0.000      0.328     35.649      7.867            0      0.000      0.000      0.000
+n 20          256      1048576      0.000      0.448     28.382     45.807      1048576     21.150      0.000      0.000
+n 21          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 27            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 28            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+N=17179869184 bits=64 mod4=1 time=89.922 maxrss_mb=28287.0
+TIME wall 90.03 user 2152.14 sys 126.41 maxrss_kb 28965928

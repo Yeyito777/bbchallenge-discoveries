@@ -1,0 +1,9 @@
+CPU(s):                                  48
+Model name:                              Neoverse-V2
+L3 cache:                                36 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-47
+THP [always] madvise never
+physical cores 48
+               total        used        free      shared  buff/cache   available
+Mem:             371           2         367           0           2         368

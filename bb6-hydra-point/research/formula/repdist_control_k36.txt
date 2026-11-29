@@ -1,0 +1,29 @@
+K=36 S=0 pairs=524921 (random 524288)
+  d in [2^ 0,2^ 1):         0  expected         0.0  z  -0.06
+  d in [2^ 1,2^ 2):         0  expected         0.0  z  -0.09
+  d in [2^ 2,2^ 3):         0  expected         0.0  z  -0.12
+  d in [2^ 3,2^ 4):         1  expected         0.0  z   5.48
+  d in [2^ 4,2^ 5):         0  expected         0.1  z  -0.25
+  d in [2^ 5,2^ 6):         0  expected         0.1  z  -0.35
+  d in [2^ 6,2^ 7):         0  expected         0.2  z  -0.50
+  d in [2^ 7,2^ 8):         0  expected         0.5  z  -0.71
+  d in [2^ 8,2^ 9):         1  expected         1.0  z   0.00
+  d in [2^ 9,2^10):         0  expected         2.0  z  -1.41
+  d in [2^10,2^11):        10  expected         4.0  z   3.00
+  d in [2^11,2^12):        10  expected         8.0  z   0.71
+  d in [2^12,2^13):        40  expected        16.0  z   6.00
+  d in [2^13,2^14):        30  expected        32.0  z  -0.35
+  d in [2^14,2^15):        57  expected        64.0  z  -0.87
+  d in [2^15,2^16):       147  expected       128.0  z   1.68
+  d in [2^16,2^17):       262  expected       255.9  z   0.38
+  d in [2^17,2^18):       526  expected       511.6  z   0.64
+  d in [2^18,2^19):      1039  expected      1022.5  z   0.52
+  d in [2^19,2^20):      2020  expected      2042.0  z  -0.49
+  d in [2^20,2^21):      4283  expected      4072.0  z   3.31
+  d in [2^21,2^22):      8205  expected      8096.0  z   1.21
+  d in [2^22,2^23):     16337  expected     16000.0  z   2.66
+  d in [2^23,2^24):     31091  expected     31232.0  z  -0.80
+  d in [2^24,2^25):     58852  expected     59392.0  z  -2.22
+  d in [2^25,2^26):    107370  expected    106496.0  z   2.68
+  d in [2^26,2^27):    163830  expected    163840.0  z  -0.02
+  d in [2^27,2^28):    130810  expected    131072.0  z  -0.72

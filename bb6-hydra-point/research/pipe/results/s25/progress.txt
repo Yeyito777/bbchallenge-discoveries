@@ -1,0 +1,17 @@
+15:49:48 s25 built
+15:50:51 s25 tests: crttest and fusetest exit 0, test.sh 2 of 2 at 0 failures
+15:51:15 s25 a E34: 24.298
+15:52:32 s25 a: 76.265
+15:52:57 s25 c E34: 24.526
+15:54:16 s25 c: 79.467
+15:55:33 s25 b: 76.088
+15:56:50 s25 e: 77.435
+15:56:50 s25 f: -TK none (a's waits: K 4096 0.12 s, K 8192 5.94 s)
+15:58:07 s25 f (-TK none): 76.254
+15:58:07 s25 best of a, b, c: b
+15:59:41 s25 d (b, -w 6): 93.608
+15:59:41 s25 best so far: b
+16:01:12 s25 g (b, cpus 0-139): 91.416
+16:02:29 s25 a again: 76.829
+16:03:47 s25 b again: 76.930
+16:03:47 SESSION DONE

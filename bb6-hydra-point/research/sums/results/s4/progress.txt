@@ -1,0 +1,16 @@
+08:42:10 s4 fusetest: 4 of 4 at 0 bad
+08:42:10 built; 48 cores
+08:47:05 E=36 []: N=68719476736 bits=40198316963 mod4=2 time=294.204 maxrss_mb=112743.1 TIME wall 294.36 s user 9669.33 s sys 489.58 s maxrss 115448900 KB
+08:51:55 E=36 [-SM 1]: N=68719476736 bits=40198316963 mod4=2 time=290.182 maxrss_mb=101592.8 TIME wall 290.36 s user 9838.40 s sys 379.52 s maxrss 104030992 KB
+08:51:55 SESSION DONE
+08:51:55 built; 48 cores
+08:52:50 E=34 []: N=17179869184 bits=10049579244 mod4=1 time=54.273 maxrss_mb=28195.7 TIME wall 54.38 s user 1676.82 s sys 128.88 s maxrss 28872372 KB
+08:53:47 E=34 [-SM 1]: N=17179869184 bits=10049579244 mod4=1 time=57.365 maxrss_mb=27564.1 TIME wall 57.48 s user 1690.57 s sys 95.83 s maxrss 28225616 KB
+08:54:43 E=34 [-SM 1 -SMTS 128]: N=17179869184 bits=10049579244 mod4=1 time=56.321 maxrss_mb=27471.9 TIME wall 56.43 s user 1692.17 s sys 94.57 s maxrss 28131256 KB
+08:55:40 E=34 [-SM 1 -SMF 1]: N=17179869184 bits=10049579244 mod4=1 time=56.242 maxrss_mb=27455.6 TIME wall 56.35 s user 1686.63 s sys 94.55 s maxrss 28114580 KB
+08:55:40 SESSION DONE
+08:55:54 s4 test.sh teams: test: 500 products, 0 bad, 0 not applicable, 2417 chunk carries
+fusetest: 500 products, 0 bad, 0 not applicable, 3610 chunk carries
+== test.sh SM block with teams, -SMTS, -SMF: 272 checks, 0 failures
+08:55:55 s4 use: [-PK 64 -PC 16 -SM 1 -SMTS 16 -T 4 -TL 64 -TH 100000 -k 64] N=67108864 bits=39256173 mod4=1 time=0.215 maxrss_mb=152.2 | cpus 48, cores 48, ccx 48, spinning threads 22, teams 10 of size 2, cores used 32 | team sums 32706, fused 0 [-PK 64 -PC 16 -SM 1 -SMF 1 -T 4 -TL 64 -TH 100000 -k 64] N=67108864 bits=39256173 mod4=1 time=0.209 maxrss_mb=152.4 | cpus 48, cores 48, ccx 48, spinning threads 22, teams 10 of size 2, cores used 32 | team sums 0, fused 32706 
+08:55:55 SESSION DONE

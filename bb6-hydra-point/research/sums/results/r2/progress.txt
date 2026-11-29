@@ -1,0 +1,9 @@
+14:29:36 r2 tests: fusetest: 500 products, 0 bad, 0 not applicable, 1165 chunk carries fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries == test.sh PIPE=-PK 512 -PC 16 -TF 1 8 -PI 1000 -UW 1 -TK 4096 4 -SM 1 -SMF 1 (standard configs + SM block): 527 checks, 0 failures 
+14:30:02 E=34 []: N=17179869184 bits=10049579244 mod4=1 time=26.111 maxrss_mb=29126.0 TIME wall 26.23 s user 1949.07 s sys 66.23 s maxrss 29824976 KB
+14:30:27 E=34 [-SM 1 -SMF 1 -SMP 0 -SMPS 0]: N=17179869184 bits=10049579244 mod4=1 time=24.530 maxrss_mb=29793.3 TIME wall 24.66 s user 1787.43 s sys 46.29 s maxrss 30508336 KB
+14:30:52 E=34 [-SM 1 -SMF 1]: N=17179869184 bits=10049579244 mod4=1 time=24.704 maxrss_mb=29859.8 TIME wall 24.83 s user 1815.65 s sys 47.09 s maxrss 30576480 KB
+14:32:13 E=36 []: N=68719476736 bits=40198316963 mod4=2 time=80.974 maxrss_mb=120732.5 TIME wall 81.17 s user 8614.31 s sys 251.09 s maxrss 123630040 KB
+14:33:30 E=36 [-SM 1 -SMF 1 -SMP 0 -SMPS 0]: N=68719476736 bits=40198316963 mod4=2 time=76.977 maxrss_mb=127767.1 TIME wall 77.18 s user 8062.66 s sys 177.27 s maxrss 130833464 KB
+14:34:47 E=36 [-SM 1 -SMF 1]: N=68719476736 bits=40198316963 mod4=2 time=77.054 maxrss_mb=128438.6 TIME wall 77.26 s user 8228.82 s sys 177.82 s maxrss 131521128 KB
+14:36:08 E=36 []: N=68719476736 bits=40198316963 mod4=2 time=80.741 maxrss_mb=121162.8 TIME wall 80.93 s user 8600.49 s sys 251.93 s maxrss 124070656 KB
+14:36:08 SESSION DONE

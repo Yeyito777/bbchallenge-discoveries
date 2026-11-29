@@ -1,0 +1,115 @@
+d0
+d1
+THP: [always] madvise never
+/home/ubuntu/engine-prev/bin/oocbench
+/home/ubuntu/engine/bin/oocbench
+/usr/bin/perf
+02:27:13 (1) before/after at 8 threads, files (product-only processor time, user and sys)
+prev t=8                       t=   92.1s wall   160.2s 2.680 s/GB  io  471.4 GB = 13.72 B/B    5.1 GB/s  cpu    591 core-s (17.2 core-s/GB)  RSS   6.0 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.739 p2 38.764 p3 26.564 fix 0.001) stores ram 0.00 disk 80.53 GB residues ok 
+new t=8                        t=   93.8s wall   161.8s 2.729 s/GB  io  471.4 GB = 13.72 B/B    5.0 GB/s  cpu    576 core-s (16.8 core-s/GB)  RSS   6.0 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.738 p2 41.340 p3 25.702 fix 0.001) stores ram 0.00 disk 80.53 GB residues ok 
+02:32:35 (2) product-only profile, files, 8 threads (kernel included)
+product cpu 715.6 core-s (sys 173.5) an=2147483648 bn=2147483648 np=8 bits=184 l1=12 l2=19 Rout=3072 time=96.970 (p1 26.735 p2 42.399 p3 27.834 fix 0.001) store=80.53 GB io=471.42 GB (13.7x out) 
+    14.41%  oocbench.g          [.] _mpn_from_ffts_8
+     7.12%  libflint.so.22.0.0  [.] sd_fft_basecase_4_0
+     6.98%  oocbench.g          [.] pass3._omp_fn.0
+     6.68%  libflint.so.22.0.0  [.] sd_ifft_basecase_4_0
+     6.50%  libflint.so.22.0.0  [.] sd_ifft_no_trunc_block
+     6.44%  libflint.so.22.0.0  [.] sd_fft_no_trunc_block
+     5.98%  oocbench.g          [.] pass1._omp_fn.0
+     4.03%  oocbench.g          [.] pack50.isra.0
+     3.59%  oocbench.g          [.] pass2._omp_fn.0
+     3.55%  oocbench.g          [.] mpn_to_ffts_8_184
+     3.45%  libflint.so.22.0.0  [.] sd_ifft_basecase_6_0
+     3.16%  libflint.so.22.0.0  [.] sd_fft_basecase_6_0
+     2.79%  libflint.so.22.0.0  [.] sd_ifft_no_trunc_internal.constprop.0
+     2.79%  libflint.so.22.0.0  [.] sd_ifft_basecase_8_0
+     2.69%  libflint.so.22.0.0  [.] sd_fft_basecase_8_0
+     2.68%  libflint.so.22.0.0  [.] sd_fft_no_trunc_internal.constprop.0
+     1.55%  libflint.so.22.0.0  [.] radix_4_moth_inv_trunc_block_3_3_0
+     1.43%  [kernel.kallsyms]   [k] gup_fast_fallback
+     1.28%  [kernel.kallsyms]   [k] rwsem_spin_on_owner
+     1.21%  oocbench.g          [.] resid_c
+     1.15%  libflint.so.22.0.0  [.] _convert_block
+     0.82%  [kernel.kallsyms]   [k] _raw_spin_unlock_irqrestore
+     0.54%  libflint.so.22.0.0  [.] sd_fft_moth_trunc_block_2_3_1
+     0.35%  [xfs]               [k] xfs_btree_get_leaf_keys
+     0.32%  libflint.so.22.0.0  [.] sd_fft_trunc_block
+     0.29%  libflint.so.22.0.0  [.] n_powmod2_ui_preinv
+     0.28%  [kernel.kallsyms]   [k] finish_task_switch.isra.0
+     0.26%  [kernel.kallsyms]   [k] _raw_spin_lock
+     0.18%  [xfs]               [k] xfs_buf_lookup.constprop.0
+     0.18%  [kernel.kallsyms]   [k] osq_lock
+     0.15%  [kernel.kallsyms]   [k] blk_map_iter_next
+     0.15%  [kernel.kallsyms]   [k] __pi_memcpy_generic
+     0.15%  [xfs]               [k] xfs_btree_lookup
+     0.14%  [kernel.kallsyms]   [k] el0_svc
+     0.12%  [xfs]               [k] xfs_rmapbt_init_high_key_from_rec
+     0.11%  [xfs]               [k] xlog_cil_insert_items
+     0.11%  [xfs]               [k] xfs_rmapbt_cmp_two_keys
+     0.11%  [kernel.kallsyms]   [k] rwsem_down_write_slowpath
+     0.11%  [kernel.kallsyms]   [k] kmem_cache_alloc_noprof
+     0.11%  [kernel.kallsyms]   [k] rwsem_read_trylock
+== pass1._omp_fn.0
+   44.86 string_fortified.h:29
+   16.88 arm_neon.h:12538
+    7.38 ooc.c:543
+    5.45 arm_neon.h:21969
+    1.52 arm_neon.h:1003
+    0.81 ooc.c:695
+    0.73 ooc.c:675
+    0.68 ooc.c:692
+== pass3._omp_fn.0
+   33.37 string_fortified.h:29
+   11.36 arm_neon.h:12538
+    7.31 ooc.c:416
+    5.58 ooc.c:543
+    5.01 arm_neon.h:21969
+    2.73 ooc.c:398
+    2.48 arm_neon.h:1003
+== pass2._omp_fn.0
+   27.73 ooc.c:416
+   18.43 ooc.c:398
+   10.97 ooc.c:777
+    6.97 arm_neon.h:12538
+    2.78 ooc.c:413
+    2.31 arm_neon.h:1003
+    2.23 arm_neon.h:21969
+== io_worker
+   57.48 ooc.c:262
+   39.14 ooc.c:272
+   25.34 ooc.c:274
+    2.52 ooc.c:270
+02:35:25 (3) the same in RAM, 2^30, 8 threads
+/home/ubuntu/engine-prev/bin/oocbench: product cpu 264.3 core-s an=1073741824 bn=1073741824 np=8 bits=184 l1=11 l2=19 Rout=1536 time=33.401 (p1 7.827 p2 13.280 p3 12.137 fix 0.012) store=40.27 GB io=0.00 GB (0.0x out)  
+bin/oocbench: product cpu 262.3 core-s (sys 2.8) an=1073741824 bn=1073741824 np=8 bits=184 l1=11 l2=19 Rout=1536 time=33.158 (p1 7.889 p2 13.266 p3 11.840 fix 0.015) store=40.27 GB io=0.00 GB (0.0x out)  
+    15.48%  oocbench.g          [.] _mpn_from_ffts_8
+     7.73%  libflint.so.22.0.0  [.] sd_fft_basecase_4_0
+     7.60%  oocbench.g          [.] pass3._omp_fn.0
+     7.53%  libflint.so.22.0.0  [.] sd_ifft_no_trunc_block
+     7.20%  libflint.so.22.0.0  [.] sd_ifft_basecase_4_0
+     7.12%  libflint.so.22.0.0  [.] sd_fft_no_trunc_block
+     6.93%  oocbench.g          [.] pass1._omp_fn.0
+     4.47%  oocbench.g          [.] pack50.isra.0
+     4.16%  oocbench.g          [.] pass2._omp_fn.0
+     3.85%  oocbench.g          [.] mpn_to_ffts_8_184
+     3.67%  libflint.so.22.0.0  [.] sd_ifft_basecase_6_0
+     3.39%  libflint.so.22.0.0  [.] sd_fft_basecase_6_0
+     2.97%  libflint.so.22.0.0  [.] sd_ifft_basecase_8_0
+     2.78%  libflint.so.22.0.0  [.] sd_fft_basecase_8_0
+     2.27%  libflint.so.22.0.0  [.] sd_ifft_no_trunc_internal.constprop.0
+     1.99%  libc.so.6           [.] 0x00000000000a1c40
+     1.57%  libflint.so.22.0.0  [.] sd_fft_no_trunc_internal.constprop.0
+     1.32%  oocbench.g          [.] resid_c
+     1.29%  libflint.so.22.0.0  [.] _convert_block
+     0.84%  libflint.so.22.0.0  [.] sd_fft_trunc_block
+     0.81%  [kernel.kallsyms]   [k] __pi_clear_page
+     0.75%  libflint.so.22.0.0  [.] radix_4_moth_inv_trunc_block_2_4_0
+     0.57%  libc.so.6           [.] 0x00000000000a1c34
+     0.54%  libflint.so.22.0.0  [.] sd_fft_moth_trunc_block_3_4_1
+     0.47%  libflint.so.22.0.0  [.] sd_fft_moth_trunc_block_3_2_0
+     0.37%  libflint.so.22.0.0  [.] radix_2_moth_inv_trunc_block_1_1_1
+     0.35%  libc.so.6           [.] 0x00000000000a1c38
+     0.33%  libflint.so.22.0.0  [.] n_powmod2_ui_preinv
+     0.25%  libc.so.6           [.] 0x00000000000a1c3c
+     0.19%  libflint.so.22.0.0  [.] sd_fft_basecase_8_1
+02:38:01 done

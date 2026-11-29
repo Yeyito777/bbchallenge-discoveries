@@ -1,0 +1,1 @@
+E=32 i8ge.24xlarge 96 threads: teams 8.537 s, -T 1 9.929 s; E=30: teams 2.104 s, -T 1 2.468 s, -T 8 2.142 s (clean reruns after fixes)

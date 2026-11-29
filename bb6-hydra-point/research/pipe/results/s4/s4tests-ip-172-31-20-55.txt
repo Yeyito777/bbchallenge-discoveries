@@ -1,0 +1,7 @@
+pipetest S=26 c=16 mode=0 local0=1 kmax=256: 400 cases (n <= c 80, short 93, long 127, at capacity 100), 976 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.2 s)
+pipetest S=26 c=8 mode=0 local0=1 kmax=128: 200 cases (n <= c 48, short 37, long 74, at capacity 41), 516 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.0 s)
+pipetest S=26 c=16 mode=0 local0=1 kmax=256: 400 cases (n <= c 80, short 93, long 127, at capacity 100), 976 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.2 s)
+pipetest S=26 c=8 mode=0 local0=1 kmax=128: 200 cases (n <= c 48, short 37, long 74, at capacity 41), 516 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.0 s)
+pipetest S=26 c=16 mode=0 local0=1 kmax=256: 400 cases (n <= c 80, short 93, long 127, at capacity 100), 976 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.2 s)
+pipetest S=26 c=8 mode=0 local0=1 kmax=128: 200 cases (n <= c 48, short 37, long 74, at capacity 41), 516 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.0 s)
+pipetest S=44 c=16 mode=0 local0=1 kmax=448: 100 cases (n <= c 16, short 22, long 36, at capacity 26), 252 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.2 s)

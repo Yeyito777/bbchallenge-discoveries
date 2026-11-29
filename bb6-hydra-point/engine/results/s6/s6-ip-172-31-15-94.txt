@@ -1,0 +1,67 @@
+04:44:58 session 6 on 48 cores, 4 drives, THP [always] madvise never, code bc6e1fe integration: bench/s6.sh (disk mode's extra time; merge vs cer
+04:44:58 (1) in RAM, 2^34, -b 1 -PK 256 -PC 16: branch pipe as PIPE left it, integration without and with the certificate
+04:46:00 ram34-pipe: rc=0 wall 62.56 user 1969.23 sys 117.53 maxrss_kb 25293916 | 3.641 ns/step | 33.35 cores |  | N=17179869184 bits=64 mod4=1 time=62.445 maxrss_mb=24701.1 | sha 213db184b5e8
+    main thread: user 30.043 sys 20.939 s, voluntary cs 57889, involuntary cs 2674
+    main thread: setup before the recursion 0.024 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3182
+    pipeline: 26 stages; stage threads 1..25 working 149.1 s, spinning in nodes 244.7 s, spinning between nodes 750.4 s, napping 415.8 s; stage 0 (main) in nodes 19.4 s, of it leaf 9.1 s, waiting 8.1 s
+04:47:03 ram34-int: rc=0 wall 62.76 user 1979.91 sys 116.18 maxrss_kb 25383980 | 3.653 ns/step | 33.39 cores |  | N=17179869184 bits=64 mod4=1 time=62.656 maxrss_mb=24789.0 | sha 213db184b5e8
+    main thread: user 30.351 sys 21.053 s, voluntary cs 58599, involuntary cs 2605
+    main thread: setup before the recursion 0.023 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3215
+    pipeline: 26 stages; stage threads 1..25 working 148.6 s, spinning in nodes 252.8 s, spinning between nodes 750.7 s, napping 413.1 s; stage 0 (main) in nodes 19.9 s, of it leaf 9.3 s, waiting 8.6 s
+04:48:33 ram34-int-Z3: rc=0 wall 90.03 user 2152.14 sys 126.41 maxrss_kb 28965928 | 5.240 ns/step | 25.30 cores | certificate: OK | N=17179869184 bits=64 mod4=1 time=89.922 maxrss_mb=28287.0 | sha 213db184b5e8
+    main thread: user 31.470 sys 21.546 s, voluntary cs 59363, involuntary cs 10235
+    main thread: setup before the recursion 0.024 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3380
+    pipeline: 26 stages; stage threads 1..25 working 149.8 s, spinning in nodes 265.6 s, spinning between nodes 799.8 s, napping 1031.7 s; stage 0 (main) in nodes 21.1 s, of it leaf 9.1 s, waiting 8.8 s
+04:48:33 (2) 2^34 -b 1 -Z 3 -PK 256 -PC 16: RAM against forced disk (-M 2^24: 4 disk depths, -C), old and kept subtree buffers, 24 threads per product
+04:49:49 disk34: rc=0 wall 75.99 user 2179.61 sys 135.48 maxrss_kb 16511628 | 4.423 ns/step | 30.46 cores | certificate: OK | N=17179869184 bits=64 mod4=1 time=75.849 maxrss_mb=16124.6 | sha 213db184b5e8
+    main thread: user 34.621 sys 22.109 s, voluntary cs 67365, involuntary cs 8154
+    main thread: setup before the recursion 0.057 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 4821
+    pipeline: 26 stages; stage threads 1..25 working 149.2 s, spinning in nodes 316.4 s, spinning between nodes 771.4 s, napping 657.2 s; stage 0 (main) in nodes 23.7 s, of it leaf 9.2 s, waiting 12.4 s
+    main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.27 s 6.9 GB; load into RAM 8 0.30 s 1.8 GB; RAM subtree (A) 8 69.96 s 0.0 GB; store from RAM 8 0.48 s 2.8 GB; free buffers 8 0.00 s 0.0 GB; segment check 5 2.88 s 4.4 GB; manifest put 17 0.04 s 0.0 GB; disk add 8 2.46 s 11.8 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+    disk depths 4 (RAMK 16777216 limbs): 8 products 16.6 s (100.0 GB moved), adds 2.5 s; cached 3^K transforms 2 built, 4 reused (6.4 GB); prime 1320101850915131189
+04:51:05 disk34-fresh: rc=0 wall 76.20 user 2173.28 sys 136.92 maxrss_kb 15679100 | 4.435 ns/step | 30.31 cores | certificate: OK | N=17179869184 bits=64 mod4=1 time=76.055 maxrss_mb=15311.6 | sha 213db184b5e8
+    main thread: user 34.713 sys 21.979 s, voluntary cs 69268, involuntary cs 7661
+    main thread: setup before the recursion 0.056 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 7192
+    pipeline: 26 stages; stage threads 1..25 working 148.5 s, spinning in nodes 317.4 s, spinning between nodes 768.8 s, napping 664.6 s; stage 0 (main) in nodes 23.9 s, of it leaf 9.3 s, waiting 12.3 s
+    main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.00 s 6.9 GB; load into RAM 8 0.43 s 1.8 GB; RAM subtree (A) 8 70.11 s 0.0 GB; store from RAM 8 0.69 s 2.8 GB; free buffers 8 0.01 s 0.0 GB; segment check 5 3.01 s 4.4 GB; manifest put 17 0.03 s 0.0 GB; disk add 8 2.34 s 11.8 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+    disk depths 4 (RAMK 16777216 limbs): 8 products 16.8 s (100.0 GB moved), adds 2.3 s; cached 3^K transforms 2 built, 4 reused (6.4 GB); prime 2073959469831428747
+04:52:22 disk34-O24: rc=0 wall 76.26 user 2172.53 sys 137.09 maxrss_kb 16246796 | 4.438 ns/step | 30.28 cores | certificate: OK | N=17179869184 bits=64 mod4=1 time=76.120 maxrss_mb=15866.0 | sha 213db184b5e8
+    main thread: user 34.703 sys 22.147 s, voluntary cs 70036, involuntary cs 7875
+    main thread: setup before the recursion 0.056 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 6990
+    pipeline: 26 stages; stage threads 1..25 working 146.6 s, spinning in nodes 322.5 s, spinning between nodes 767.9 s, napping 664.0 s; stage 0 (main) in nodes 24.1 s, of it leaf 9.1 s, waiting 12.7 s
+    main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.26 s 6.9 GB; load into RAM 8 0.31 s 1.8 GB; RAM subtree (A) 8 70.19 s 0.0 GB; store from RAM 8 0.49 s 2.8 GB; free buffers 8 0.00 s 0.0 GB; segment check 5 2.94 s 4.4 GB; manifest put 17 0.03 s 0.0 GB; disk add 8 2.45 s 11.8 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+    disk depths 4 (RAMK 16777216 limbs): 8 products 16.6 s (100.0 GB moved), adds 2.5 s; cached 3^K transforms 2 built, 4 reused (6.4 GB); prime 1222109995214946889
+04:52:22 (3) 2^36, the same (-M 2^26: 4 disk depths)
+04:58:44 ram36-int-Z3: rc=0 wall 382.87 user 9531.86 sys 555.49 maxrss_kb 102329884 | 5.571 ns/step | 26.34 cores | certificate: OK | N=68719476736 bits=64 mod4=2 time=382.719 maxrss_mb=99931.5 | sha fb795d6815a9
+    main thread: user 140.534 sys 80.096 s, voluntary cs 306941, involuntary cs 1453558
+    main thread: setup before the recursion 0.024 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3913
+    pipeline: 26 stages; stage threads 1..25 working 595.6 s, spinning in nodes 1377.2 s, spinning between nodes 3243.9 s, napping 4348.1 s; stage 0 (main) in nodes 110.8 s, of it leaf 39.2 s, waiting 45.9 s
+05:05:37 disk36: rc=0 wall 412.45 user 9615.04 sys 577.17 maxrss_kb 57116804 | 6.001 ns/step | 24.71 cores | certificate: OK | N=68719476736 bits=64 mod4=2 time=412.288 maxrss_mb=55778.1 | sha fb795d6815a9
+    main thread: user 141.847 sys 88.219 s, voluntary cs 300464, involuntary cs 57320
+    main thread: setup before the recursion 0.093 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 7605
+    pipeline: 26 stages; stage threads 1..25 working 593.3 s, spinning in nodes 1356.8 s, spinning between nodes 3241.4 s, napping 5110.8 s; stage 0 (main) in nodes 103.4 s, of it leaf 36.7 s, waiting 52.7 s
+    main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.86 s 27.8 GB; load into RAM 8 1.09 s 7.1 GB; RAM subtree (A) 8 389.77 s 0.0 GB; store from RAM 8 1.75 s 11.2 GB; free buffers 8 0.00 s 0.0 GB; segment check 5 11.47 s 17.6 GB; manifest put 17 0.03 s 0.0 GB; disk add 8 9.63 s 47.0 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+    disk depths 4 (RAMK 67108864 limbs): 8 products 50.5 s (344.9 GB moved), adds 9.6 s; cached 3^K transforms 2 built, 4 reused (26.6 GB); prime 1800601582717598939
+05:12:24 disk36-fresh: rc=0 wall 407.56 user 9613.63 sys 574.12 maxrss_kb 54322864 | 5.930 ns/step | 24.99 cores | certificate: OK | N=68719476736 bits=64 mod4=2 time=407.406 maxrss_mb=53049.7 | sha fb795d6815a9
+    main thread: user 144.599 sys 86.605 s, voluntary cs 287530, involuntary cs 54675
+    main thread: setup before the recursion 0.093 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 9551
+    pipeline: 26 stages; stage threads 1..25 working 586.2 s, spinning in nodes 1401.6 s, spinning between nodes 3228.3 s, napping 4964.2 s; stage 0 (main) in nodes 106.6 s, of it leaf 37.2 s, waiting 54.8 s
+    main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.00 s 27.8 GB; load into RAM 8 1.68 s 7.1 GB; RAM subtree (A) 8 384.53 s 0.0 GB; store from RAM 8 2.68 s 11.2 GB; free buffers 8 0.05 s 0.0 GB; segment check 5 11.13 s 17.6 GB; manifest put 17 0.02 s 0.0 GB; disk add 8 9.59 s 47.0 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+    disk depths 4 (RAMK 67108864 limbs): 8 products 51.3 s (344.9 GB moved), adds 9.6 s; cached 3^K transforms 2 built, 4 reused (26.6 GB); prime 2119821145716772243
+05:19:10 disk36-O24: rc=0 wall 405.39 user 9624.35 sys 577.30 maxrss_kb 56873436 | 5.899 ns/step | 25.16 cores | certificate: OK | N=68719476736 bits=64 mod4=2 time=405.238 maxrss_mb=55540.5 | sha fb795d6815a9
+    main thread: user 143.246 sys 87.526 s, voluntary cs 284217, involuntary cs 55313
+    main thread: setup before the recursion 0.093 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 8085
+    pipeline: 26 stages; stage threads 1..25 working 588.4 s, spinning in nodes 1412.5 s, spinning between nodes 3227.8 s, napping 4897.4 s; stage 0 (main) in nodes 107.3 s, of it leaf 37.2 s, waiting 54.3 s
+    main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.83 s 27.8 GB; load into RAM 8 1.09 s 7.1 GB; RAM subtree (A) 8 383.15 s 0.0 GB; store from RAM 8 1.77 s 11.2 GB; free buffers 8 0.00 s 0.0 GB; segment check 5 11.13 s 17.6 GB; manifest put 17 0.03 s 0.0 GB; disk add 8 9.47 s 47.0 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+    disk depths 4 (RAMK 67108864 limbs): 8 products 51.1 s (344.9 GB moved), adds 9.5 s; cached 3^K transforms 2 built, 4 reused (26.6 GB); prime 1690034425133323729
+05:19:10 (4) test_cert.sh with the pipeline (the disk-product fault before a kill, OOC_FAULT=2)
+1. true runs: 32 accepted with the reference output, 0 bad
+2. injected faults: 6 caught, 0 missed (10 runs where the hook did not fire)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  not tested: no disk product had finished at the kill (w=0)
+  not tested: no disk product had finished at the kill (w=5)
+  not tested: no disk product had finished at the kill (w=20)
+3. kill and resume: 3 of 3 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed (RAM product), 0 caught, 0 bad, 3 not tested (disk product; control 1)
+test_cert exit 1
+05:25:12 done

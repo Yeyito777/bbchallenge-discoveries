@@ -1,0 +1,4 @@
+-t3 0: N=268435456 bits=157024679 mod4=2 time=18.504 mul=15.190 Ginstr=70.76 Gcyc=51.12 mulGinstr=58.96 mulGcyc=42.54 powGinstr=6.14 npow=21
+-t3 4: N=268435456 bits=157024679 mod4=2 time=21.301 mul=15.656 Ginstr=75.12 Gcyc=52.87 mulGinstr=53.83 mulGcyc=38.64 powGinstr=16.31 npow=320
+-t3 4 -f 0.3333,0.3333: N=268435456 bits=157024679 mod4=2 time=18.877 mul=14.543 Ginstr=72.78 Gcyc=49.42 mulGinstr=56.15 mulGcyc=38.62 powGinstr=11.81 npow=59
+-t3 512: N=268435456 bits=157024679 mod4=2 time=18.459 mul=13.413 Ginstr=75.35 Gcyc=52.82 mulGinstr=53.58 mulGcyc=38.61 powGinstr=16.31 npow=377

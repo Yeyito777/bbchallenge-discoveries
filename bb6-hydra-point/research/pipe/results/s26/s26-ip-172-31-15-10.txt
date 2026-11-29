@@ -1,0 +1,136 @@
+CPU(s):                                  64
+Model name:                              Neoverse-V2
+ns/step 1.050, gap 300 us between products, 0.40 s per point; pool unpinned, team on cpus 0..
+K=16384 q=25968 x 25969 limbs: np 5, 116 bits, transform 2^15, cached transform 1 MB (built in 0.00 s); window 1.101 ms
+  one thread:    2.687 ms per product (2.44 of the window), processor 2.800 ms
+  pool  8:    2.709 ms per product (2.46 of the window), processor    2.798 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:    2.694 ms per product (2.45 of the window), processor    2.783 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.97)
+  pool  5:    2.686 ms per product (2.44 of the window), processor    2.775 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.97)
+  pool  4:    2.680 ms per product (2.43 of the window), processor    2.768 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.97)
+  pool  3:    2.676 ms per product (2.43 of the window), processor    2.764 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.97)
+  team  3:    1.018 ms per product (0.92 of the window), processor    3.059 ms (3.01 cpus busy on average; time efficiency 0.88, processor efficiency 0.88); phases % residues/transforms/CRT 14/59/27, sleepers at post 291 of 291
+  team  4:    0.916 ms per product (0.83 of the window), processor    3.652 ms (3.99 cpus busy on average; time efficiency 0.73, processor efficiency 0.74); phases % residues/transforms/CRT 12/65/23, sleepers at post 314 of 314
+  team  5:    0.562 ms per product (0.51 of the window), processor    2.630 ms (4.68 cpus busy on average; time efficiency 0.96, processor efficiency 1.02); phases % residues/transforms/CRT 15/55/29, sleepers at post 434 of 434
+  team  6:    0.521 ms per product (0.47 of the window), processor    3.017 ms (5.79 cpus busy on average; time efficiency 0.86, processor efficiency 0.89); phases % residues/transforms/CRT 14/59/26, sleepers at post 455 of 455
+  team  8:    0.472 ms per product (0.43 of the window), processor    3.702 ms (7.84 cpus busy on average; time efficiency 0.71, processor efficiency 0.73); phases % residues/transforms/CRT 12/65/21, sleepers at post 481 of 481
+K=16384 q=16384 x 25969 limbs: np 5, 116 bits, transform 2^15, cached transform 1 MB (built in 0.00 s); window 1.101 ms
+  one thread:    2.104 ms per product (1.91 of the window), processor 2.178 ms
+  pool  8:    2.126 ms per product (1.93 of the window), processor    2.200 ms (1.04 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:    2.111 ms per product (1.92 of the window), processor    2.185 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.96)
+  pool  5:    2.105 ms per product (1.91 of the window), processor    2.178 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.97)
+  pool  4:    2.097 ms per product (1.90 of the window), processor    2.171 ms (1.04 cpus busy on average; time efficiency 0.25, processor efficiency 0.97)
+  pool  3:    2.096 ms per product (1.90 of the window), processor    2.166 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.97)
+  team  3:    0.799 ms per product (0.73 of the window), processor    2.224 ms (2.78 cpus busy on average; time efficiency 0.88, processor efficiency 0.95); phases % residues/transforms/CRT 11/61/28, sleepers at post 346 of 346
+  team  4:    0.722 ms per product (0.66 of the window), processor    2.845 ms (3.94 cpus busy on average; time efficiency 0.73, processor efficiency 0.74); phases % residues/transforms/CRT 9/67/23, sleepers at post 371 of 371
+  team  5:    0.439 ms per product (0.40 of the window), processor    2.028 ms (4.62 cpus busy on average; time efficiency 0.96, processor efficiency 1.04); phases % residues/transforms/CRT 13/56/30, sleepers at post 502 of 502
+  team  6:    0.411 ms per product (0.37 of the window), processor    2.347 ms (5.71 cpus busy on average; time efficiency 0.85, processor efficiency 0.90); phases % residues/transforms/CRT 11/60/27, sleepers at post 520 of 520
+  team  8:    0.374 ms per product (0.34 of the window), processor    2.917 ms (7.80 cpus busy on average; time efficiency 0.70, processor efficiency 0.72); phases % residues/transforms/CRT 9/66/22, sleepers at post 546 of 546
+K=32768 q=51936 x 51937 limbs: np 5, 116 bits, transform 2^16, cached transform 2 MB (built in 0.00 s); window 2.202 ms
+  one thread:    5.507 ms per product (2.50 of the window), processor 5.688 ms
+  pool  8:    5.516 ms per product (2.50 of the window), processor    5.704 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.97)
+  pool  6:    5.498 ms per product (2.50 of the window), processor    5.687 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.97)
+  pool  5:    5.493 ms per product (2.49 of the window), processor    5.680 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.97)
+  pool  4:    5.485 ms per product (2.49 of the window), processor    5.672 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.97)
+  pool  3:    5.482 ms per product (2.49 of the window), processor    5.669 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.97)
+  team  3:    2.088 ms per product (0.95 of the window), processor    6.290 ms (3.01 cpus busy on average; time efficiency 0.88, processor efficiency 0.88); phases % residues/transforms/CRT 13/60/27, sleepers at post 164 of 164
+  team  4:    1.870 ms per product (0.85 of the window), processor    7.482 ms (4.00 cpus busy on average; time efficiency 0.74, processor efficiency 0.74); phases % residues/transforms/CRT 11/66/22, sleepers at post 179 of 179
+  team  5:    1.142 ms per product (0.52 of the window), processor    5.685 ms (4.98 cpus busy on average; time efficiency 0.96, processor efficiency 0.97); phases % residues/transforms/CRT 15/55/29, sleepers at post 267 of 267
+  team  6:    1.059 ms per product (0.48 of the window), processor    6.312 ms (5.96 cpus busy on average; time efficiency 0.87, processor efficiency 0.87); phases % residues/transforms/CRT 13/60/26, sleepers at post 281 of 281
+  team  8:    0.957 ms per product (0.43 of the window), processor    7.571 ms (7.91 cpus busy on average; time efficiency 0.72, processor efficiency 0.73); phases % residues/transforms/CRT 11/66/22, sleepers at post 303 of 303
+K=65536 q=103872 x 103873 limbs: np 5, 116 bits, transform 2^17, cached transform 5 MB (built in 0.01 s); window 4.404 ms
+  one thread:   11.409 ms per product (2.59 of the window), processor 11.785 ms
+  pool  8:   11.483 ms per product (2.61 of the window), processor   11.868 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:   11.468 ms per product (2.60 of the window), processor   11.856 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.96)
+  pool  5:   11.456 ms per product (2.60 of the window), processor   11.846 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:   11.434 ms per product (2.60 of the window), processor   11.823 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.97)
+  pool  3:   11.429 ms per product (2.60 of the window), processor   11.817 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.97)
+  team  3:    4.380 ms per product (0.99 of the window), processor   13.181 ms (3.01 cpus busy on average; time efficiency 0.87, processor efficiency 0.87); phases % residues/transforms/CRT 13/61/26, sleepers at post 84 of 84
+  team  4:    3.936 ms per product (0.89 of the window), processor   15.732 ms (4.00 cpus busy on average; time efficiency 0.72, processor efficiency 0.73); phases % residues/transforms/CRT 11/68/22, sleepers at post 93 of 93
+  team  5:    2.370 ms per product (0.54 of the window), processor   11.798 ms (4.98 cpus busy on average; time efficiency 0.96, processor efficiency 0.97); phases % residues/transforms/CRT 14/57/29, sleepers at post 145 of 145
+  team  6:    2.196 ms per product (0.50 of the window), processor   13.122 ms (5.98 cpus busy on average; time efficiency 0.87, processor efficiency 0.87); phases % residues/transforms/CRT 13/61/26, sleepers at post 154 of 154
+  team  8:    1.997 ms per product (0.45 of the window), processor   15.810 ms (7.92 cpus busy on average; time efficiency 0.71, processor efficiency 0.72); phases % residues/transforms/CRT 10/68/21, sleepers at post 167 of 167
+K=131072 q=207744 x 207745 limbs: np 5, 112 bits, transform 2^18, cached transform 10 MB (built in 0.01 s); window 8.808 ms
+  one thread:   24.332 ms per product (2.76 of the window), processor 25.166 ms
+  pool  8:   24.632 ms per product (2.80 of the window), processor   25.472 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:   24.748 ms per product (2.81 of the window), processor   25.587 ms (1.03 cpus busy on average; time efficiency 0.16, processor efficiency 0.95)
+  pool  5:   24.678 ms per product (2.80 of the window), processor   25.514 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.95)
+  pool  4:   24.705 ms per product (2.80 of the window), processor   25.545 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.95)
+  pool  3:   24.650 ms per product (2.80 of the window), processor   25.482 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.95)
+  team  3:    9.514 ms per product (1.08 of the window), processor   28.712 ms (3.02 cpus busy on average; time efficiency 0.85, processor efficiency 0.85); phases % residues/transforms/CRT 10/65/25, sleepers at post 41 of 41
+  team  4:    8.535 ms per product (0.97 of the window), processor   34.214 ms (4.01 cpus busy on average; time efficiency 0.71, processor efficiency 0.71); phases % residues/transforms/CRT 9/70/21, sleepers at post 45 of 45
+  team  5:    5.119 ms per product (0.58 of the window), processor   25.595 ms (5.00 cpus busy on average; time efficiency 0.95, processor efficiency 0.95); phases % residues/transforms/CRT 12/61/28, sleepers at post 72 of 72
+  team  6:    4.778 ms per product (0.54 of the window), processor   28.622 ms (5.99 cpus busy on average; time efficiency 0.85, processor efficiency 0.85); phases % residues/transforms/CRT 10/65/25, sleepers at post 77 of 77
+  team  8:    4.369 ms per product (0.50 of the window), processor   34.825 ms (7.97 cpus busy on average; time efficiency 0.70, processor efficiency 0.70); phases % residues/transforms/CRT 9/71/20, sleepers at post 83 of 83
+K=262144 q=415488 x 415489 limbs: np 5, 112 bits, transform 2^19, cached transform 20 MB (built in 0.02 s); window 17.616 ms
+  one thread:   50.713 ms per product (2.88 of the window), processor 52.436 ms
+  pool  8:   50.874 ms per product (2.89 of the window), processor   52.576 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:   50.827 ms per product (2.89 of the window), processor   52.531 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.97)
+  pool  5:   50.858 ms per product (2.89 of the window), processor   52.555 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:   50.866 ms per product (2.89 of the window), processor   52.564 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.96)
+  pool  3:   50.854 ms per product (2.89 of the window), processor   52.543 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.97)
+  team  3:   19.621 ms per product (1.11 of the window), processor   59.210 ms (3.02 cpus busy on average; time efficiency 0.86, processor efficiency 0.86); phases % residues/transforms/CRT 10/66/24, sleepers at post 20 of 20
+  team  4:   17.812 ms per product (1.01 of the window), processor   71.427 ms (4.01 cpus busy on average; time efficiency 0.71, processor efficiency 0.71); phases % residues/transforms/CRT 8/72/20, sleepers at post 22 of 22
+  team  5:   10.556 ms per product (0.60 of the window), processor   52.810 ms (5.00 cpus busy on average; time efficiency 0.96, processor efficiency 0.96); phases % residues/transforms/CRT 11/62/27, sleepers at post 37 of 37
+  team  6:    9.887 ms per product (0.56 of the window), processor   59.283 ms (6.00 cpus busy on average; time efficiency 0.85, processor efficiency 0.86); phases % residues/transforms/CRT 10/66/24, sleepers at post 39 of 39
+  team  8:    9.072 ms per product (0.51 of the window), processor   72.405 ms (7.98 cpus busy on average; time efficiency 0.70, processor efficiency 0.70); phases % residues/transforms/CRT 8/72/19, sleepers at post 42 of 42
+K=524288 q=830976 x 830977 limbs: np 5, 112 bits, transform 2^20, cached transform 40 MB (built in 0.05 s); window 35.232 ms
+  one thread:  106.203 ms per product (3.01 of the window), processor 109.895 ms
+  pool  8:  106.563 ms per product (3.02 of the window), processor  110.260 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:  106.434 ms per product (3.02 of the window), processor  110.120 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.96)
+  pool  5:  106.423 ms per product (3.02 of the window), processor  110.117 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:  106.401 ms per product (3.02 of the window), processor  110.086 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.96)
+  pool  3:  106.293 ms per product (3.02 of the window), processor  109.974 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.97)
+  team  3:   41.218 ms per product (1.17 of the window), processor  124.380 ms (3.02 cpus busy on average; time efficiency 0.86, processor efficiency 0.85); phases % residues/transforms/CRT 10/67/23, sleepers at post 10 of 10
+  team  4:   37.532 ms per product (1.07 of the window), processor  150.521 ms (4.01 cpus busy on average; time efficiency 0.71, processor efficiency 0.71); phases % residues/transforms/CRT 8/73/19, sleepers at post 11 of 11
+  team  5:   22.044 ms per product (0.63 of the window), processor  110.322 ms (5.00 cpus busy on average; time efficiency 0.96, processor efficiency 0.96); phases % residues/transforms/CRT 11/63/26, sleepers at post 18 of 18
+  team  6:   20.690 ms per product (0.59 of the window), processor  124.144 ms (6.00 cpus busy on average; time efficiency 0.86, processor efficiency 0.86); phases % residues/transforms/CRT 10/68/23, sleepers at post 19 of 19
+  team  8:   19.025 ms per product (0.54 of the window), processor  151.987 ms (7.99 cpus busy on average; time efficiency 0.70, processor efficiency 0.70); phases % residues/transforms/CRT 8/74/19, sleepers at post 21 of 21
+K=1048576 q=1661953 x 1661954 limbs: np 5, 112 bits, transform 2^21, cached transform 80 MB (built in 0.10 s); window 70.464 ms
+  one thread:  221.608 ms per product (3.14 of the window), processor 229.263 ms
+  pool  8:  224.083 ms per product (3.18 of the window), processor  231.832 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:  223.911 ms per product (3.18 of the window), processor  231.650 ms (1.03 cpus busy on average; time efficiency 0.16, processor efficiency 0.96)
+  pool  5:  223.956 ms per product (3.18 of the window), processor  231.685 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:  223.424 ms per product (3.17 of the window), processor  231.191 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.96)
+  pool  3:  223.493 ms per product (3.17 of the window), processor  231.300 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.96)
+  team  3:   86.569 ms per product (1.23 of the window), processor  261.225 ms (3.02 cpus busy on average; time efficiency 0.85, processor efficiency 0.85); phases % residues/transforms/CRT 9/69/22, sleepers at post 5 of 5
+  team  4:   79.104 ms per product (1.12 of the window), processor  317.245 ms (4.01 cpus busy on average; time efficiency 0.70, processor efficiency 0.70); phases % residues/transforms/CRT 7/74/18, sleepers at post 5 of 5
+  team  5:   46.544 ms per product (0.66 of the window), processor  232.933 ms (5.00 cpus busy on average; time efficiency 0.95, processor efficiency 0.95); phases % residues/transforms/CRT 10/65/24, sleepers at post 9 of 9
+  team  6:   43.848 ms per product (0.62 of the window), processor  263.164 ms (6.00 cpus busy on average; time efficiency 0.84, processor efficiency 0.84); phases % residues/transforms/CRT 9/69/22, sleepers at post 9 of 9
+  team  8:   40.483 ms per product (0.57 of the window), processor  323.436 ms (7.99 cpus busy on average; time efficiency 0.68, processor efficiency 0.69); phases % residues/transforms/CRT 7/75/18, sleepers at post 10 of 10
+K=1048576 q=1048576 x 1661954 limbs: np 5, 112 bits, transform 2^21, cached transform 80 MB (built in 0.10 s); window 70.464 ms
+  one thread:  173.997 ms per product (2.47 of the window), processor 179.978 ms
+  pool  8:  175.727 ms per product (2.49 of the window), processor  181.768 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:  175.482 ms per product (2.49 of the window), processor  181.478 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.96)
+  pool  5:  175.567 ms per product (2.49 of the window), processor  181.565 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:  175.360 ms per product (2.49 of the window), processor  181.364 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.96)
+  pool  3:  175.061 ms per product (2.48 of the window), processor  181.049 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.96)
+  team  3:   68.192 ms per product (0.97 of the window), processor  205.727 ms (3.02 cpus busy on average; time efficiency 0.85, processor efficiency 0.85); phases % residues/transforms/CRT 7/70/23, sleepers at post 6 of 6
+  team  4:   62.408 ms per product (0.89 of the window), processor  250.287 ms (4.01 cpus busy on average; time efficiency 0.70, processor efficiency 0.70); phases % residues/transforms/CRT 6/75/19, sleepers at post 7 of 7
+  team  5:   36.603 ms per product (0.52 of the window), processor  183.073 ms (5.00 cpus busy on average; time efficiency 0.95, processor efficiency 0.95); phases % residues/transforms/CRT 8/66/25, sleepers at post 11 of 11
+  team  6:   34.537 ms per product (0.49 of the window), processor  207.183 ms (6.00 cpus busy on average; time efficiency 0.84, processor efficiency 0.84); phases % residues/transforms/CRT 7/70/22, sleepers at post 12 of 12
+  team  8:   31.955 ms per product (0.45 of the window), processor  255.350 ms (7.99 cpus busy on average; time efficiency 0.68, processor efficiency 0.68); phases % residues/transforms/CRT 6/76/18, sleepers at post 13 of 13
+K=2097152 q=3323907 x 3323908 limbs: np 5, 112 bits, transform 2^22, cached transform 160 MB (built in 0.21 s); window 140.929 ms
+  one thread:  451.785 ms per product (3.21 of the window), processor 467.318 ms
+  pool  8:  457.023 ms per product (3.24 of the window), processor  472.760 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:  456.798 ms per product (3.24 of the window), processor  472.446 ms (1.03 cpus busy on average; time efficiency 0.16, processor efficiency 0.96)
+  pool  5:  456.728 ms per product (3.24 of the window), processor  472.123 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:  455.032 ms per product (3.23 of the window), processor  470.229 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.96)
+  pool  3:  454.299 ms per product (3.22 of the window), processor  469.743 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.96)
+  team  3:  176.749 ms per product (1.25 of the window), processor  533.251 ms (3.02 cpus busy on average; time efficiency 0.85, processor efficiency 0.85); phases % residues/transforms/CRT 9/70/21, sleepers at post 3 of 3
+  team  4:  161.683 ms per product (1.15 of the window), processor  648.452 ms (4.01 cpus busy on average; time efficiency 0.70, processor efficiency 0.70); phases % residues/transforms/CRT 7/75/18, sleepers at post 3 of 3
+  team  5:   94.866 ms per product (0.67 of the window), processor  474.781 ms (5.00 cpus busy on average; time efficiency 0.95, processor efficiency 0.95); phases % residues/transforms/CRT 10/66/24, sleepers at post 5 of 5
+  team  6:   89.477 ms per product (0.63 of the window), processor  536.818 ms (6.00 cpus busy on average; time efficiency 0.84, processor efficiency 0.84); phases % residues/transforms/CRT 9/70/21, sleepers at post 5 of 5
+  team  8:   82.815 ms per product (0.59 of the window), processor  661.726 ms (7.99 cpus busy on average; time efficiency 0.68, processor efficiency 0.68); phases % residues/transforms/CRT 7/76/17, sleepers at post 5 of 5
+K=4194304 q=6647814 x 6647815 limbs: np 5, 112 bits, transform 2^23, cached transform 320 MB (built in 0.42 s); window 281.857 ms
+  one thread:  921.255 ms per product (3.27 of the window), processor 952.496 ms
+  pool  8:  929.814 ms per product (3.30 of the window), processor  961.129 ms (1.03 cpus busy on average; time efficiency 0.12, processor efficiency 0.96)
+  pool  6:  929.856 ms per product (3.30 of the window), processor  961.236 ms (1.03 cpus busy on average; time efficiency 0.17, processor efficiency 0.96)
+  pool  5:  929.561 ms per product (3.30 of the window), processor  960.970 ms (1.03 cpus busy on average; time efficiency 0.20, processor efficiency 0.96)
+  pool  4:  927.651 ms per product (3.29 of the window), processor  959.419 ms (1.03 cpus busy on average; time efficiency 0.25, processor efficiency 0.96)
+  pool  3:  926.902 ms per product (3.29 of the window), processor  958.598 ms (1.03 cpus busy on average; time efficiency 0.33, processor efficiency 0.96)
+  team  3:  360.357 ms per product (1.28 of the window), processor 1087.239 ms (3.02 cpus busy on average; time efficiency 0.85, processor efficiency 0.85); phases % residues/transforms/CRT 9/70/21, sleepers at post 2 of 2
+  team  4:  330.785 ms per product (1.17 of the window), processor 1326.175 ms (4.01 cpus busy on average; time efficiency 0.70, processor efficiency 0.69); phases % residues/transforms/CRT 7/76/17, sleepers at post 2 of 2
+  team  5:  192.694 ms per product (0.68 of the window), processor  964.477 ms (5.01 cpus busy on average; time efficiency 0.96, processor efficiency 0.96); phases % residues/transforms/CRT 10/67/24, sleepers at post 3 of 3
+  team  6:  181.937 ms per product (0.65 of the window), processor 1091.496 ms (6.00 cpus busy on average; time efficiency 0.84, processor efficiency 0.84); phases % residues/transforms/CRT 9/71/21, sleepers at post 3 of 3
+  team  8:  168.716 ms per product (0.60 of the window), processor 1348.066 ms (7.99 cpus busy on average; time efficiency 0.68, processor efficiency 0.68); phases % residues/transforms/CRT 7/76/17, sleepers at post 3 of 3
+wall 68.47 s, user 152.75 s, sys 0.76 s, peak RSS 2387180 KB

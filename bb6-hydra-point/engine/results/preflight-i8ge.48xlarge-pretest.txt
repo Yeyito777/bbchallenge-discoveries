@@ -1,0 +1,40 @@
+PRETEST plan for the last square: 8 primes, 176 bits, l1 15 l2 23, 2-adic 41, headroom 8.6 bits, stores 33.26 TB, 4.29 GB per thread: inside the limits
+PRETEST square K=448507088733: 355433458474 x 355433458474 limbs (2.84 TB x 2.84 TB -> 5.69 TB) in 10718.4 s = 1.885 s per GB of product
+PRETEST h is the whole power (no truncation)                       ok
+PRETEST residues of h and Z streamed in 173.9 s (49.0 GB/s); primes 1900734690725877049, 2144028067093649183
+PRETEST h mod p1 == stored residue == 3^eh mod p1                  ok
+PRETEST h mod p2 == 3^eh mod p2                                    ok
+PRETEST Z mod p1 == 3^(2 eh) mod p1                                ok
+PRETEST Z mod p2 == 3^(2 eh) mod p2                                ok
+PRETEST Z low 1024 limbs == 3^(2 eh) mod 2^65536                   ok
+PRETEST h top 256 bits == those of 3^eh (MPFR)                     ok
+PRETEST Z top 256 bits == those of 3^(2 eh) (MPFR)                 ok
+PRETEST power K=448507088733 built in 20522.2 s: 448507088735 limbs (truncated to 448507088735)
+PRETEST power low 1024 limbs == 3^(64K) mod 2^65536                ok
+PRETEST power length <= L and its residue re-reads the same        ok
+disk products 8, 14687.5 s, 222173.6 GB moved; peak RSS see N= line
+PRETEST PASSED (0 failures)
+pretest maxrss_mb=932523.3
+	Command being timed: "bin/hydra -t 192 -O 192 -preth 48 -D /mnt/d0,/mnt/d1,/mnt/d2,/mnt/d3,/mnt/d4,/mnt/d5,/mnt/d6,/mnt/d7,/mnt/d8,/mnt/d9,/mnt/d10,/mnt/d11,/mnt/d12,/mnt/d13,/mnt/d14,/mnt/d15 -M 2000000000 -U 40 -v -G ~/pre.log -pretest 448507088733 -preL 448507088735"
+	User time (seconds): 352993.39
+	System time (seconds): 29283.25
+	Percent of CPU this job got: 1856%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:43:16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 954903872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 17759846
+	Voluntary context switches: 2265584634
+	Involuntary context switches: 680506
+	Swaps: 0
+	File system inputs: 274121333688
+	File system outputs: 230726182304
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

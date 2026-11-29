@@ -1,6 +1,6 @@
 # Release assets
 
-Large files, kept out of the source tree and attached to three GitHub releases. Each archive unpacks in place from the top of the repository: `tar --zstd -xf NAME.tar.zst -C .`. Check them first with `sha256sum -c SHA256SUMS`. Everything is under the MIT licence, Copyright (c) 2026 Yeyito (https://github.com/Yeyito777); each archive carries a copy of `LICENSE` at its top, the same file as in the repository.
+Large files, kept out of the source tree and attached to four GitHub releases. Each archive unpacks in place from the top of the repository: `tar --zstd -xf NAME.tar.zst -C .`. Check them first with `sha256sum -c SHA256SUMS`. Everything is under the MIT licence, Copyright (c) 2026 Yeyito (https://github.com/Yeyito777); each archive carries a copy of `LICENSE` at its top, the same file as in the repository.
 
 ## [v1](https://github.com/Yeyito777/bbchallenge-discoveries/releases/tag/v1): Wang tiles and BB^-
 
@@ -28,3 +28,12 @@ Large files, kept out of the source tree and attached to three GitHub releases. 
 | Name | Bytes | SHA-256 | What it is | Used by |
 |---|---:|---|---|---|
 | `evidence-logs-v3.tar.zst` | 359,469 | `94f2d889efa365a179f84e329673f517161991086d697434b6aa7e82efe0a448` | Per-job logs of the BB(6) exact-count run (707 jobs); kernel job logs, done markers and per-job C and Rust step counts for `1RB---_0RC0RD_1LD1RB_0LE0LC_1RA0LF_1LD1LE` (523 jobs); that run's near-miss log | Read only; `bb6-holdout-2/kernel/sum_counts.py` sums the counts |
+
+## [v4](https://github.com/Yeyito777/bbchallenge-discoveries/releases/tag/v4): the hydra point
+
+| Name | Bytes | SHA-256 | What it is | Used by |
+|---|---:|---|---|---|
+| `hydra-run-log.tar.zst` | 752,980 | `fcd64c5c15a0c98af653a8df2c751527ab1847bc3a46e2d8896b48e70b337360` | `bb6-hydra-point/run/run.log`: the second machine's chain log, from the resume at 75% to the certificate (every subtree, product, checkpoint and certificate segment, timestamped) | Read only; `bb6-hydra-point/METHOD.md` section 5 |
+| `hydra-engine-history.bundle` | 1,404,364 | `af1483195cff52b124b21c266dc5e022a6cdca7901adca4ba752c46604366067` | Git history of every engine branch, 173 commits (`git clone -b opt1-hybrid hydra-engine-history.bundle`). The run's source is `opt1-hybrid` at `2bf78fb`; an AWS account number is redacted throughout | `bb6-hydra-point/METHOD.md` section 4 |
+
+The bundle is not a tar archive: clone it with git.

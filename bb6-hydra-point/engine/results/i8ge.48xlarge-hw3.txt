@@ -1,0 +1,77 @@
+== 03:10:55 CPU(s): 192;Model name: Neoverse-V2;Thread(s) per core: 1;L3 cache: 72 MiB (2 instances); THP=[always] madvise never
+== 03:10:55 test
+272 checks, 0 failures
+== 03:12:49 drives: 16
+== 03:12:49 fio
+  fio write 1M qd32 25s:   WRITE: bw=23.6GiB/s (25.3GB/s), 23.6GiB/s-23.6GiB/s (25.3GB/s-25.3GB/s), io=590GiB (633GB), run=25012-25012msec
+  fio read 1M qd32 25s:    READ: bw=47.3GiB/s (50.8GB/s), 47.3GiB/s-47.3GiB/s (50.8GB/s-50.8GB/s), io=1183GiB (1270GB), run=25006-25006msec
+  fio randrw 512k qd32 25s:    READ: bw=23.4GiB/s (25.1GB/s), 23.4GiB/s-23.4GiB/s (25.1GB/s-25.1GB/s), io=585GiB (628GB), run=25011-25011msec
+  fio randrw 512k qd32 25s:   WRITE: bw=23.4GiB/s (25.1GB/s), 23.4GiB/s-23.4GiB/s (25.1GB/s-25.1GB/s), io=585GiB (628GB), run=25011-25011msec
+  fio randrw 4M qd16 120s:    READ: bw=22.7GiB/s (24.3GB/s), 22.7GiB/s-22.7GiB/s (24.3GB/s-24.3GB/s), io=2719GiB (2919GB), run=120012-120012msec
+  fio randrw 4M qd16 120s:   WRITE: bw=22.6GiB/s (24.3GB/s), 22.6GiB/s-22.6GiB/s (24.3GB/s-24.3GB/s), io=2715GiB (2916GB), run=120012-120012msec
+== 03:16:09 hydra E=34 -t 192 
+cpus 192, cores 192, ccx 96, spinning threads 25, teams 5 of size 6, cores used 50
+main thread: user 27.468 sys 7.131 s, voluntary cs 7913, involuntary cs 59
+N=17179869184 bits=10049579244 mod4=1 time=34.916 maxrss_mb=28113.8
+== 03:16:44 hydra E=34 -t 192 -T 1
+cpus 192, cores 192, ccx 96, spinning threads 25, teams 0 of size 1, cores used 25
+main thread: user 29.834 sys 12.144 s, voluntary cs 5443, involuntary cs 84
+N=17179869184 bits=10049579244 mod4=1 time=42.142 maxrss_mb=28149.1
+== 03:17:26 hydra E=36 -t 192 
+cpus 192, cores 192, ccx 96, spinning threads 27, teams 5 of size 6, cores used 52
+main thread: user 109.288 sys 29.465 s, voluntary cs 41088, involuntary cs 488
+N=68719476736 bits=40198316963 mod4=2 time=141.076 maxrss_mb=106707.1
+== 03:19:47 hydra E=36 -t 192 -T 1
+cpus 192, cores 192, ccx 96, spinning threads 27, teams 0 of size 1, cores used 27
+main thread: user 119.908 sys 48.373 s, voluntary cs 41779, involuntary cs 503
+N=68719476736 bits=40198316963 mod4=2 time=170.798 maxrss_mb=106580.8
+== 03:22:38 hydra E=37 -t 192
+cpus 192, cores 192, ccx 96, spinning threads 28, teams 5 of size 6, cores used 53
+main thread: user 219.930 sys 57.878 s, voluntary cs 89674, involuntary cs 1396
+precomp 11776.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s
+   0   2147483648            1      0.000      0.000      0.000      0.000
+   1   1073741824            2      0.000      0.000      0.000      0.000
+n  2    536870912            4      0.000      0.145     42.406      0.000
+n  3    268435456            8      0.000      0.304     78.370      0.000
+n  4    134217728           16      0.000      0.390     95.251      0.000
+P  5     67108864           32      0.000      0.456     81.668      0.000
+P  6     33554432           64      0.000      0.572     81.297      0.000
+P  7     16777216          128      0.000      0.672     87.581      0.000
+P  8      8388608          256      0.000      0.560     84.913      0.000
+P  9      4194304          512      0.000      0.594     83.917      0.000
+P 10      2097152         1024      0.000      0.701     82.773      0.000
+P 11      1048576         2048      0.000      0.847     79.463      0.000
+P 12       524288         4096      0.000      1.046     75.826      0.000
+P 13       262144         8192      0.000      1.342     72.295      0.000
+P 14       131072        16384      0.000      1.889     71.052      0.000
+P 15        65536        32768      0.000      3.193     69.708      0.000
+P 16        32768        65536      0.000      6.932     71.292      0.017
+P 17        16384       131072      0.000      3.092     79.049      0.255
+P 18         8192       262144      0.000      2.085     59.373      0.119
+P 19         4096       524288      0.000      2.116     63.276      0.088
+P 20         2048      1048576      0.000      2.516     69.839      0.087
+P 21         1024      2097152      0.000      2.902     93.905      0.335
+P 22          512      4194304      0.000      2.822    134.469      0.815
+n 23          256      8388608      0.000      2.879    235.740     69.790
+n 24          128     16777216      0.000      0.000    158.335      0.000
+n 25           64     33554432      0.000      0.000    109.094      0.000
+n 26           32     67108864      0.000      0.000     75.213      0.000
+n 27           16    134217728      0.000      0.000      0.000      0.000
+n 28            8            0      0.000      0.000      0.000      0.000
+n 29            4            0      0.000      0.000      0.000      0.000
+n 30            2            0      0.000      0.000      0.000      0.000
+n 31            1            0      0.000      0.000      0.000      0.000
+N=137438953472 bits=80396633923 mod4=0 time=284.482 maxrss_mb=201906.5
+== 03:27:23 ooc check files
+an=134217728 bn=134217729 np=6 bits=136 l1=10 l2=17 Rout=1024 time=2.694 (p1 0.712 p2 0.618 p3 1.229 fix 0.133) store=12.88 GB io=47.26 GB (22.0x out) 17.54 GB/s flint=30.148 ok
+== 03:27:58 ooc 4294967296 4294967296 -l2 20
+an=4294967296 bn=4294967296 np=8 bits=176 l1=12 l2=20 Rout=3072 time=52.043 (p1 16.770 p2 20.498 p3 10.988 fix 3.771) store=412.32 GB io=1512.22 GB (22.0x out) 29.06 GB/s
+== 03:29:25 ooc 8589934592 8589934592 -l2 21
+an=8589934592 bn=8589934592 np=8 bits=176 l1=12 l2=21 Rout=3072 time=109.913 (p1 33.777 p2 43.750 p3 24.876 fix 7.486) store=824.63 GB io=3024.44 GB (22.0x out) 27.52 GB/s
+== 03:32:25 ooc 17179869184 17179869184 -l2 21
+an=17179869184 bn=17179869184 np=8 bits=176 l1=13 l2=21 Rout=6144 time=221.143 (p1 69.208 p2 80.829 p3 56.279 fix 14.796) store=1649.27 GB io=6048.88 GB (22.0x out) 27.35 GB/s
+== 03:38:21 mulbench 1 thread
+n=2^22 limbs gmp=1.949e+00 s flint=8.111e-01 s  ratio=2.40  flint ns/limb(out)=96.69 ok
+n=2^24 limbs gmp=7.209e+00 s flint=3.385e+00 s  ratio=2.13  flint ns/limb(out)=100.87 ok
+DONE

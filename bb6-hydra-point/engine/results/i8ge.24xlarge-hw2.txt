@@ -1,0 +1,30 @@
+== CPU(s): 96;Model name: Neoverse-V2;Thread(s) per core: 1;L3 cache: 36 MiB (1 instance); THP=[always] madvise never
+== test
+272 checks, 0 failures
+== hydra E=30 -t 96 
+main thread: user 2.235 sys 3.142 s, voluntary cs 8814, involuntary cs 34258
+N=1073741824 bits=628098706 mod4=0 time=6.686 maxrss_mb=1947.1
+== hydra E=30 -t 96 -T 1
+main thread: user 1.779 sys 0.766 s, voluntary cs 530, involuntary cs 16728
+N=1073741824 bits=628098706 mod4=0 time=2.583 maxrss_mb=1946.8
+== hydra E=30 -t 96 -T 1 -L 0
+main thread: user 2.076 sys 0.476 s, voluntary cs 551, involuntary cs 16783
+N=1073741824 bits=628098706 mod4=0 time=2.593 maxrss_mb=1947.2
+== hydra E=30 -t 96 -R 16
+main thread: user 2.249 sys 3.445 s, voluntary cs 10726, involuntary cs 36191
+N=1073741824 bits=628098706 mod4=0 time=7.288 maxrss_mb=1947.3
+== hydra E=30 -t 96 -A 1000000000000
+main thread: user 2.302 sys 3.263 s, voluntary cs 9131, involuntary cs 35399
+N=1073741824 bits=628098706 mod4=0 time=6.986 maxrss_mb=1945.8
+== hydra E=32 -t 96 
+main thread: user 8.966 sys 13.380 s, voluntary cs 39462, involuntary cs 142069
+N=4294967296 bits=2512394814 mod4=1 time=28.291 maxrss_mb=7085.8
+== hydra E=32 -t 96 -T 1
+main thread: user 7.063 sys 3.145 s, voluntary cs 1711, involuntary cs 67117
+N=4294967296 bits=2512394814 mod4=1 time=10.351 maxrss_mb=7094.1
+== hydra E=32 -t 96 -T 1 -L 0
+main thread: user 8.107 sys 2.138 s, voluntary cs 1353, involuntary cs 67489
+N=4294967296 bits=2512394814 mod4=1 time=10.409 maxrss_mb=7084.5
+== hydra E=32 -t 96 -R 16
+main thread: user 8.758 sys 12.195 s, voluntary cs 25569, involuntary cs 1949905
+N=4294967296 bits=2512394814 mod4=1 time=31.937 maxrss_mb=7200.6

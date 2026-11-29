@@ -1,0 +1,4 @@
+fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries
+fusetest: 500 products, 0 bad, 0 not applicable, 4672 chunk carries
+== test.sh PIPE=-PK 512 -PC 16 -TF 1 8 -PI 1000 -SM 1 SMCONFIGS='' (every standard config): 272 checks, 0 failures
+== test.sh PIPE=-PK 512 -PC 16 -TF 1 8 -PI 1000 -SM 1 -SMF 1 CONFIGS='-l 1' (and the SM block): 272 checks, 0 failures

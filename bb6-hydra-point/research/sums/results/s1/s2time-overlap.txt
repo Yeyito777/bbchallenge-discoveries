@@ -1,0 +1,10 @@
+== E=34 -PK 256 -PC 16 -k 256 -TL 256 -PI 1000 -SM 1
+pipeline: K <= 256, c 16, mode 0, 26 stages, splits in units of 16, B(r, K) nodes
+chain pool and disk products on 1 cpus free of spinning threads
+cpus 48, cores 48, ccx 48, spinning threads 47, teams 0 of size 2, cores used 47
+team sizes by K:
+== E=36 -PK 256 -PC 16 -k 256 -TL 256 -PI 1000 -SM 1
+pipeline: K <= 256, c 16, mode 0, 26 stages, splits in units of 16, B(r, K) nodes
+chain pool and disk products on 0 cpus free of spinning threads
+cpus 48, cores 48, ccx 48, spinning threads 49, teams 0 of size 2, cores used 48
+team sizes by K:

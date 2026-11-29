@@ -1,0 +1,3 @@
+gpu_ntt.o
+libgpuntt.a
+bench_ntt

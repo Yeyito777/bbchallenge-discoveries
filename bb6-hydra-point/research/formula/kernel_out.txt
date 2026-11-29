@@ -1,0 +1,35 @@
+base 2, depth <= 11, prefix length 4096
+  depth  0: kernel elements     1, distinct     1, GF(2) rank     1
+  depth  1: kernel elements     3, distinct     3, GF(2) rank     3
+  depth  2: kernel elements     7, distinct     7, GF(2) rank     7
+  depth  3: kernel elements    15, distinct    15, GF(2) rank    15
+  depth  4: kernel elements    31, distinct    31, GF(2) rank    31
+  depth  5: kernel elements    63, distinct    63, GF(2) rank    63
+  depth  6: kernel elements   127, distinct   127, GF(2) rank   127
+  depth  7: kernel elements   255, distinct   255, GF(2) rank   255
+  depth  8: kernel elements   511, distinct   511, GF(2) rank   511
+  depth  9: kernel elements  1023, distinct  1023, GF(2) rank  1023
+  depth 10: kernel elements  2047, distinct  2047, GF(2) rank  2047
+  depth 11: kernel elements  4095, distinct  4095, GF(2) rank  4095
+base 3, depth <= 7, prefix length 4096
+  depth  0: kernel elements     1, distinct     1, GF(2) rank     1
+  depth  1: kernel elements     4, distinct     4, GF(2) rank     4
+  depth  2: kernel elements    13, distinct    13, GF(2) rank    13
+  depth  3: kernel elements    40, distinct    40, GF(2) rank    40
+  depth  4: kernel elements   121, distinct   121, GF(2) rank   121
+  depth  5: kernel elements   364, distinct   364, GF(2) rank   364
+  depth  6: kernel elements  1093, distinct  1093, GF(2) rank  1093
+  depth  7: kernel elements  3280, distinct  3280, GF(2) rank  3280
+base 5, depth <= 5, prefix length 4096
+  depth  0: kernel elements     1, distinct     1, GF(2) rank     1
+  depth  1: kernel elements     6, distinct     6, GF(2) rank     6
+  depth  2: kernel elements    31, distinct    31, GF(2) rank    31
+  depth  3: kernel elements   156, distinct   156, GF(2) rank   156
+  depth  4: kernel elements   781, distinct   781, GF(2) rank   781
+  depth  5: kernel elements  3906, distinct  3906, GF(2) rank  3906
+base 6, depth <= 4, prefix length 4096
+  depth  0: kernel elements     1, distinct     1, GF(2) rank     1
+  depth  1: kernel elements     7, distinct     7, GF(2) rank     7
+  depth  2: kernel elements    43, distinct    43, GF(2) rank    43
+  depth  3: kernel elements   259, distinct   259, GF(2) rank   259
+  depth  4: kernel elements  1555, distinct  1555, GF(2) rank  1555

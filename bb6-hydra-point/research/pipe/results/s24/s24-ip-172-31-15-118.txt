@@ -1,0 +1,964 @@
+CPU(s):                                  64
+Model name:                              Neoverse-V2
+== teambench 512 812 0 12 0.5 0,1,2,3,4,5,6,7,8,9,10,11,12 1 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 12 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8 9 10 11 12
+iso  worker product 11.21 us (team product 11.07, overhang 0.16); hand-over 0.18, hand-back 0.22 us; loop 11.65 us, processor 151.5 us per product; 42908 products; team preempted 12 times
+     residues   set-up 0.05  leader share 0.62  leader waits 0.96  helpers start 0.43/0.31  longest share 0.92  last end 1.33
+     transforms set-up 0.00  leader share 5.76  leader waits 0.70  helpers start 0.36/0.27  longest share 6.18  last end 6.47
+     CRT        set-up 0.00  leader share 2.63  leader waits 0.18  helpers start 0.33/0.19  longest share 2.80  last end 2.96
+     posts finding sleepers 0/0/0, leader yields 0; longest 33.6 us; by length (us from: count): 8.2:42311 12.3:584 16.4:6 24.6:6 32.8:1; last to finish (thread: phases): 0:12736 1:8441 2:7122 3:13014 4:22723 5:17856 6:78 7:74 8:765 9:1843 10:1510 11:42562
+in   worker product 11.60 us (team product 11.47, overhang 0.17); hand-over 0.24, hand-back 0.22 us; loop 12.35 us, processor 160.5 us per product; 40498 products; team preempted 1 times
+     residues   set-up 0.06  leader share 0.83  leader waits 0.77  helpers start 0.44/0.32  longest share 0.95  last end 1.32
+     transforms set-up 0.00  leader share 5.93  leader waits 0.88  helpers start 0.37/0.24  longest share 6.59  last end 6.86
+     CRT        set-up 0.00  leader share 2.61  leader waits 0.21  helpers start 0.35/0.21  longest share 2.78  last end 2.96
+     posts finding sleepers 0/0/0, leader yields 0; longest 31.2 us; by length (us from: count): 8.2:39910 12.3:577 16.4:9 24.6:2; last to finish (thread: phases): 0:13050 1:8393 2:9047 3:18161 4:10568 5:16892 6:320 7:115 8:1304 9:2234 10:2016 11:39394
+out  worker product 11.43 us (team product 11.29, overhang 0.16); hand-over 0.12, hand-back 0.21 us; loop 12.30 us, processor 159.9 us per product; 40658 products; team preempted 12 times
+     residues   set-up 0.06  leader share 0.64  leader waits 0.99  helpers start 0.43/0.31  longest share 0.94  last end 1.36
+     transforms set-up 0.00  leader share 5.82  leader waits 0.83  helpers start 0.35/0.27  longest share 6.38  last end 6.67
+     CRT        set-up 0.00  leader share 2.60  leader waits 0.18  helpers start 0.35/0.20  longest share 2.78  last end 2.95
+     posts finding sleepers 0/0/0, leader yields 0; longest 50.1 us; by length (us from: count): 8.2:40085 12.3:565 16.4:6 32.8:1 49.1:1; last to finish (thread: phases): 0:10796 1:8629 2:4915 3:20640 4:17107 5:13706 6:58 7:38 8:1501 9:2414 10:1569 11:40601
+both worker product 11.68 us (team product 11.54, overhang 0.17); hand-over 0.22, hand-back 0.21 us; loop 12.99 us, processor 168.8 us per product; 38506 products; team preempted 2 times
+     residues   set-up 0.06  leader share 0.83  leader waits 0.84  helpers start 0.44/0.32  longest share 0.95  last end 1.34
+     transforms set-up 0.00  leader share 6.09  leader waits 0.71  helpers start 0.39/0.24  longest share 6.65  last end 6.93
+     CRT        set-up 0.00  leader share 2.61  leader waits 0.23  helpers start 0.34/0.20  longest share 2.77  last end 2.95
+     posts finding sleepers 0/0/0, leader yields 0; longest 33.0 us; by length (us from: count): 8.2:37951 12.3:534 16.4:19 24.6:1 32.8:1; last to finish (thread: phases): 0:13371 1:7376 2:12061 3:14141 4:12433 5:15945 6:237 7:74 8:2741 9:1943 10:1439 11:33757
+wall 2.06 s, user 26.20 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 512 812 0 10 0.5 0,1,2,3,4,5,6,7,8,9,10 1 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 10 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8 9 10
+iso  worker product 11.84 us (team product 11.70, overhang 0.15); hand-over 0.20, hand-back 0.13 us; loop 12.22 us, processor 134.4 us per product; 40917 products; team preempted 6 times
+     residues   set-up 0.05  leader share 0.86  leader waits 0.81  helpers start 0.47/0.38  longest share 0.98  last end 1.43
+     transforms set-up 0.00  leader share 5.81  leader waits 0.67  helpers start 0.38/0.26  longest share 6.24  last end 6.52
+     CRT        set-up 0.00  leader share 3.17  leader waits 0.18  helpers start 0.34/0.19  longest share 3.28  last end 3.46
+     posts finding sleepers 0/0/0, leader yields 0; longest 50.2 us; by length (us from: count): 8.2:36118 12.3:4770 16.4:27 24.6:1 49.1:1; last to finish (thread: phases): 0:13150 1:3093 2:14979 3:10387 4:9200 5:26304 6:788 7:4477 8:1681 9:38692
+in   worker product 12.04 us (team product 11.91, overhang 0.15); hand-over 0.13, hand-back 0.12 us; loop 12.67 us, processor 139.3 us per product; 39470 products; team preempted 3 times
+     residues   set-up 0.05  leader share 1.05  leader waits 0.62  helpers start 0.44/0.35  longest share 1.00  last end 1.43
+     transforms set-up 0.00  leader share 5.97  leader waits 0.69  helpers start 0.41/0.27  longest share 6.38  last end 6.71
+     CRT        set-up 0.00  leader share 3.18  leader waits 0.20  helpers start 0.34/0.21  longest share 3.26  last end 3.47
+     posts finding sleepers 0/0/0, leader yields 0; longest 24.8 us; by length (us from: count): 8.2:33072 12.3:6386 16.4:11 24.6:1; last to finish (thread: phases): 0:18497 1:4339 2:15919 3:6222 4:5411 5:22640 6:1151 7:4921 8:472 9:38838
+out  worker product 12.10 us (team product 11.96, overhang 0.15); hand-over 0.13, hand-back 0.12 us; loop 12.90 us, processor 141.9 us per product; 38758 products; team preempted 18 times
+     residues   set-up 0.05  leader share 0.93  leader waits 0.82  helpers start 0.52/0.43  longest share 0.99  last end 1.49
+     transforms set-up 0.00  leader share 5.88  leader waits 0.79  helpers start 0.40/0.27  longest share 6.43  last end 6.72
+     CRT        set-up 0.00  leader share 3.18  leader waits 0.16  helpers start 0.35/0.21  longest share 3.26  last end 3.47
+     posts finding sleepers 0/0/0, leader yields 0; longest 48.7 us; by length (us from: count): 8.2:28568 12.3:10183 16.4:5 24.6:1 32.8:1; last to finish (thread: phases): 0:14832 1:3103 2:10761 3:11348 4:9352 5:23281 6:617 7:4600 8:876 9:37504
+both worker product 12.27 us (team product 12.14, overhang 0.15); hand-over 0.21, hand-back 0.12 us; loop 13.51 us, processor 148.6 us per product; 37017 products; team preempted 12 times
+     residues   set-up 0.05  leader share 1.07  leader waits 0.61  helpers start 0.45/0.36  longest share 1.01  last end 1.45
+     transforms set-up 0.00  leader share 6.09  leader waits 0.78  helpers start 0.40/0.27  longest share 6.58  last end 6.91
+     CRT        set-up 0.00  leader share 3.16  leader waits 0.20  helpers start 0.35/0.21  longest share 3.27  last end 3.48
+     posts finding sleepers 0/0/0, leader yields 0; longest 91.0 us; by length (us from: count): 8.2:26719 12.3:10258 16.4:27 24.6:8 32.8:4 65.5:1; last to finish (thread: phases): 0:14683 1:3503 2:16675 3:5648 4:4596 5:24706 6:761 7:4584 8:232 9:35663
+wall 2.06 s, user 22.18 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 512 812 0 8 0.5 0,1,2,3,4,5,6,7,8 1 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 8 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 12.47 us (team product 12.36, overhang 0.11); hand-over 0.13, hand-back 0.17 us; loop 12.82 us, processor 115.4 us per product; 38996 products; team preempted 0 times
+     residues   set-up 0.03  leader share 0.98  leader waits 1.06  helpers start 0.39/0.34  longest share 1.22  last end 1.61
+     transforms set-up 0.00  leader share 5.84  leader waits 0.38  helpers start 0.48/0.41  longest share 6.09  last end 6.54
+     CRT        set-up 0.00  leader share 3.79  leader waits 0.16  helpers start 0.26/0.18  longest share 3.78  last end 3.98
+     posts finding sleepers 0/0/0, leader yields 0; longest 27.0 us; by length (us from: count): 8.2:22815 12.3:16162 16.4:18 24.6:1; last to finish (thread: phases): 0:22101 1:13069 2:10937 3:17903 4:6309 5:5533 6:2150 7:38986
+in   worker product 12.74 us (team product 12.63, overhang 0.12); hand-over 0.20, hand-back 0.17 us; loop 13.43 us, processor 120.9 us per product; 37226 products; team preempted 9 times
+     residues   set-up 0.04  leader share 1.21  leader waits 0.81  helpers start 0.42/0.37  longest share 1.23  last end 1.64
+     transforms set-up 0.00  leader share 6.09  leader waits 0.36  helpers start 0.45/0.38  longest share 6.29  last end 6.74
+     CRT        set-up 0.00  leader share 3.81  leader waits 0.18  helpers start 0.28/0.19  longest share 3.78  last end 4.00
+     posts finding sleepers 0/0/0, leader yields 0; longest 44.6 us; by length (us from: count): 8.2:9566 12.3:27625 16.4:32 24.6:2 32.8:1; last to finish (thread: phases): 0:24595 1:9321 2:11343 3:14553 4:5747 5:7739 6:1728 7:36652
+out  worker product 12.87 us (team product 12.76, overhang 0.12); hand-over 0.18, hand-back 0.17 us; loop 13.76 us, processor 123.8 us per product; 36338 products; team preempted 0 times
+     residues   set-up 0.04  leader share 1.05  leader waits 1.04  helpers start 0.42/0.37  longest share 1.23  last end 1.65
+     transforms set-up 0.00  leader share 6.01  leader waits 0.54  helpers start 0.49/0.42  longest share 6.40  last end 6.89
+     CRT        set-up 0.00  leader share 3.83  leader waits 0.13  helpers start 0.28/0.19  longest share 3.78  last end 4.00
+     posts finding sleepers 0/0/0, leader yields 0; longest 25.0 us; by length (us from: count): 8.2:5140 12.3:31163 16.4:34 24.6:1; last to finish (thread: phases): 0:24936 1:10738 2:8852 3:15062 4:5189 5:5810 6:2091 7:36336
+both worker product 12.84 us (team product 12.73, overhang 0.12); hand-over 0.21, hand-back 0.17 us; loop 14.10 us, processor 126.9 us per product; 35453 products; team preempted 10 times
+     residues   set-up 0.04  leader share 1.21  leader waits 0.83  helpers start 0.44/0.38  longest share 1.24  last end 1.66
+     transforms set-up 0.00  leader share 6.06  leader waits 0.47  helpers start 0.44/0.37  longest share 6.34  last end 6.81
+     CRT        set-up 0.00  leader share 3.82  leader waits 0.17  helpers start 0.27/0.19  longest share 3.79  last end 4.00
+     posts finding sleepers 0/0/0, leader yields 0; longest 49.8 us; by length (us from: count): 8.2:4190 12.3:31226 16.4:34 24.6:1 32.8:1 49.1:1; last to finish (thread: phases): 0:22484 1:10687 2:8967 3:12842 4:5163 5:9306 6:2023 7:34887
+wall 2.06 s, user 18.16 s, sys 0.00 s, peak RSS 4208 KB
+== teambench 512 812 0 6 0.5 0,1,2,3,4,5,6 1 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 6 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6
+iso  worker product 13.42 us (team product 13.33, overhang 0.08); hand-over 0.16, hand-back 0.19 us; loop 13.83 us, processor 96.8 us per product; 36159 products; team preempted 6 times
+     residues   set-up 0.04  leader share 1.28  leader waits 0.71  helpers start 0.44/0.38  longest share 1.40  last end 1.78
+     transforms set-up 0.00  leader share 5.81  leader waits 0.44  helpers start 0.26/0.18  longest share 6.08  last end 6.30
+     CRT        set-up 0.00  leader share 4.89  leader waits 0.07  helpers start 0.21/0.14  longest share 4.84  last end 5.09
+     posts finding sleepers 0/0/0, leader yields 0; longest 125.2 us; by length (us from: count): 12.3:35970 16.4:188 98.3:1; last to finish (thread: phases): 0:36802 1:15554 2:17922 3:11782 4:6282 5:20135
+in   worker product 13.39 us (team product 13.29, overhang 0.08); hand-over 0.20, hand-back 0.19 us; loop 14.07 us, processor 98.5 us per product; 35539 products; team preempted 7 times
+     residues   set-up 0.04  leader share 1.42  leader waits 0.49  helpers start 0.35/0.29  longest share 1.40  last end 1.69
+     transforms set-up 0.00  leader share 5.92  leader waits 0.34  helpers start 0.26/0.18  longest share 6.05  last end 6.34
+     CRT        set-up 0.00  leader share 4.87  leader waits 0.11  helpers start 0.20/0.15  longest share 4.85  last end 5.06
+     posts finding sleepers 0/0/0, leader yields 0; longest 34.5 us; by length (us from: count): 12.3:35397 16.4:140 24.6:1 32.8:1; last to finish (thread: phases): 0:38378 1:21628 2:17758 3:8936 4:5469 5:14448
+out  worker product 13.38 us (team product 13.29, overhang 0.08); hand-over 0.20, hand-back 0.18 us; loop 14.32 us, processor 100.2 us per product; 34924 products; team preempted 6 times
+     residues   set-up 0.04  leader share 1.33  leader waits 0.67  helpers start 0.49/0.43  longest share 1.34  last end 1.79
+     transforms set-up 0.00  leader share 5.80  leader waits 0.37  helpers start 0.27/0.19  longest share 6.00  last end 6.23
+     CRT        set-up 0.00  leader share 4.89  leader waits 0.09  helpers start 0.19/0.12  longest share 4.89  last end 5.08
+     posts finding sleepers 0/0/0, leader yields 0; longest 25.5 us; by length (us from: count): 12.3:34777 16.4:146 24.6:1; last to finish (thread: phases): 0:27044 1:9319 2:14745 3:9733 4:13397 5:30534
+both worker product 13.69 us (team product 13.59, overhang 0.08); hand-over 0.20, hand-back 0.19 us; loop 14.98 us, processor 104.9 us per product; 33369 products; team preempted 8 times
+     residues   set-up 0.04  leader share 1.49  leader waits 0.55  helpers start 0.43/0.37  longest share 1.46  last end 1.83
+     transforms set-up 0.00  leader share 6.04  leader waits 0.39  helpers start 0.26/0.18  longest share 6.26  last end 6.49
+     CRT        set-up 0.00  leader share 4.90  leader waits 0.09  helpers start 0.20/0.14  longest share 4.88  last end 5.09
+     posts finding sleepers 0/0/0, leader yields 0; longest 31.6 us; by length (us from: count): 12.3:33150 16.4:216 24.6:3; last to finish (thread: phases): 0:32632 1:16477 2:16234 3:5616 4:7160 5:21988
+wall 2.06 s, user 14.14 s, sys 0.00 s, peak RSS 4192 KB
+== teambench 512 812 7 8 0.5 0,1,2,3,4,5,6,7,8 1 TB_CRT=1
+K=512 q=812 x 812 limbs, np 7, 160 bits, transform 2^10, team 8 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 12.26 us (team product 12.17, overhang 0.12); hand-over 0.21, hand-back 0.13 us; loop 12.66 us, processor 114.0 us per product; 39490 products; team preempted 2 times
+     residues   set-up 0.04  leader share 0.98  leader waits 1.25  helpers start 0.42/0.32  longest share 1.68  last end 1.90
+     transforms set-up 0.00  leader share 5.71  leader waits 0.45  helpers start 0.44/0.36  longest share 5.95  last end 6.32
+     CRT        set-up 0.00  leader share 3.59  leader waits 0.01  helpers start 0.21/0.13  longest share 3.14  last end 3.77
+     posts finding sleepers 0/0/0, leader yields 0; longest 31.9 us; by length (us from: count): 8.2:33279 12.3:6191 16.4:18 24.6:2; last to finish (thread: phases): 0:41277 1:3934 2:8560 3:5045 4:8753 5:4907 6:6509 7:39485
+in   worker product 12.41 us (team product 12.31, overhang 0.13); hand-over 0.15, hand-back 0.13 us; loop 13.00 us, processor 117.0 us per product; 38467 products; team preempted 8 times
+     residues   set-up 0.04  leader share 1.28  leader waits 0.97  helpers start 0.42/0.32  longest share 1.69  last end 1.92
+     transforms set-up 0.00  leader share 5.89  leader waits 0.37  helpers start 0.45/0.37  longest share 6.00  last end 6.46
+     CRT        set-up 0.00  leader share 3.59  leader waits 0.01  helpers start 0.22/0.14  longest share 3.15  last end 3.74
+     posts finding sleepers 0/0/0, leader yields 0; longest 24.0 us; by length (us from: count): 8.2:24367 12.3:14083 16.4:17; last to finish (thread: phases): 0:45862 1:3711 2:9074 3:2397 4:4499 5:3877 6:7522 7:38459
+out  worker product 12.45 us (team product 12.35, overhang 0.12); hand-over 0.14, hand-back 0.13 us; loop 13.25 us, processor 119.3 us per product; 37727 products; team preempted 2 times
+     residues   set-up 0.04  leader share 1.02  leader waits 1.22  helpers start 0.42/0.32  longest share 1.69  last end 1.91
+     transforms set-up 0.00  leader share 5.76  leader waits 0.58  helpers start 0.44/0.36  longest share 6.11  last end 6.49
+     CRT        set-up 0.00  leader share 3.59  leader waits 0.01  helpers start 0.23/0.14  longest share 3.13  last end 3.78
+     posts finding sleepers 0/0/0, leader yields 0; longest 35.7 us; by length (us from: count): 8.2:22741 12.3:14971 16.4:12 24.6:2 32.8:1; last to finish (thread: phases): 0:39796 1:5726 2:7424 3:5060 4:5621 5:5544 6:6289 7:37721
+both worker product 12.71 us (team product 12.61, overhang 0.13); hand-over 0.18, hand-back 0.13 us; loop 13.93 us, processor 125.4 us per product; 35895 products; team preempted 9 times
+     residues   set-up 0.04  leader share 1.29  leader waits 0.96  helpers start 0.42/0.32  longest share 1.70  last end 1.92
+     transforms set-up 0.00  leader share 6.01  leader waits 0.54  helpers start 0.45/0.37  longest share 6.26  last end 6.73
+     CRT        set-up 0.00  leader share 3.59  leader waits 0.01  helpers start 0.25/0.16  longest share 3.13  last end 3.76
+     posts finding sleepers 0/0/0, leader yields 0; longest 27.2 us; by length (us from: count): 8.2:7007 12.3:28851 16.4:36 24.6:1; last to finish (thread: phases): 0:46392 1:5935 2:5432 3:2975 4:4539 5:3168 6:3365 7:35879
+wall 2.06 s, user 18.16 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 512 512 0 8 0.5 0,1,2,3,4,5,6,7,8 1 TB_CRT=1
+K=512 q=512 x 812 limbs, np 6, 136 bits, transform 2^10, team 8 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 10.80 us (team product 10.70, overhang 0.11); hand-over 0.15, hand-back 0.15 us; loop 11.15 us, processor 100.4 us per product; 44829 products; team preempted 1 times
+     residues   set-up 0.03  leader share 0.60  leader waits 0.65  helpers start 0.35/0.26  longest share 0.70  last end 1.04
+     transforms set-up 0.00  leader share 5.63  leader waits 0.30  helpers start 0.24/0.18  longest share 5.78  last end 6.03
+     CRT        set-up 0.00  leader share 3.04  leader waits 0.31  helpers start 0.25/0.18  longest share 3.18  last end 3.36
+     posts finding sleepers 0/0/0, leader yields 0; longest 23.9 us; by length (us from: count): 8.2:44226 12.3:597 16.4:6; last to finish (thread: phases): 0:22319 1:14174 2:21396 3:14954 4:9201 5:7229 6:42084 7:3130
+in   worker product 11.17 us (team product 11.06, overhang 0.12); hand-over 0.22, hand-back 0.15 us; loop 11.78 us, processor 106.0 us per product; 42447 products; team preempted 14 times
+     residues   set-up 0.03  leader share 0.88  leader waits 0.34  helpers start 0.36/0.28  longest share 0.74  last end 1.06
+     transforms set-up 0.00  leader share 6.00  leader waits 0.36  helpers start 0.24/0.16  longest share 6.11  last end 6.40
+     CRT        set-up 0.00  leader share 3.07  leader waits 0.25  helpers start 0.25/0.17  longest share 3.15  last end 3.32
+     posts finding sleepers 0/0/0, leader yields 0; longest 19.2 us; by length (us from: count): 8.2:41857 12.3:578 16.4:12; last to finish (thread: phases): 0:22116 1:10036 2:14541 3:16935 4:20004 5:5385 6:36114 7:2210
+out  worker product 10.99 us (team product 10.88, overhang 0.11); hand-over 0.19, hand-back 0.14 us; loop 11.78 us, processor 106.0 us per product; 42438 products; team preempted 1 times
+     residues   set-up 0.03  leader share 0.62  leader waits 0.61  helpers start 0.35/0.27  longest share 0.70  last end 1.04
+     transforms set-up 0.00  leader share 5.73  leader waits 0.45  helpers start 0.23/0.17  longest share 5.97  last end 6.23
+     CRT        set-up 0.00  leader share 3.07  leader waits 0.25  helpers start 0.25/0.17  longest share 3.18  last end 3.35
+     posts finding sleepers 0/0/0, leader yields 0; longest 22.9 us; by length (us from: count): 8.2:41859 12.3:576 16.4:3; last to finish (thread: phases): 0:17523 1:18522 2:16472 3:13316 4:10742 5:7903 6:39649 7:3187
+both worker product 11.26 us (team product 11.15, overhang 0.12); hand-over 0.19, hand-back 0.15 us; loop 12.40 us, processor 111.6 us per product; 40333 products; team preempted 9 times
+     residues   set-up 0.03  leader share 0.88  leader waits 0.33  helpers start 0.36/0.27  longest share 0.75  last end 1.05
+     transforms set-up 0.00  leader share 6.08  leader waits 0.39  helpers start 0.25/0.17  longest share 6.27  last end 6.51
+     CRT        set-up 0.00  leader share 3.10  leader waits 0.20  helpers start 0.25/0.17  longest share 3.15  last end 3.32
+     posts finding sleepers 0/0/0, leader yields 0; longest 26.5 us; by length (us from: count): 8.2:39759 12.3:557 16.4:16 24.6:1; last to finish (thread: phases): 0:19211 1:14925 2:15609 3:13513 4:16839 5:5737 6:32518 7:2647
+wall 2.06 s, user 18.14 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 256 406 0 8 0.5 0,1,2,3,4,5,6,7,8 1 TB_CRT=1
+K=256 q=406 x 406 limbs, np 5, 112 bits, transform 2^9, team 8 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 6.82 us (team product 6.70, overhang 0.11); hand-over 0.11, hand-back 0.14 us; loop 7.12 us, processor 64.1 us per product; 70196 products; team preempted 1 times
+     residues   set-up 0.03  leader share 0.43  leader waits 0.92  helpers start 0.35/0.26  longest share 0.53  last end 0.88
+     transforms set-up 0.00  leader share 3.32  leader waits 0.14  helpers start 0.48/0.42  longest share 3.38  last end 3.85
+     CRT        set-up 0.00  leader share 1.49  leader waits 0.24  helpers start 0.24/0.17  longest share 1.55  last end 1.73
+     posts finding sleepers 0/0/0, leader yields 0; longest 23.5 us; by length (us from: count): 6.1:69601 8.2:579 12.3:15 16.4:1; last to finish (thread: phases): 0:42583 1:18377 2:10575 3:29906 4:38629 5:27 6:483 7:70008
+in   worker product 7.01 us (team product 6.89, overhang 0.10); hand-over 0.18, hand-back 0.14 us; loop 7.54 us, processor 67.9 us per product; 66301 products; team preempted 9 times
+     residues   set-up 0.04  leader share 0.66  leader waits 0.56  helpers start 0.37/0.29  longest share 0.58  last end 0.92
+     transforms set-up 0.00  leader share 3.53  leader waits 0.29  helpers start 0.37/0.30  longest share 3.57  last end 4.00
+     CRT        set-up 0.00  leader share 1.51  leader waits 0.20  helpers start 0.26/0.18  longest share 1.56  last end 1.74
+     posts finding sleepers 0/0/0, leader yields 0; longest 20.2 us; by length (us from: count): 6.1:65733 8.2:559 12.3:8 16.4:1; last to finish (thread: phases): 0:43161 1:19084 2:10417 3:24053 4:36924 5:25 6:2188 7:63051
+out  worker product 6.84 us (team product 6.72, overhang 0.11); hand-over 0.14, hand-back 0.14 us; loop 7.42 us, processor 66.8 us per product; 67373 products; team preempted 3 times
+     residues   set-up 0.04  leader share 0.44  leader waits 0.91  helpers start 0.36/0.27  longest share 0.53  last end 0.89
+     transforms set-up 0.00  leader share 3.33  leader waits 0.17  helpers start 0.48/0.41  longest share 3.41  last end 3.88
+     CRT        set-up 0.00  leader share 1.48  leader waits 0.23  helpers start 0.24/0.17  longest share 1.52  last end 1.71
+     posts finding sleepers 0/0/0, leader yields 0; longest 38.6 us; by length (us from: count): 6.1:66796 8.2:547 12.3:17 16.4:12 32.8:1; last to finish (thread: phases): 0:39723 1:24881 2:11340 3:31375 4:26749 5:20 6:798 7:67233
+both worker product 7.12 us (team product 7.00, overhang 0.10); hand-over 0.19, hand-back 0.14 us; loop 8.00 us, processor 72.0 us per product; 62523 products; team preempted 9 times
+     residues   set-up 0.04  leader share 0.68  leader waits 0.53  helpers start 0.40/0.31  longest share 0.59  last end 0.94
+     transforms set-up 0.00  leader share 3.59  leader waits 0.37  helpers start 0.34/0.26  longest share 3.71  last end 4.09
+     CRT        set-up 0.00  leader share 1.51  leader waits 0.18  helpers start 0.26/0.18  longest share 1.55  last end 1.74
+     posts finding sleepers 0/0/0, leader yields 0; longest 17.6 us; by length (us from: count): 6.1:61975 8.2:533 12.3:13 16.4:2; last to finish (thread: phases): 0:43468 1:24536 2:12890 3:20554 4:30279 5:122 6:1419 7:54301
+wall 2.06 s, user 18.11 s, sys 0.00 s, peak RSS 4200 KB
+== teambench 256 406 0 6 0.5 0,1,2,3,4,5,6 1 TB_CRT=1
+K=256 q=406 x 406 limbs, np 5, 112 bits, transform 2^9, team 6 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6
+iso  worker product 7.02 us (team product 6.90, overhang 0.10); hand-over 0.23, hand-back 0.15 us; loop 7.46 us, processor 52.2 us per product; 67069 products; team preempted 1 times
+     residues   set-up 0.04  leader share 0.72  leader waits 0.45  helpers start 0.43/0.38  longest share 0.65  last end 1.01
+     transforms set-up 0.00  leader share 3.40  leader waits 0.18  helpers start 0.26/0.19  longest share 3.41  last end 3.64
+     CRT        set-up 0.00  leader share 1.73  leader waits 0.26  helpers start 0.20/0.14  longest share 1.87  last end 2.01
+     posts finding sleepers 0/0/0, leader yields 0; longest 20.7 us; by length (us from: count): 6.1:66490 8.2:570 12.3:8 16.4:1; last to finish (thread: phases): 0:24888 1:28067 2:66263 3:10729 4:41991 5:29269
+in   worker product 7.24 us (team product 7.11, overhang 0.10); hand-over 0.16, hand-back 0.15 us; loop 7.73 us, processor 54.1 us per product; 64649 products; team preempted 12 times
+     residues   set-up 0.04  leader share 0.89  leader waits 0.35  helpers start 0.43/0.38  longest share 0.69  last end 1.06
+     transforms set-up 0.00  leader share 3.49  leader waits 0.23  helpers start 0.24/0.16  longest share 3.50  last end 3.79
+     CRT        set-up 0.00  leader share 1.71  leader waits 0.29  helpers start 0.22/0.16  longest share 1.86  last end 2.01
+     posts finding sleepers 0/0/0, leader yields 0; longest 21.6 us; by length (us from: count): 6.1:64069 8.2:567 12.3:11 16.4:2; last to finish (thread: phases): 0:28683 1:28591 2:26811 3:13518 4:86414 5:9930
+out  worker product 7.04 us (team product 6.92, overhang 0.10); hand-over 0.15, hand-back 0.14 us; loop 7.62 us, processor 53.4 us per product; 65589 products; team preempted 2 times
+     residues   set-up 0.04  leader share 0.70  leader waits 0.46  helpers start 0.41/0.36  longest share 0.67  last end 1.00
+     transforms set-up 0.00  leader share 3.40  leader waits 0.20  helpers start 0.28/0.21  longest share 3.41  last end 3.66
+     CRT        set-up 0.00  leader share 1.72  leader waits 0.27  helpers start 0.19/0.14  longest share 1.88  last end 2.02
+     posts finding sleepers 0/0/0, leader yields 0; longest 19.4 us; by length (us from: count): 6.1:65024 8.2:556 12.3:7 16.4:2; last to finish (thread: phases): 0:20975 1:27956 2:63918 3:12574 4:36389 5:34955
+both worker product 7.28 us (team product 7.16, overhang 0.10); hand-over 0.14, hand-back 0.15 us; loop 8.08 us, processor 56.5 us per product; 61909 products; team preempted 6 times
+     residues   set-up 0.04  leader share 0.81  leader waits 0.37  helpers start 0.34/0.30  longest share 0.70  last end 0.99
+     transforms set-up 0.00  leader share 3.52  leader waits 0.29  helpers start 0.24/0.17  longest share 3.60  last end 3.89
+     CRT        set-up 0.00  leader share 1.73  leader waits 0.28  helpers start 0.22/0.16  longest share 1.87  last end 2.03
+     posts finding sleepers 0/0/0, leader yields 0; longest 15.6 us; by length (us from: count): 6.1:61349 8.2:550 12.3:10; last to finish (thread: phases): 0:29838 1:33836 2:18189 3:12528 4:80423 5:10913
+wall 2.06 s, user 14.10 s, sys 0.00 s, peak RSS 4208 KB
+== teambench 256 406 0 5 0.5 0,1,2,3,4,5 1 TB_CRT=1
+K=256 q=406 x 406 limbs, np 5, 112 bits, transform 2^9, team 5 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5
+iso  worker product 7.21 us (team product 7.11, overhang 0.06); hand-over 0.15, hand-back 0.18 us; loop 7.62 us, processor 45.7 us per product; 65660 products; team preempted 1 times
+     residues   set-up 0.04  leader share 0.76  leader waits 0.41  helpers start 0.37/0.33  longest share 0.66  last end 0.99
+     transforms set-up 0.00  leader share 3.37  leader waits 0.10  helpers start 0.19/0.14  longest share 3.39  last end 3.57
+     CRT        set-up 0.00  leader share 2.04  leader waits 0.31  helpers start 0.20/0.16  longest share 2.15  last end 2.34
+     posts finding sleepers 0/0/0, leader yields 0; longest 20.6 us; by length (us from: count): 6.1:65075 8.2:575 12.3:9 16.4:1; last to finish (thread: phases): 0:50721 1:38891 2:69155 3:10665 4:27548
+in   worker product 7.44 us (team product 7.33, overhang 0.06); hand-over 0.22, hand-back 0.18 us; loop 8.08 us, processor 48.5 us per product; 61906 products; team preempted 5 times
+     residues   set-up 0.04  leader share 0.91  leader waits 0.36  helpers start 0.37/0.34  longest share 0.75  last end 1.08
+     transforms set-up 0.00  leader share 3.42  leader waits 0.19  helpers start 0.24/0.16  longest share 3.44  last end 3.71
+     CRT        set-up 0.00  leader share 2.04  leader waits 0.29  helpers start 0.18/0.14  longest share 2.17  last end 2.33
+     posts finding sleepers 0/0/0, leader yields 0; longest 16.8 us; by length (us from: count): 6.1:61323 8.2:570 12.3:12 16.4:1; last to finish (thread: phases): 0:24122 1:44390 2:54732 3:14948 4:47526
+out  worker product 7.24 us (team product 7.14, overhang 0.06); hand-over 0.19, hand-back 0.18 us; loop 7.92 us, processor 47.5 us per product; 63162 products; team preempted 2 times
+     residues   set-up 0.04  leader share 0.76  leader waits 0.41  helpers start 0.37/0.34  longest share 0.66  last end 1.00
+     transforms set-up 0.00  leader share 3.37  leader waits 0.10  helpers start 0.19/0.14  longest share 3.39  last end 3.57
+     CRT        set-up 0.00  leader share 2.10  leader waits 0.27  helpers start 0.20/0.16  longest share 2.16  last end 2.36
+     posts finding sleepers 0/0/0, leader yields 0; longest 32.8 us; by length (us from: count): 6.1:62603 8.2:550 12.3:6 16.4:2 32.8:1; last to finish (thread: phases): 0:50920 1:40213 2:58266 3:11060 4:29027
+both worker product 7.57 us (team product 7.46, overhang 0.06); hand-over 0.18, hand-back 0.18 us; loop 8.47 us, processor 50.8 us per product; 59065 products; team preempted 5 times
+     residues   set-up 0.04  leader share 0.93  leader waits 0.35  helpers start 0.38/0.34  longest share 0.75  last end 1.10
+     transforms set-up 0.00  leader share 3.48  leader waits 0.24  helpers start 0.23/0.16  longest share 3.54  last end 3.80
+     CRT        set-up 0.00  leader share 2.11  leader waits 0.24  helpers start 0.19/0.15  longest share 2.19  last end 2.36
+     posts finding sleepers 0/0/0, leader yields 0; longest 14.5 us; by length (us from: count): 6.1:58520 8.2:536 12.3:9; last to finish (thread: phases): 0:28630 1:44627 2:47203 3:13214 4:43521
+wall 2.05 s, user 12.09 s, sys 0.00 s, peak RSS 4184 KB
+== teambench 1024 1624 0 8 0.5 0,1,2,3,4,5,6,7,8 1 TB_CRT=1
+K=1024 q=1624 x 1624 limbs, np 6, 136 bits, transform 2^11, team 8 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 23.23 us (team product 23.11, overhang 0.13); hand-over 0.21, hand-back 0.14 us; loop 23.63 us, processor 212.6 us per product; 21163 products; team preempted 6 times
+     residues   set-up 0.04  leader share 1.97  leader waits 0.62  helpers start 0.37/0.27  longest share 2.10  last end 2.43
+     transforms set-up 0.00  leader share 12.41  leader waits 0.20  helpers start 0.23/0.15  longest share 12.32  last end 12.66
+     CRT        set-up 0.00  leader share 7.50  leader waits 0.23  helpers start 0.26/0.18  longest share 7.49  last end 7.76
+     posts finding sleepers 0/0/0, leader yields 0; longest 36.5 us; by length (us from: count): 16.4:20548 24.6:613 32.8:2; last to finish (thread: phases): 0:20556 1:1199 2:9639 3:2648 4:6225 5:2432 6:3608 7:17182
+in   worker product 23.79 us (team product 23.68, overhang 0.11); hand-over 0.19, hand-back 0.13 us; loop 24.63 us, processor 221.7 us per product; 20297 products; team preempted 8 times
+     residues   set-up 0.04  leader share 2.29  leader waits 0.42  helpers start 0.38/0.29  longest share 2.21  last end 2.54
+     transforms set-up 0.00  leader share 12.93  leader waits 0.12  helpers start 0.23/0.15  longest share 12.44  last end 13.17
+     CRT        set-up 0.00  leader share 7.65  leader waits 0.11  helpers start 0.28/0.20  longest share 7.43  last end 7.76
+     posts finding sleepers 0/0/0, leader yields 0; longest 30.8 us; by length (us from: count): 16.4:19628 24.6:669; last to finish (thread: phases): 0:29757 1:317 2:6192 3:1552 4:8094 5:1011 6:3195 7:10773
+out  worker product 23.38 us (team product 23.28, overhang 0.13); hand-over 0.14, hand-back 0.13 us; loop 24.69 us, processor 222.2 us per product; 20249 products; team preempted 10 times
+     residues   set-up 0.04  leader share 2.01  leader waits 0.57  helpers start 0.37/0.28  longest share 2.11  last end 2.44
+     transforms set-up 0.00  leader share 12.54  leader waits 0.34  helpers start 0.24/0.15  longest share 12.53  last end 12.90
+     CRT        set-up 0.00  leader share 7.57  leader waits 0.07  helpers start 0.26/0.18  longest share 7.40  last end 7.73
+     posts finding sleepers 0/0/0, leader yields 0; longest 40.4 us; by length (us from: count): 16.4:19652 24.6:594 32.8:3; last to finish (thread: phases): 0:24888 1:1125 2:3775 3:5403 4:4099 5:1648 6:1084 7:18725
+both worker product 23.86 us (team product 23.75, overhang 0.12); hand-over 0.17, hand-back 0.13 us; loop 25.91 us, processor 233.2 us per product; 19300 products; team preempted 0 times
+     residues   set-up 0.04  leader share 2.23  leader waits 0.54  helpers start 0.38/0.29  longest share 2.23  last end 2.60
+     transforms set-up 0.00  leader share 13.01  leader waits 0.13  helpers start 0.26/0.18  longest share 12.55  last end 13.27
+     CRT        set-up 0.00  leader share 7.60  leader waits 0.07  helpers start 0.28/0.20  longest share 7.34  last end 7.69
+     posts finding sleepers 0/0/0, leader yields 0; longest 32.6 us; by length (us from: count): 16.4:18672 24.6:628; last to finish (thread: phases): 0:30580 1:602 2:2484 3:1799 4:2811 5:296 6:969 7:18359
+wall 2.07 s, user 18.23 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 1024 1624 0 6 0.5 0,1,2,3,4,5,6 1 TB_CRT=1
+K=1024 q=1624 x 1624 limbs, np 6, 136 bits, transform 2^11, team 6 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6
+iso  worker product 25.74 us (team product 25.64, overhang 0.08); hand-over 0.23, hand-back 0.14 us; loop 26.17 us, processor 183.2 us per product; 19108 products; team preempted 7 times
+     residues   set-up 0.03  leader share 2.70  leader waits 0.43  helpers start 0.30/0.24  longest share 2.74  last end 3.02
+     transforms set-up 0.00  leader share 12.41  leader waits 0.20  helpers start 0.17/0.10  longest share 12.35  last end 12.61
+     CRT        set-up 0.00  leader share 9.45  leader waits 0.32  helpers start 0.21/0.15  longest share 9.55  last end 9.79
+     posts finding sleepers 0/0/0, leader yields 0; longest 43.3 us; by length (us from: count): 24.6:19104 32.8:4; last to finish (thread: phases): 0:16317 1:1348 2:10737 3:5868 4:6383 5:16671
+in   worker product 25.97 us (team product 25.87, overhang 0.08); hand-over 0.15, hand-back 0.14 us; loop 26.73 us, processor 187.1 us per product; 18710 products; team preempted 0 times
+     residues   set-up 0.03  leader share 2.86  leader waits 0.44  helpers start 0.31/0.24  longest share 2.87  last end 3.15
+     transforms set-up 0.00  leader share 12.47  leader waits 0.18  helpers start 0.19/0.13  longest share 12.37  last end 12.71
+     CRT        set-up 0.00  leader share 9.52  leader waits 0.27  helpers start 0.21/0.16  longest share 9.54  last end 9.80
+     posts finding sleepers 0/0/0, leader yields 0; longest 32.6 us; by length (us from: count): 24.6:18710; last to finish (thread: phases): 0:18756 1:1275 2:11773 3:9796 4:5079 5:9451
+out  worker product 26.38 us (team product 26.28, overhang 0.09); hand-over 0.15, hand-back 0.14 us; loop 27.71 us, processor 194.0 us per product; 18044 products; team preempted 8 times
+     residues   set-up 0.03  leader share 2.88  leader waits 0.56  helpers start 0.51/0.45  longest share 2.75  last end 3.22
+     transforms set-up 0.00  leader share 12.62  leader waits 0.09  helpers start 0.23/0.16  longest share 12.34  last end 12.89
+     CRT        set-up 0.00  leader share 9.60  leader waits 0.38  helpers start 0.22/0.17  longest share 9.69  last end 9.93
+     posts finding sleepers 0/0/0, leader yields 0; longest 39.3 us; by length (us from: count): 24.6:18037 32.8:7; last to finish (thread: phases): 0:19260 1:10136 2:10482 3:3687 4:3974 5:6593
+both worker product 25.98 us (team product 25.88, overhang 0.09); hand-over 0.16, hand-back 0.14 us; loop 28.03 us, processor 196.2 us per product; 17837 products; team preempted 0 times
+     residues   set-up 0.03  leader share 2.85  leader waits 0.46  helpers start 0.32/0.25  longest share 2.87  last end 3.16
+     transforms set-up 0.00  leader share 12.33  leader waits 0.14  helpers start 0.19/0.12  longest share 12.30  last end 12.53
+     CRT        set-up 0.00  leader share 9.71  leader waits 0.26  helpers start 0.22/0.16  longest share 9.69  last end 9.98
+     posts finding sleepers 0/0/0, leader yields 0; longest 38.5 us; by length (us from: count): 24.6:17830 32.8:7; last to finish (thread: phases): 0:20385 1:618 2:8264 3:9869 4:6613 5:7762
+wall 2.07 s, user 14.20 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 1024 1624 0 4 0.5 0,1,2,3,4 1 TB_CRT=1
+K=1024 q=1624 x 1624 limbs, np 6, 136 bits, transform 2^11, team 4 (flat) (range CRT), cpus main 0 worker 1 helpers 2 3 4
+iso  worker product 42.80 us (team product 42.72, overhang 0.03); hand-over 0.16, hand-back 0.21 us; loop 43.24 us, processor 216.2 us per product; 11563 products; team preempted 5 times
+     residues   set-up 0.04  leader share 4.02  leader waits 0.46  helpers start 0.39/0.36  longest share 3.98  last end 4.36
+     transforms set-up 0.00  leader share 24.10  leader waits 0.06  helpers start 0.15/0.10  longest share 24.01  last end 24.24
+     CRT        set-up 0.00  leader share 13.79  leader waits 0.20  helpers start 0.17/0.14  longest share 13.76  last end 13.94
+     posts finding sleepers 0/0/0, leader yields 0; longest 56.7 us; by length (us from: count): 32.8:11558 49.1:5; last to finish (thread: phases): 0:13923 1:3033 2:4116 3:13617
+in   worker product 42.84 us (team product 42.76, overhang 0.04); hand-over 0.19, hand-back 0.20 us; loop 43.72 us, processor 218.6 us per product; 11436 products; team preempted 4 times
+     residues   set-up 0.05  leader share 4.25  leader waits 0.31  helpers start 0.39/0.36  longest share 4.04  last end 4.43
+     transforms set-up 0.00  leader share 24.11  leader waits 0.07  helpers start 0.15/0.11  longest share 24.02  last end 24.27
+     CRT        set-up 0.00  leader share 13.75  leader waits 0.17  helpers start 0.17/0.14  longest share 13.69  last end 13.88
+     posts finding sleepers 0/0/0, leader yields 0; longest 74.1 us; by length (us from: count): 32.8:11414 49.1:18 65.5:4; last to finish (thread: phases): 0:15197 1:3779 2:5972 3:9360
+out  worker product 42.79 us (team product 42.70, overhang 0.04); hand-over 0.17, hand-back 0.20 us; loop 44.20 us, processor 221.0 us per product; 11313 products; team preempted 6 times
+     residues   set-up 0.05  leader share 4.00  leader waits 0.46  helpers start 0.39/0.35  longest share 3.95  last end 4.33
+     transforms set-up 0.00  leader share 24.08  leader waits 0.07  helpers start 0.15/0.10  longest share 24.01  last end 24.23
+     CRT        set-up 0.00  leader share 13.74  leader waits 0.26  helpers start 0.17/0.14  longest share 13.80  last end 13.94
+     posts finding sleepers 0/0/0, leader yields 0; longest 49.8 us; by length (us from: count): 32.8:11311 49.1:2; last to finish (thread: phases): 0:10584 1:3640 2:5893 3:13822
+both worker product 42.84 us (team product 42.75, overhang 0.04); hand-over 0.21, hand-back 0.19 us; loop 44.98 us, processor 224.9 us per product; 11115 products; team preempted 1 times
+     residues   set-up 0.05  leader share 4.21  leader waits 0.28  helpers start 0.39/0.36  longest share 3.98  last end 4.38
+     transforms set-up 0.00  leader share 24.10  leader waits 0.11  helpers start 0.15/0.11  longest share 24.02  last end 24.24
+     CRT        set-up 0.00  leader share 13.73  leader waits 0.23  helpers start 0.17/0.14  longest share 13.79  last end 13.93
+     posts finding sleepers 0/0/0, leader yields 0; longest 59.8 us; by length (us from: count): 32.8:11111 49.1:4; last to finish (thread: phases): 0:11209 1:4325 2:5326 3:12485
+wall 2.08 s, user 10.23 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 512 812 0 12 0.5 0,1,2,3,4,5,6,7,8,9,10,11,12 0 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 12 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8 9 10 11 12
+iso  worker product 12.80 us (team product 12.78, overhang 0.27); hand-over 0.23, hand-back 0.14 us; loop 13.24 us, processor 172.4 us per product; 37775 products; team preempted 8 times
+     residues   set-up 0.23  leader share 0.67  leader waits 0.88  helpers start 0.47/0.34  longest share 0.90  last end 1.19
+     transforms set-up 0.07  leader share 5.99  leader waits 0.98  helpers start 0.36/0.29  longest share 6.50  last end 6.83
+     CRT        set-up 0.10  leader share 2.56  leader waits 1.02  helpers start 0.51/0.38  longest share 2.83  last end 3.25
+     posts finding sleepers 0/0/0, leader yields 75; longest 25.8 us; by length (us from: count): 8.2:7362 12.3:30384 16.4:28 24.6:1; last to finish (thread: phases): 0:1144 1:3029 2:1322 3:5111 4:6654 5:29047 6:439 7:1155 8:4092 9:22641 10:32328 11:6363
+in   worker product 13.24 us (team product 13.22, overhang 0.27); hand-over 0.21, hand-back 0.14 us; loop 13.96 us, processor 181.5 us per product; 35815 products; team preempted 1 times
+     residues   set-up 0.24  leader share 0.68  leader waits 0.97  helpers start 0.48/0.34  longest share 0.96  last end 1.26
+     transforms set-up 0.07  leader share 6.02  leader waits 1.28  helpers start 0.37/0.30  longest share 6.83  last end 7.15
+     CRT        set-up 0.11  leader share 2.58  leader waits 1.01  helpers start 0.51/0.38  longest share 2.84  last end 3.26
+     posts finding sleepers 0/0/0, leader yields 162; longest 36.9 us; by length (us from: count): 8.2:57 12.3:35724 16.4:31 24.6:1 32.8:2; last to finish (thread: phases): 0:28 1:629 2:1205 3:7780 4:11791 5:26246 6:5917 7:5633 8:6004 9:20091 10:19613 11:2508
+out  worker product 13.09 us (team product 13.07, overhang 0.27); hand-over 0.14, hand-back 0.14 us; loop 13.92 us, processor 180.9 us per product; 35923 products; team preempted 13 times
+     residues   set-up 0.23  leader share 0.69  leader waits 0.88  helpers start 0.47/0.34  longest share 0.90  last end 1.21
+     transforms set-up 0.07  leader share 6.13  leader waits 1.11  helpers start 0.36/0.29  longest share 6.78  last end 7.09
+     CRT        set-up 0.11  leader share 2.61  leader waits 0.97  helpers start 0.51/0.37  longest share 2.84  last end 3.25
+     posts finding sleepers 0/0/0, leader yields 50; longest 25.4 us; by length (us from: count): 8.2:682 12.3:35198 16.4:42 24.6:1; last to finish (thread: phases): 0:212 1:1606 2:1233 3:6151 4:10904 5:24487 6:58 7:343 8:4698 9:19829 10:35331 11:2917
+both worker product 13.24 us (team product 13.22, overhang 0.27); hand-over 0.18, hand-back 0.14 us; loop 14.53 us, processor 188.9 us per product; 34417 products; team preempted 1 times
+     residues   set-up 0.23  leader share 0.71  leader waits 0.97  helpers start 0.47/0.34  longest share 0.94  last end 1.29
+     transforms set-up 0.07  leader share 6.17  leader waits 1.11  helpers start 0.37/0.30  longest share 6.80  last end 7.13
+     CRT        set-up 0.11  leader share 2.62  leader waits 0.95  helpers start 0.51/0.37  longest share 2.83  last end 3.25
+     posts finding sleepers 0/0/0, leader yields 85; longest 24.9 us; by length (us from: count): 8.2:4 12.3:34361 16.4:51 24.6:1; last to finish (thread: phases): 0:42 1:750 2:918 3:7484 4:11542 5:19652 6:2483 7:23488 8:2756 9:19951 10:14082 11:103
+wall 2.06 s, user 26.21 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 512 812 0 10 0.5 0,1,2,3,4,5,6,7,8,9,10 0 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 10 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8 9 10
+iso  worker product 13.36 us (team product 13.33, overhang 0.25); hand-over 0.15, hand-back 0.19 us; loop 13.76 us, processor 151.4 us per product; 36338 products; team preempted 20 times
+     residues   set-up 0.16  leader share 0.83  leader waits 0.72  helpers start 0.48/0.35  longest share 0.96  last end 1.30
+     transforms set-up 0.07  leader share 6.13  leader waits 1.11  helpers start 0.50/0.43  longest share 6.69  last end 7.11
+     CRT        set-up 0.08  leader share 3.20  leader waits 0.80  helpers start 0.52/0.39  longest share 3.39  last end 3.79
+     posts finding sleepers 0/0/0, leader yields 208; longest 23.5 us; by length (us from: count): 8.2:5 12.3:36219 16.4:114; last to finish (thread: phases): 0:434 1:6299 2:35993 3:9395 4:26512 5:8470 6:15721 7:1795 8:811 9:3584
+in   worker product 13.43 us (team product 13.41, overhang 0.25); hand-over 0.20, hand-back 0.19 us; loop 14.18 us, processor 156.0 us per product; 35251 products; team preempted 1 times
+     residues   set-up 0.17  leader share 0.87  leader waits 0.73  helpers start 0.48/0.35  longest share 1.05  last end 1.35
+     transforms set-up 0.07  leader share 6.14  leader waits 1.11  helpers start 0.50/0.43  longest share 6.69  last end 7.11
+     CRT        set-up 0.08  leader share 3.18  leader waits 0.81  helpers start 0.52/0.39  longest share 3.41  last end 3.79
+     posts finding sleepers 0/0/0, leader yields 181; longest 25.5 us; by length (us from: count): 12.3:35142 16.4:108 24.6:1; last to finish (thread: phases): 0:212 1:7362 2:32465 3:9148 4:23906 5:9370 6:7275 7:7422 8:1942 9:6651
+out  worker product 13.34 us (team product 13.31, overhang 0.25); hand-over 0.19, hand-back 0.19 us; loop 14.25 us, processor 156.8 us per product; 35081 products; team preempted 11 times
+     residues   set-up 0.17  leader share 0.84  leader waits 0.69  helpers start 0.48/0.36  longest share 0.96  last end 1.29
+     transforms set-up 0.07  leader share 6.21  leader waits 1.03  helpers start 0.50/0.43  longest share 6.69  last end 7.11
+     CRT        set-up 0.08  leader share 3.29  leader waits 0.70  helpers start 0.52/0.39  longest share 3.38  last end 3.78
+     posts finding sleepers 0/0/0, leader yields 15; longest 24.5 us; by length (us from: count): 8.2:2 12.3:35005 16.4:74; last to finish (thread: phases): 0:515 1:8514 2:33168 3:7672 4:23112 5:10346 6:13991 7:3417 8:1266 9:3242
+both worker product 13.30 us (team product 13.27, overhang 0.25); hand-over 0.22, hand-back 0.19 us; loop 14.65 us, processor 161.1 us per product; 34132 products; team preempted 1 times
+     residues   set-up 0.17  leader share 0.85  leader waits 0.74  helpers start 0.48/0.36  longest share 1.05  last end 1.35
+     transforms set-up 0.07  leader share 6.20  leader waits 0.92  helpers start 0.50/0.43  longest share 6.56  last end 6.99
+     CRT        set-up 0.08  leader share 3.21  leader waits 0.78  helpers start 0.52/0.39  longest share 3.41  last end 3.78
+     posts finding sleepers 0/0/0, leader yields 60; longest 24.9 us; by length (us from: count): 12.3:34049 16.4:82 24.6:1; last to finish (thread: phases): 0:1097 1:4622 2:30066 3:11314 4:19245 5:7178 6:7981 7:9292 8:6338 9:5263
+wall 2.06 s, user 22.19 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 512 812 0 8 0.5 0,1,2,3,4,5,6,7,8 0 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 8 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 13.55 us (team product 13.53, overhang 0.18); hand-over 0.17, hand-back 0.16 us; loop 13.95 us, processor 125.7 us per product; 35854 products; team preempted 8 times
+     residues   set-up 0.11  leader share 0.93  leader waits 0.75  helpers start 0.35/0.27  longest share 1.15  last end 1.48
+     transforms set-up 0.06  leader share 6.12  leader waits 0.91  helpers start 0.34/0.28  longest share 6.60  last end 6.91
+     CRT        set-up 0.07  leader share 3.77  leader waits 0.63  helpers start 0.39/0.31  longest share 3.89  last end 4.21
+     posts finding sleepers 0/0/0, leader yields 30; longest 22.3 us; by length (us from: count): 12.3:35728 16.4:126; last to finish (thread: phases): 0:874 1:6820 2:15055 3:32384 4:14132 5:1040 6:1423 7:35834
+in   worker product 13.50 us (team product 13.48, overhang 0.18); hand-over 0.23, hand-back 0.17 us; loop 14.23 us, processor 128.3 us per product; 35132 products; team preempted 2 times
+     residues   set-up 0.11  leader share 1.00  leader waits 0.65  helpers start 0.35/0.27  longest share 1.23  last end 1.46
+     transforms set-up 0.06  leader share 6.16  leader waits 0.81  helpers start 0.34/0.28  longest share 6.53  last end 6.84
+     CRT        set-up 0.07  leader share 3.85  leader waits 0.59  helpers start 0.39/0.31  longest share 3.96  last end 4.25
+     posts finding sleepers 0/0/0, leader yields 36; longest 25.6 us; by length (us from: count): 12.3:35019 16.4:111 24.6:2; last to finish (thread: phases): 0:1287 1:7201 2:16791 3:25853 4:17364 5:1247 6:6325 7:29328
+out  worker product 13.50 us (team product 13.47, overhang 0.18); hand-over 0.12, hand-back 0.17 us; loop 14.34 us, processor 129.0 us per product; 34870 products; team preempted 8 times
+     residues   set-up 0.11  leader share 0.93  leader waits 0.77  helpers start 0.35/0.27  longest share 1.16  last end 1.49
+     transforms set-up 0.06  leader share 6.11  leader waits 0.81  helpers start 0.34/0.28  longest share 6.50  last end 6.80
+     CRT        set-up 0.07  leader share 3.97  leader waits 0.47  helpers start 0.39/0.31  longest share 3.95  last end 4.25
+     posts finding sleepers 0/0/0, leader yields 27; longest 21.6 us; by length (us from: count): 12.3:34774 16.4:96; last to finish (thread: phases): 0:802 1:4785 2:11057 3:29054 4:16959 5:1207 6:5883 7:34863
+both worker product 13.41 us (team product 13.39, overhang 0.18); hand-over 0.24, hand-back 0.17 us; loop 14.73 us, processor 132.6 us per product; 33948 products; team preempted 1 times
+     residues   set-up 0.11  leader share 0.98  leader waits 0.68  helpers start 0.35/0.27  longest share 1.25  last end 1.47
+     transforms set-up 0.06  leader share 6.16  leader waits 0.69  helpers start 0.34/0.28  longest share 6.42  last end 6.72
+     CRT        set-up 0.07  leader share 3.94  leader waits 0.52  helpers start 0.39/0.31  longest share 3.97  last end 4.27
+     posts finding sleepers 0/0/0, leader yields 36; longest 25.1 us; by length (us from: count): 12.3:33854 16.4:93 24.6:1; last to finish (thread: phases): 0:971 1:5135 2:14400 3:23581 4:16865 5:4644 6:4518 7:31730
+wall 2.06 s, user 18.16 s, sys 0.00 s, peak RSS 4204 KB
+== teambench 512 812 0 6 0.5 0,1,2,3,4,5,6 0 TB_CRT=1
+K=512 q=812 x 812 limbs, np 6, 136 bits, transform 2^10, team 6 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6
+iso  worker product 13.91 us (team product 13.88, overhang 0.13); hand-over 0.21, hand-back 0.15 us; loop 14.31 us, processor 100.2 us per product; 34934 products; team preempted 12 times
+     residues   set-up 0.06  leader share 1.16  leader waits 0.53  helpers start 0.32/0.26  longest share 1.27  last end 1.50
+     transforms set-up 0.02  leader share 5.99  leader waits 0.51  helpers start 0.31/0.26  longest share 6.06  last end 6.34
+     CRT        set-up 0.05  leader share 4.94  leader waits 0.48  helpers start 0.32/0.27  longest share 4.97  last end 5.26
+     posts finding sleepers 0/0/0, leader yields 17; longest 21.6 us; by length (us from: count): 12.3:34621 16.4:313; last to finish (thread: phases): 0:788 1:14874 2:40083 3:8920 4:9583 5:30554
+in   worker product 14.32 us (team product 14.29, overhang 0.13); hand-over 0.17, hand-back 0.14 us; loop 14.90 us, processor 104.3 us per product; 33546 products; team preempted 2 times
+     residues   set-up 0.07  leader share 1.34  leader waits 0.51  helpers start 0.32/0.26  longest share 1.42  last end 1.67
+     transforms set-up 0.02  leader share 6.12  leader waits 0.63  helpers start 0.31/0.26  longest share 6.32  last end 6.61
+     CRT        set-up 0.05  leader share 4.91  leader waits 0.52  helpers start 0.32/0.27  longest share 4.97  last end 5.27
+     posts finding sleepers 0/0/0, leader yields 52; longest 29.0 us; by length (us from: count): 12.3:33078 16.4:467 24.6:1; last to finish (thread: phases): 0:1123 1:15032 2:46479 3:6642 4:9923 5:21439
+out  worker product 14.32 us (team product 14.29, overhang 0.13); hand-over 0.14, hand-back 0.15 us; loop 15.16 us, processor 106.1 us per product; 32983 products; team preempted 6 times
+     residues   set-up 0.06  leader share 1.26  leader waits 0.55  helpers start 0.32/0.26  longest share 1.39  last end 1.63
+     transforms set-up 0.02  leader share 6.13  leader waits 0.65  helpers start 0.31/0.26  longest share 6.36  last end 6.64
+     CRT        set-up 0.05  leader share 5.06  leader waits 0.39  helpers start 0.32/0.27  longest share 5.00  last end 5.30
+     posts finding sleepers 0/0/0, leader yields 135; longest 26.0 us; by length (us from: count): 12.3:32516 16.4:466 24.6:1; last to finish (thread: phases): 0:1364 1:16410 2:35859 3:11796 4:10655 5:22865
+both worker product 14.67 us (team product 14.64, overhang 0.13); hand-over 0.22, hand-back 0.14 us; loop 15.97 us, processor 111.8 us per product; 31305 products; team preempted 1 times
+     residues   set-up 0.06  leader share 1.33  leader waits 0.64  helpers start 0.32/0.26  longest share 1.54  last end 1.78
+     transforms set-up 0.02  leader share 6.23  leader waits 0.73  helpers start 0.31/0.26  longest share 6.55  last end 6.83
+     CRT        set-up 0.05  leader share 5.05  leader waits 0.40  helpers start 0.32/0.27  longest share 5.00  last end 5.30
+     posts finding sleepers 0/0/0, leader yields 50; longest 24.6 us; by length (us from: count): 12.3:30733 16.4:571 24.6:1; last to finish (thread: phases): 0:1092 1:12840 2:42062 3:5815 4:6228 5:25878
+wall 2.06 s, user 14.14 s, sys 0.00 s, peak RSS 4200 KB
+== teambench 512 812 7 8 0.5 0,1,2,3,4,5,6,7,8 0 TB_CRT=1
+K=512 q=812 x 812 limbs, np 7, 160 bits, transform 2^10, team 8 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 13.30 us (team product 13.28, overhang 0.15); hand-over 0.14, hand-back 0.19 us; loop 13.68 us, processor 123.1 us per product; 36543 products; team preempted 7 times
+     residues   set-up 0.15  leader share 1.00  leader waits 1.31  helpers start 0.37/0.28  longest share 1.65  last end 2.00
+     transforms set-up 0.07  leader share 6.05  leader waits 0.79  helpers start 0.36/0.28  longest share 6.46  last end 6.73
+     CRT        set-up 0.07  leader share 3.65  leader waits 0.03  helpers start 0.42/0.33  longest share 3.12  last end 3.65
+     posts finding sleepers 0/0/0, leader yields 56; longest 20.8 us; by length (us from: count): 8.2:3 12.3:36438 16.4:102; last to finish (thread: phases): 0:34623 1:4140 2:5113 3:10977 4:12758 5:3506 6:1970 7:36542
+in   worker product 13.46 us (team product 13.44, overhang 0.14); hand-over 0.20, hand-back 0.19 us; loop 14.14 us, processor 127.3 us per product; 35359 products; team preempted 10 times
+     residues   set-up 0.16  leader share 1.14  leader waits 1.20  helpers start 0.37/0.28  longest share 1.67  last end 2.04
+     transforms set-up 0.06  leader share 6.01  leader waits 0.88  helpers start 0.35/0.28  longest share 6.49  last end 6.77
+     CRT        set-up 0.07  leader share 3.76  leader waits 0.02  helpers start 0.42/0.33  longest share 3.14  last end 3.76
+     posts finding sleepers 0/0/0, leader yields 449; longest 42.1 us; by length (us from: count): 12.3:35224 16.4:122 24.6:7 32.8:6; last to finish (thread: phases): 0:36331 1:3947 2:4348 3:7510 4:11061 5:5972 6:1559 7:35349
+out  worker product 13.28 us (team product 13.25, overhang 0.14); hand-over 0.18, hand-back 0.18 us; loop 14.18 us, processor 127.6 us per product; 35262 products; team preempted 0 times
+     residues   set-up 0.16  leader share 0.99  leader waits 1.32  helpers start 0.37/0.28  longest share 1.65  last end 2.01
+     transforms set-up 0.07  leader share 6.02  leader waits 0.60  helpers start 0.36/0.28  longest share 6.23  last end 6.49
+     CRT        set-up 0.07  leader share 3.87  leader waits 0.01  helpers start 0.42/0.33  longest share 3.16  last end 3.87
+     posts finding sleepers 0/0/0, leader yields 23; longest 25.8 us; by length (us from: count): 12.3:35201 16.4:60 24.6:1; last to finish (thread: phases): 0:36118 1:2269 2:3930 3:11258 4:10229 5:5367 6:1349 7:35266
+both worker product 13.48 us (team product 13.45, overhang 0.14); hand-over 0.22, hand-back 0.18 us; loop 14.79 us, processor 133.1 us per product; 33817 products; team preempted 2 times
+     residues   set-up 0.16  leader share 1.10  leader waits 1.25  helpers start 0.37/0.28  longest share 1.68  last end 2.05
+     transforms set-up 0.06  leader share 6.11  leader waits 0.66  helpers start 0.35/0.27  longest share 6.38  last end 6.65
+     CRT        set-up 0.07  leader share 3.88  leader waits 0.01  helpers start 0.42/0.33  longest share 3.15  last end 3.88
+     posts finding sleepers 0/0/0, leader yields 45; longest 25.0 us; by length (us from: count): 12.3:33705 16.4:111 24.6:1; last to finish (thread: phases): 0:34782 1:2925 2:5353 3:4190 4:11742 5:7651 6:994 7:33814
+wall 2.06 s, user 18.16 s, sys 0.00 s, peak RSS 4192 KB
+== teambench 512 512 0 8 0.5 0,1,2,3,4,5,6,7,8 0 TB_CRT=1
+K=512 q=512 x 812 limbs, np 6, 136 bits, transform 2^10, team 8 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 12.09 us (team product 12.06, overhang 0.17); hand-over 0.19, hand-back 0.15 us; loop 12.49 us, processor 112.5 us per product; 40017 products; team preempted 8 times
+     residues   set-up 0.16  leader share 0.64  leader waits 0.61  helpers start 0.40/0.29  longest share 0.70  last end 1.07
+     transforms set-up 0.06  leader share 5.79  leader waits 0.79  helpers start 0.34/0.26  longest share 6.14  last end 6.43
+     CRT        set-up 0.07  leader share 3.05  leader waits 0.73  helpers start 0.45/0.35  longest share 3.27  last end 3.61
+     posts finding sleepers 0/0/0, leader yields 16; longest 24.4 us; by length (us from: count): 8.2:32453 12.3:7553 16.4:11; last to finish (thread: phases): 0:1906 1:7834 2:13508 3:9744 4:10499 5:22706 6:30853 7:23001
+in   worker product 12.31 us (team product 12.28, overhang 0.17); hand-over 0.25, hand-back 0.15 us; loop 12.98 us, processor 116.8 us per product; 38533 products; team preempted 10 times
+     residues   set-up 0.16  leader share 0.74  leader waits 0.59  helpers start 0.40/0.29  longest share 0.80  last end 1.13
+     transforms set-up 0.06  leader share 5.90  leader waits 0.84  helpers start 0.34/0.26  longest share 6.33  last end 6.61
+     CRT        set-up 0.07  leader share 3.06  leader waits 0.70  helpers start 0.45/0.35  longest share 3.24  last end 3.59
+     posts finding sleepers 0/0/0, leader yields 79; longest 25.6 us; by length (us from: count): 8.2:20717 12.3:17799 16.4:15 24.6:2; last to finish (thread: phases): 0:785 1:5443 2:12883 3:7566 4:13451 5:17610 6:31570 7:26291
+out  worker product 12.21 us (team product 12.19, overhang 0.17); hand-over 0.13, hand-back 0.15 us; loop 12.95 us, processor 116.5 us per product; 38614 products; team preempted 0 times
+     residues   set-up 0.16  leader share 0.65  leader waits 0.61  helpers start 0.40/0.29  longest share 0.70  last end 1.07
+     transforms set-up 0.06  leader share 5.82  leader waits 0.87  helpers start 0.34/0.26  longest share 6.27  last end 6.55
+     CRT        set-up 0.07  leader share 3.08  leader waits 0.71  helpers start 0.45/0.35  longest share 3.28  last end 3.60
+     posts finding sleepers 0/0/0, leader yields 9; longest 18.7 us; by length (us from: count): 8.2:27419 12.3:11190 16.4:5; last to finish (thread: phases): 0:1089 1:9629 2:14021 3:10711 4:13973 5:16808 6:22527 7:27084
+both worker product 12.36 us (team product 12.34, overhang 0.17); hand-over 0.20, hand-back 0.15 us; loop 13.53 us, processor 121.8 us per product; 36960 products; team preempted 9 times
+     residues   set-up 0.16  leader share 0.76  leader waits 0.57  helpers start 0.40/0.29  longest share 0.80  last end 1.14
+     transforms set-up 0.06  leader share 6.02  leader waits 0.76  helpers start 0.33/0.26  longest share 6.36  last end 6.64
+     CRT        set-up 0.07  leader share 3.11  leader waits 0.66  helpers start 0.45/0.35  longest share 3.25  last end 3.59
+     posts finding sleepers 0/0/0, leader yields 48; longest 25.2 us; by length (us from: count): 8.2:13619 12.3:23329 16.4:11 24.6:1; last to finish (thread: phases): 0:575 1:7140 2:11939 3:7095 4:11415 5:16421 6:23898 7:32397
+wall 2.06 s, user 18.15 s, sys 0.00 s, peak RSS 4712 KB
+== teambench 256 406 0 8 0.5 0,1,2,3,4,5,6,7,8 0 TB_CRT=1
+K=256 q=406 x 406 limbs, np 5, 112 bits, transform 2^9, team 8 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 7.64 us (team product 7.61, overhang 0.17); hand-over 0.19, hand-back 0.15 us; loop 8.06 us, processor 72.6 us per product; 62007 products; team preempted 0 times
+     residues   set-up 0.16  leader share 0.46  leader waits 0.66  helpers start 0.40/0.30  longest share 0.52  last end 0.92
+     transforms set-up 0.06  leader share 3.48  leader waits 0.50  helpers start 0.32/0.25  longest share 3.54  last end 3.83
+     CRT        set-up 0.06  leader share 1.54  leader waits 0.52  helpers start 0.45/0.34  longest share 1.56  last end 1.90
+     posts finding sleepers 0/0/0, leader yields 142; longest 18.0 us; by length (us from: count): 6.1:61129 8.2:859 12.3:14 16.4:5; last to finish (thread: phases): 0:37 1:7484 2:4801 3:48656 4:35727 5:119 6:28576 7:60621
+in   worker product 8.01 us (team product 7.98, overhang 0.17); hand-over 0.26, hand-back 0.15 us; loop 8.65 us, processor 77.9 us per product; 57802 products; team preempted 10 times
+     residues   set-up 0.16  leader share 0.60  leader waits 0.62  helpers start 0.40/0.30  longest share 0.64  last end 1.00
+     transforms set-up 0.06  leader share 3.66  leader waits 0.60  helpers start 0.32/0.25  longest share 3.82  last end 4.13
+     CRT        set-up 0.06  leader share 1.56  leader waits 0.48  helpers start 0.45/0.34  longest share 1.54  last end 1.87
+     posts finding sleepers 0/0/0, leader yields 72; longest 23.9 us; by length (us from: count): 6.1:49440 8.2:8350 12.3:9 16.4:3; last to finish (thread: phases): 0:3644 1:11571 2:6751 3:34895 4:40649 5:75 6:20705 7:55116
+out  worker product 7.66 us (team product 7.63, overhang 0.17); hand-over 0.13, hand-back 0.15 us; loop 8.25 us, processor 74.2 us per product; 60637 products; team preempted 0 times
+     residues   set-up 0.16  leader share 0.46  leader waits 0.66  helpers start 0.40/0.30  longest share 0.52  last end 0.92
+     transforms set-up 0.06  leader share 3.48  leader waits 0.54  helpers start 0.32/0.25  longest share 3.59  last end 3.88
+     CRT        set-up 0.06  leader share 1.53  leader waits 0.50  helpers start 0.45/0.34  longest share 1.54  last end 1.87
+     posts finding sleepers 0/0/0, leader yields 28; longest 16.7 us; by length (us from: count): 6.1:59887 8.2:737 12.3:12 16.4:1; last to finish (thread: phases): 0:37 1:8363 2:5197 3:50497 4:35426 5:110 6:22935 7:59346
+both worker product 8.13 us (team product 8.10, overhang 0.17); hand-over 0.23, hand-back 0.15 us; loop 9.06 us, processor 81.6 us per product; 55162 products; team preempted 9 times
+     residues   set-up 0.16  leader share 0.59  leader waits 0.64  helpers start 0.40/0.30  longest share 0.64  last end 1.02
+     transforms set-up 0.06  leader share 3.67  leader waits 0.70  helpers start 0.32/0.25  longest share 3.96  last end 4.24
+     CRT        set-up 0.07  leader share 1.55  leader waits 0.49  helpers start 0.45/0.34  longest share 1.55  last end 1.88
+     posts finding sleepers 0/0/0, leader yields 59; longest 20.6 us; by length (us from: count): 6.1:43517 8.2:11630 12.3:14 16.4:1; last to finish (thread: phases): 0:1134 1:9216 2:9341 3:42030 4:34419 5:43 6:15615 7:53688
+wall 2.06 s, user 18.12 s, sys 0.00 s, peak RSS 4208 KB
+== teambench 256 406 0 6 0.5 0,1,2,3,4,5,6 0 TB_CRT=1
+K=256 q=406 x 406 limbs, np 5, 112 bits, transform 2^9, team 6 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6
+iso  worker product 7.65 us (team product 7.62, overhang 0.12); hand-over 0.20, hand-back 0.15 us; loop 8.05 us, processor 56.3 us per product; 62117 products; team preempted 7 times
+     residues   set-up 0.11  leader share 0.59  leader waits 0.54  helpers start 0.33/0.26  longest share 0.64  last end 0.96
+     transforms set-up 0.02  leader share 3.51  leader waits 0.39  helpers start 0.33/0.27  longest share 3.45  last end 3.73
+     CRT        set-up 0.04  leader share 1.86  leader waits 0.46  helpers start 0.34/0.28  longest share 1.91  last end 2.19
+     posts finding sleepers 0/0/0, leader yields 48; longest 19.9 us; by length (us from: count): 6.1:61467 8.2:634 12.3:15 16.4:1; last to finish (thread: phases): 0:61 1:3410 2:18382 3:22767 4:79669 5:62062
+in   worker product 8.04 us (team product 8.01, overhang 0.12); hand-over 0.26, hand-back 0.15 us; loop 8.65 us, processor 60.5 us per product; 57817 products; team preempted 7 times
+     residues   set-up 0.10  leader share 0.74  leader waits 0.47  helpers start 0.34/0.27  longest share 0.72  last end 1.03
+     transforms set-up 0.02  leader share 3.65  leader waits 0.56  helpers start 0.33/0.26  longest share 3.78  last end 4.09
+     CRT        set-up 0.04  leader share 1.86  leader waits 0.45  helpers start 0.34/0.27  longest share 1.91  last end 2.18
+     posts finding sleepers 0/0/0, leader yields 24; longest 19.8 us; by length (us from: count): 6.1:38720 8.2:19083 12.3:13 16.4:1; last to finish (thread: phases): 0:3698 1:6582 2:15442 3:14889 4:93468 5:39372
+out  worker product 7.66 us (team product 7.63, overhang 0.12); hand-over 0.13, hand-back 0.15 us; loop 8.24 us, processor 57.7 us per product; 60707 products; team preempted 1 times
+     residues   set-up 0.11  leader share 0.59  leader waits 0.54  helpers start 0.33/0.26  longest share 0.64  last end 0.96
+     transforms set-up 0.02  leader share 3.51  leader waits 0.39  helpers start 0.33/0.27  longest share 3.44  last end 3.73
+     CRT        set-up 0.04  leader share 1.88  leader waits 0.44  helpers start 0.34/0.28  longest share 1.91  last end 2.20
+     posts finding sleepers 0/0/0, leader yields 40; longest 21.1 us; by length (us from: count): 6.1:60073 8.2:628 12.3:5 16.4:1; last to finish (thread: phases): 0:86 1:3134 2:11647 3:28263 4:78335 5:60656
+both worker product 8.17 us (team product 8.14, overhang 0.12); hand-over 0.18, hand-back 0.15 us; loop 9.01 us, processor 63.1 us per product; 55501 products; team preempted 6 times
+     residues   set-up 0.10  leader share 0.75  leader waits 0.48  helpers start 0.34/0.28  longest share 0.72  last end 1.05
+     transforms set-up 0.02  leader share 3.72  leader waits 0.60  helpers start 0.33/0.26  longest share 3.89  last end 4.19
+     CRT        set-up 0.04  leader share 1.90  leader waits 0.43  helpers start 0.34/0.27  longest share 1.92  last end 2.19
+     posts finding sleepers 0/0/0, leader yields 25; longest 14.3 us; by length (us from: count): 6.1:24188 8.2:31301 12.3:12; last to finish (thread: phases): 0:2377 1:5040 2:18437 3:14657 4:73169 5:52823
+wall 2.06 s, user 14.10 s, sys 0.00 s, peak RSS 4208 KB
+== teambench 256 406 0 5 0.5 0,1,2,3,4,5 0 TB_CRT=1
+K=256 q=406 x 406 limbs, np 5, 112 bits, transform 2^9, team 5 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5
+iso  worker product 8.07 us (team product 8.04, overhang 0.09); hand-over 0.20, hand-back 0.17 us; loop 8.49 us, processor 51.0 us per product; 58876 products; team preempted 1 times
+     residues   set-up 0.08  leader share 0.76  leader waits 0.43  helpers start 0.33/0.30  longest share 0.64  last end 0.96
+     transforms set-up 0.01  leader share 3.58  leader waits 0.41  helpers start 0.31/0.28  longest share 3.48  last end 3.76
+     CRT        set-up 0.03  leader share 2.28  leader waits 0.37  helpers start 0.33/0.31  longest share 2.19  last end 2.49
+     posts finding sleepers 0/0/0, leader yields 64; longest 23.1 us; by length (us from: count): 6.1:57241 8.2:1615 12.3:18 16.4:2; last to finish (thread: phases): 0:803 1:21205 2:53218 3:73006 4:28396
+in   worker product 8.53 us (team product 8.50, overhang 0.09); hand-over 0.17, hand-back 0.17 us; loop 9.06 us, processor 54.3 us per product; 55202 products; team preempted 6 times
+     residues   set-up 0.08  leader share 0.87  leader waits 0.45  helpers start 0.33/0.30  longest share 0.79  last end 1.10
+     transforms set-up 0.01  leader share 3.67  leader waits 0.63  helpers start 0.31/0.28  longest share 3.83  last end 4.14
+     CRT        set-up 0.03  leader share 2.28  leader waits 0.38  helpers start 0.34/0.31  longest share 2.20  last end 2.50
+     posts finding sleepers 0/0/0, leader yields 95; longest 21.4 us; by length (us from: count): 6.1:13944 8.2:41233 12.3:23 16.4:2; last to finish (thread: phases): 0:3207 1:19925 2:51417 3:48431 4:42626
+out  worker product 8.12 us (team product 8.10, overhang 0.09); hand-over 0.13, hand-back 0.17 us; loop 8.73 us, processor 52.4 us per product; 57286 products; team preempted 1 times
+     residues   set-up 0.08  leader share 0.76  leader waits 0.42  helpers start 0.33/0.30  longest share 0.64  last end 0.96
+     transforms set-up 0.01  leader share 3.58  leader waits 0.43  helpers start 0.31/0.29  longest share 3.51  last end 3.80
+     CRT        set-up 0.03  leader share 2.35  leader waits 0.33  helpers start 0.34/0.31  longest share 2.22  last end 2.52
+     posts finding sleepers 0/0/0, leader yields 38; longest 19.9 us; by length (us from: count): 6.1:51831 8.2:5441 12.3:13 16.4:1; last to finish (thread: phases): 0:1394 1:18200 2:52869 3:75860 4:23535
+both worker product 8.57 us (team product 8.54, overhang 0.09); hand-over 0.22, hand-back 0.17 us; loop 9.42 us, processor 56.5 us per product; 53092 products; team preempted 10 times
+     residues   set-up 0.08  leader share 0.83  leader waits 0.49  helpers start 0.33/0.30  longest share 0.79  last end 1.11
+     transforms set-up 0.01  leader share 3.66  leader waits 0.65  helpers start 0.31/0.28  longest share 3.84  last end 4.15
+     CRT        set-up 0.03  leader share 2.35  leader waits 0.34  helpers start 0.34/0.31  longest share 2.23  last end 2.54
+     posts finding sleepers 0/0/0, leader yields 32; longest 15.1 us; by length (us from: count): 6.1:9348 8.2:43721 12.3:23; last to finish (thread: phases): 0:4307 1:16149 2:48407 3:41946 4:48467
+wall 2.06 s, user 12.10 s, sys 0.00 s, peak RSS 4208 KB
+== teambench 1024 1624 0 8 0.5 0,1,2,3,4,5,6,7,8 0 TB_CRT=1
+K=1024 q=1624 x 1624 limbs, np 6, 136 bits, transform 2^11, team 8 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6 7 8
+iso  worker product 24.51 us (team product 24.49, overhang 0.19); hand-over 0.16, hand-back 0.16 us; loop 24.93 us, processor 224.4 us per product; 20057 products; team preempted 2 times
+     residues   set-up 0.14  leader share 2.09  leader waits 0.60  helpers start 0.36/0.30  longest share 2.10  last end 2.44
+     transforms set-up 0.06  leader share 12.44  leader waits 0.66  helpers start 0.31/0.26  longest share 12.59  last end 12.92
+     CRT        set-up 0.06  leader share 7.39  leader waits 0.86  helpers start 0.38/0.32  longest share 7.74  last end 8.08
+     posts finding sleepers 0/0/0, leader yields 396; longest 52.4 us; by length (us from: count): 16.4:12917 24.6:7123 32.8:16 49.1:1; last to finish (thread: phases): 0:1854 1:421 2:6788 3:7210 4:8639 5:2844 6:18125 7:14290
+in   worker product 24.87 us (team product 24.85, overhang 0.17); hand-over 0.16, hand-back 0.17 us; loop 25.68 us, processor 231.1 us per product; 19474 products; team preempted 8 times
+     residues   set-up 0.14  leader share 2.16  leader waits 0.65  helpers start 0.36/0.30  longest share 2.27  last end 2.59
+     transforms set-up 0.06  leader share 12.55  leader waits 0.76  helpers start 0.38/0.33  longest share 12.75  last end 13.15
+     CRT        set-up 0.06  leader share 7.74  leader waits 0.55  helpers start 0.40/0.34  longest share 7.77  last end 8.12
+     posts finding sleepers 0/0/0, leader yields 15; longest 36.8 us; by length (us from: count): 16.4:7380 24.6:12093 32.8:1; last to finish (thread: phases): 0:1928 1:176 2:6725 3:8775 4:17740 5:2513 6:15093 7:5472
+out  worker product 24.58 us (team product 24.55, overhang 0.16); hand-over 0.15, hand-back 0.17 us; loop 25.94 us, processor 233.5 us per product; 19273 products; team preempted 1 times
+     residues   set-up 0.14  leader share 2.12  leader waits 0.59  helpers start 0.35/0.29  longest share 2.11  last end 2.44
+     transforms set-up 0.06  leader share 12.48  leader waits 0.70  helpers start 0.32/0.27  longest share 12.68  last end 13.01
+     CRT        set-up 0.06  leader share 7.71  leader waits 0.53  helpers start 0.38/0.32  longest share 7.75  last end 8.08
+     posts finding sleepers 0/0/0, leader yields 78; longest 37.0 us; by length (us from: count): 16.4:10621 24.6:8651 32.8:1; last to finish (thread: phases): 0:1946 1:181 2:4465 3:7309 4:8428 5:1555 6:17942 7:15993
+both worker product 25.07 us (team product 25.04, overhang 0.16); hand-over 0.17, hand-back 0.17 us; loop 27.17 us, processor 244.5 us per product; 18405 products; team preempted 8 times
+     residues   set-up 0.14  leader share 2.20  leader waits 0.66  helpers start 0.36/0.30  longest share 2.30  last end 2.62
+     transforms set-up 0.06  leader share 12.62  leader waits 0.88  helpers start 0.36/0.31  longest share 13.01  last end 13.36
+     CRT        set-up 0.06  leader share 7.69  leader waits 0.57  helpers start 0.35/0.29  longest share 7.81  last end 8.12
+     posts finding sleepers 0/0/0, leader yields 46; longest 36.0 us; by length (us from: count): 16.4:3537 24.6:14867 32.8:1; last to finish (thread: phases): 0:1484 1:728 2:2325 3:8693 4:13563 5:1536 6:19164 7:7722
+wall 2.07 s, user 18.25 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 1024 1624 0 6 0.5 0,1,2,3,4,5,6 0 TB_CRT=1
+K=1024 q=1624 x 1624 limbs, np 6, 136 bits, transform 2^11, team 6 (range CRT), cpus main 0 worker 1 helpers 2 3 4 5 6
+iso  worker product 26.57 us (team product 26.54, overhang 0.12); hand-over 0.18, hand-back 0.14 us; loop 26.97 us, processor 188.8 us per product; 18540 products; team preempted 2 times
+     residues   set-up 0.10  leader share 2.77  leader waits 0.45  helpers start 0.36/0.30  longest share 2.74  last end 3.09
+     transforms set-up 0.02  leader share 12.30  leader waits 0.56  helpers start 0.31/0.25  longest share 12.44  last end 12.71
+     CRT        set-up 0.04  leader share 9.19  leader waits 0.99  helpers start 0.33/0.27  longest share 9.74  last end 10.03
+     posts finding sleepers 0/0/0, leader yields 98; longest 39.5 us; by length (us from: count): 24.6:18533 32.8:7; last to finish (thread: phases): 0:323 1:4403 2:1484 3:6004 4:23687 5:19719
+in   worker product 26.80 us (team product 26.77, overhang 0.12); hand-over 0.15, hand-back 0.15 us; loop 27.61 us, processor 193.3 us per product; 18110 products; team preempted 6 times
+     residues   set-up 0.10  leader share 2.88  leader waits 0.47  helpers start 0.36/0.30  longest share 2.86  last end 3.21
+     transforms set-up 0.02  leader share 12.34  leader waits 0.61  helpers start 0.33/0.27  longest share 12.50  last end 12.80
+     CRT        set-up 0.04  leader share 9.35  leader waits 0.84  helpers start 0.33/0.27  longest share 9.74  last end 10.04
+     posts finding sleepers 0/0/0, leader yields 39; longest 34.6 us; by length (us from: count): 24.6:18105 32.8:5; last to finish (thread: phases): 0:713 1:3071 2:1124 3:5602 4:27331 5:16489
+out  worker product 26.65 us (team product 26.62, overhang 0.12); hand-over 0.12, hand-back 0.14 us; loop 27.97 us, processor 195.8 us per product; 17875 products; team preempted 1 times
+     residues   set-up 0.10  leader share 2.76  leader waits 0.46  helpers start 0.36/0.30  longest share 2.74  last end 3.09
+     transforms set-up 0.02  leader share 12.28  leader waits 0.45  helpers start 0.31/0.25  longest share 12.31  last end 12.58
+     CRT        set-up 0.04  leader share 9.33  leader waits 1.06  helpers start 0.33/0.27  longest share 9.94  last end 10.23
+     posts finding sleepers 0/0/0, leader yields 85; longest 42.1 us; by length (us from: count): 24.6:17873 32.8:2; last to finish (thread: phases): 0:244 1:3072 2:669 3:6463 4:26330 5:16847
+both worker product 26.94 us (team product 26.91, overhang 0.12); hand-over 0.16, hand-back 0.15 us; loop 28.99 us, processor 202.9 us per product; 17250 products; team preempted 12 times
+     residues   set-up 0.10  leader share 2.89  leader waits 0.50  helpers start 0.36/0.30  longest share 2.92  last end 3.25
+     transforms set-up 0.02  leader share 12.33  leader waits 0.55  helpers start 0.33/0.27  longest share 12.42  last end 12.72
+     CRT        set-up 0.04  leader share 9.34  leader waits 1.03  helpers start 0.33/0.27  longest share 9.93  last end 10.21
+     posts finding sleepers 0/0/0, leader yields 189; longest 36.0 us; by length (us from: count): 24.6:17240 32.8:10; last to finish (thread: phases): 0:629 1:7615 2:957 3:5224 4:24102 5:13223
+wall 2.07 s, user 14.21 s, sys 0.00 s, peak RSS 4720 KB
+== teambench 1024 1624 0 4 0.5 0,1,2,3,4 0 TB_CRT=1
+K=1024 q=1624 x 1624 limbs, np 6, 136 bits, transform 2^11, team 4 (range CRT), cpus main 0 worker 1 helpers 2 3 4
+iso  worker product 43.68 us (team product 43.66, overhang 0.07); hand-over 0.11, hand-back 0.18 us; loop 44.04 us, processor 220.2 us per product; 11353 products; team preempted 6 times
+     residues   set-up 0.09  leader share 3.80  leader waits 0.58  helpers start 0.27/0.23  longest share 3.99  last end 4.23
+     transforms set-up 0.01  leader share 23.93  leader waits 0.54  helpers start 0.26/0.22  longest share 24.11  last end 24.35
+     CRT        set-up 0.02  leader share 13.74  leader waits 0.88  helpers start 0.27/0.23  longest share 14.29  last end 14.50
+     posts finding sleepers 0/0/0, leader yields 73; longest 56.6 us; by length (us from: count): 32.8:11343 49.1:10; last to finish (thread: phases): 0:131 1:15285 2:8150 3:10493
+in   worker product 43.71 us (team product 43.69, overhang 0.07); hand-over 0.15, hand-back 0.17 us; loop 44.53 us, processor 223.0 us per product; 11230 products; team preempted 0 times
+     residues   set-up 0.09  leader share 3.96  leader waits 0.47  helpers start 0.27/0.24  longest share 4.05  last end 4.30
+     transforms set-up 0.01  leader share 23.96  leader waits 0.54  helpers start 0.26/0.23  longest share 24.14  last end 24.39
+     CRT        set-up 0.02  leader share 13.70  leader waits 0.86  helpers start 0.28/0.25  longest share 14.21  last end 14.44
+     posts finding sleepers 0/0/0, leader yields 21; longest 51.1 us; by length (us from: count): 32.8:11227 49.1:3; last to finish (thread: phases): 0:412 1:15232 2:7740 3:10306
+out  worker product 43.66 us (team product 43.63, overhang 0.07); hand-over 0.15, hand-back 0.17 us; loop 45.03 us, processor 225.1 us per product; 11104 products; team preempted 3 times
+     residues   set-up 0.09  leader share 3.79  leader waits 0.54  helpers start 0.27/0.24  longest share 3.94  last end 4.18
+     transforms set-up 0.01  leader share 23.93  leader waits 0.54  helpers start 0.25/0.22  longest share 24.11  last end 24.34
+     CRT        set-up 0.02  leader share 13.67  leader waits 0.98  helpers start 0.27/0.23  longest share 14.32  last end 14.53
+     posts finding sleepers 0/0/0, leader yields 23; longest 49.2 us; by length (us from: count): 32.8:11103 49.1:1; last to finish (thread: phases): 0:516 1:14249 2:8236 3:10311
+both worker product 43.82 us (team product 43.80, overhang 0.07); hand-over 0.17, hand-back 0.17 us; loop 45.91 us, processor 229.5 us per product; 10891 products; team preempted 0 times
+     residues   set-up 0.09  leader share 3.88  leader waits 0.56  helpers start 0.27/0.24  longest share 4.07  last end 4.32
+     transforms set-up 0.01  leader share 23.94  leader waits 0.57  helpers start 0.26/0.22  longest share 24.15  last end 24.40
+     CRT        set-up 0.02  leader share 13.67  leader waits 0.98  helpers start 0.28/0.25  longest share 14.30  last end 14.52
+     posts finding sleepers 0/0/0, leader yields 20; longest 49.3 us; by length (us from: count): 32.8:10888 49.1:3; last to finish (thread: phases): 0:259 1:15866 2:6391 3:10157
+wall 2.09 s, user 10.23 s, sys 0.00 s, peak RSS 4720 KB
+== B256 flat range CRT: E=32, -PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000 -UW 1 -TK 4096 4 -TQ 1 -TC 1 -TP 1
+pipeline: K <= 256, c 16, mode 0, 26 stages on 26 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+chain pool and disk products on 8 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 34, teams 6 of size 4, cores used 56, workers without a core 11
+team sizes by K: 256:6 512:6 1024:4 2048:4 4096:4 8192:4
+main thread: user 5.912 sys 3.352 s, voluntary cs 19926, involuntary cs 3072
+processor: user 603.3 s, sys 27.1 s, 45.7 cores on average over 13.789 s; peak RSS 7.1 GB; page faults 82006 minor, 0 major
+processor by thread kind (s): main 9.3 pstage 265.3 wteam 45.5 thelp 187.0 wbig 27.5 wsmall 0.0 flint 90.9 omp 0.0 power 0.0 other 0.0 exited 4.9
+context switches by thread kind (voluntary/involuntary): main 19926/3072 pstage 3464419/2508 wteam 216580/2010 thelp 208956/479 wbig 794995/74309 wsmall 0/0 flint 181352/100882 omp 152/0 power 0/0 other 0/0
+main thread: setup before the recursion 0.027 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3376
+pipeline: 26 stages; stage threads 1..25 working 37.8 s, spinning in nodes 56.0 s, spinning between nodes 167.3 s, napping 82.8 s; stage 0 (main) in nodes 4.5 s, of it leaf 1.7 s, waiting 2.2 s
+checked RAM products: 16355 (prime 1716693631713612901)
+precomp 2560.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     67108864            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     33554432            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2     16777216            4      0.000      0.006      0.988      0.000            0      0.000      0.000      0.000
+P  3      8388608            8      0.000      0.011      1.960      0.000            0      0.000      0.000      0.000
+P  4      4194304           16      0.000      0.012      2.449      0.000            0      0.000      0.000      0.000
+P  5      2097152           32      0.000      0.015      2.878      0.000            0      0.000      0.000      0.000
+P  6      1048576           64      0.000      0.018      3.220      0.000            0      0.000      0.000      0.000
+P  7       524288          128      0.000      0.023      3.422      0.000            0      0.000      0.000      0.000
+P  8       262144          256      0.000      0.028      3.689      0.000            0      0.000      0.000      0.000
+P  9       131072          512      0.000      0.038      3.857      0.000            0      0.000      0.000      0.000
+P 10        65536         1024      0.000      0.120      4.450      0.001            0      0.000      0.000      0.000
+P 11        32768         2048      0.000      0.064      5.318      0.111            0      0.000      0.000      0.000
+P 12        16384         4096      0.000      0.064      6.248      1.452            0      0.000      0.000      0.000
+P 13         8192         8192      0.000      0.068      4.150      0.612            0      0.000      0.000      0.000
+P 14         4096        16384      0.000      0.068      4.108      0.932            0      0.000      0.000      0.000
+P 15         2048        32768      0.000      0.078      4.431      1.522            0      0.000      0.000      0.000
+P 16         1024        65536      0.000      0.091      4.341      1.861            0      0.000      0.000      0.000
+P 17          512       131072      0.000      0.090      1.876      0.577            0      0.000      0.000      0.000
+P 18          256       262144      0.000      0.114      2.058      1.274       262144      4.484      0.000      0.000
+n 19          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+team d13 K=8192 size 4: 8190 team products of 8190; worker per product 506.77 us, of it in the team product 494.73 us, overhang 0.06 us; hand-over 50.18 us; hand-back 27.66 us (2991 times main was waiting); posts finding sleepers 8190/0/0, leader yields 0
+  residues   set-up 0.03  leader share 20.12  leader waits 110.75  helpers start 115.35/50.14  longest share 21.11  last end 136.38
+  transforms set-up 0.00  leader share 263.39  leader waits 2.17  helpers start 1.81/0.80  longest share 133.91  last end 267.38
+  CRT        set-up 0.00  leader share 85.58  leader waits 5.28  helpers start 2.31/0.87  longest share 88.01  last end 90.50
+  longest 11841.7 us; products by length (us from: count): 262.1:3387 393.2:3477 524.3:540 786.4:417 1048.6:196 1572.9:69 2097.2:59 3145.7:39 4194.3:2 6291.5:3 8388.6:1; last to finish (thread: phases): 0:8712 1:5689 2:3395 3:6774
+team d14 K=4096 size 4: 16382 team products of 16382; worker per product 250.78 us, of it in the team product 250.65 us, overhang 0.05 us; hand-over 32.33 us; hand-back 52.08 us (2116 times main was waiting); posts finding sleepers 13268/0/0, leader yields 0
+  residues   set-up 0.02  leader share 10.69  leader waits 68.03  helpers start 72.48/30.49  longest share 11.46  last end 83.41
+  transforms set-up 0.00  leader share 121.88  leader waits 0.54  helpers start 0.60/0.27  longest share 62.15  last end 122.75
+  CRT        set-up 0.00  leader share 42.66  leader waits 1.74  helpers start 0.62/0.31  longest share 43.65  last end 44.27
+  longest 3944.1 us; products by length (us from: count): 131.1:7673 196.6:6900 262.1:424 393.2:352 524.3:406 786.4:366 1048.6:122 1572.9:35 2097.2:76 3145.7:28; last to finish (thread: phases): 0:17834 1:7585 2:8861 3:14866
+team d15 K=2048 size 4: 32766 team products of 32766; worker per product 135.24 us, of it in the team product 135.14 us, overhang 0.03 us; hand-over 17.46 us; hand-back 27.01 us (8971 times main was waiting); posts finding sleepers 17461/0/0, leader yields 0
+  residues   set-up 0.02  leader share 5.28  leader waits 45.36  helpers start 47.59/19.67  longest share 5.68  last end 53.11
+  transforms set-up 0.00  leader share 58.63  leader waits 0.36  helpers start 0.35/0.18  longest share 30.05  last end 59.15
+  CRT        set-up 0.00  leader share 21.78  leader waits 1.02  helpers start 0.29/0.20  longest share 22.41  last end 22.69
+  longest 6852.3 us; products by length (us from: count): 65.5:20412 98.3:10025 131.1:341 196.6:152 262.1:269 393.2:169 524.3:382 786.4:812 1048.6:81 1572.9:27 2097.2:71 3145.7:23 4194.3:1 6291.5:1; last to finish (thread: phases): 0:35887 1:14972 2:16685 3:30754
+team d16 K=1024 size 4: 65534 team products of 65534; worker per product 66.24 us, of it in the team product 66.14 us, overhang 0.04 us; hand-over 10.99 us; hand-back 50.95 us (4640 times main was waiting); posts finding sleepers 11649/0/0, leader yields 0
+  residues   set-up 0.02  leader share 3.37  leader waits 24.11  helpers start 24.76/9.86  longest share 3.52  last end 28.24
+  transforms set-up 0.00  leader share 22.14  leader waits 0.51  helpers start 0.31/0.17  longest share 22.32  last end 22.79
+  CRT        set-up 0.00  leader share 14.31  leader waits 0.63  helpers start 0.23/0.14  longest share 14.66  last end 14.89
+  longest 11902.0 us; products by length (us from: count): 32.8:60442 49.2:2784 65.5:240 98.3:117 131.1:128 196.6:142 262.1:208 393.2:110 524.3:273 786.4:854 1048.6:92 1572.9:37 2097.2:80 3145.7:24 4194.3:2 8388.6:1; last to finish (thread: phases): 0:28555 1:57322 2:78000 3:32725
+team d17 K=512 size 6: 131070 team products of 131070; worker per product 14.31 us, of it in the team product 14.20 us, overhang 0.09 us; hand-over 8.01 us; hand-back 78.55 us (895 times main was waiting); posts finding sleepers 81/0/0, leader yields 0
+  residues   set-up 0.02  leader share 1.32  leader waits 0.84  helpers start 0.68/0.42  longest share 1.33  last end 1.98
+  transforms set-up 0.00  leader share 6.26  leader waits 0.34  helpers start 0.26/0.18  longest share 6.46  last end 6.69
+  CRT        set-up 0.00  leader share 5.16  leader waits 0.14  helpers start 0.19/0.13  longest share 5.18  last end 5.35
+  longest 2964.4 us; products by length (us from: count): 12.3:128811 16.4:2173 24.6:58 32.8:2 49.2:2 65.5:1 98.3:2 196.6:1 524.3:2 786.4:6 1572.9:5 2097.2:7; last to finish (thread: phases): 0:79721 1:31622 2:68395 3:47284 4:60499 5:105689
+team d18 K=256 size 6: 262142 team products of 262142; worker per product 7.85 us, of it in the team product 7.74 us, overhang 0.07 us; hand-over 4.04 us; hand-back 103.65 us (4267 times main was waiting); posts finding sleepers 48/0/0, leader yields 0
+  residues   set-up 0.02  leader share 0.59  leader waits 0.57  helpers start 0.41/0.26  longest share 0.65  last end 0.99
+  transforms set-up 0.00  leader share 3.95  leader waits 0.20  helpers start 0.23/0.17  longest share 4.01  last end 4.23
+  CRT        set-up 0.00  leader share 2.01  leader waits 0.32  helpers start 0.18/0.13  longest share 2.17  last end 2.31
+  longest 4926.4 us; products by length (us from: count): 6.1:256183 8.2:4309 12.3:1524 16.4:95 24.6:6 32.8:3 65.5:1 98.3:1 131.1:1 196.6:2 393.2:1 524.3:2 786.4:3 1572.9:5 2097.2:4 3145.7:1 4194.3:1; last to finish (thread: phases): 0:98279 1:153267 2:181867 3:134659 4:85295 5:133059
+N=4294967296 bits=2512394814 mod4=1 time=13.789 maxrss_mb=7256.1
+wall 13.87 s, user 603.43 s, sys 27.19 s, peak RSS 7430228 KB
+== B256 flat range CRT no timers: E=32, -PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000 -UW 1 -TK 4096 4 -TQ 1 -TC 1
+pipeline: K <= 256, c 16, mode 0, 26 stages on 26 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+chain pool and disk products on 8 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 34, teams 6 of size 4, cores used 56, workers without a core 11
+team sizes by K: 256:6 512:6 1024:4 2048:4 4096:4 8192:4
+main thread: user 6.132 sys 3.166 s, voluntary cs 19608, involuntary cs 3028
+processor: user 602.3 s, sys 26.8 s, 45.8 cores on average over 13.734 s; peak RSS 7.0 GB; page faults 85517 minor, 0 major
+processor by thread kind (s): main 9.3 pstage 265.1 wteam 45.2 thelp 186.2 wbig 27.5 wsmall 0.0 flint 90.9 omp 0.0 power 0.0 other 0.0 exited 4.9
+context switches by thread kind (voluntary/involuntary): main 19608/3028 pstage 3405584/2534 wteam 216769/2095 thelp 208393/419 wbig 785491/72714 wsmall 0/0 flint 181373/90488 omp 128/0 power 0/0 other 0/0
+main thread: setup before the recursion 0.027 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3371
+pipeline: 26 stages; stage threads 1..25 working 37.6 s, spinning in nodes 57.8 s, spinning between nodes 165.7 s, napping 81.5 s; stage 0 (main) in nodes 4.6 s, of it leaf 1.7 s, waiting 2.3 s
+checked RAM products: 16355 (prime 2171510885172210217)
+precomp 2560.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     67108864            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     33554432            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2     16777216            4      0.000      0.006      0.985      0.000            0      0.000      0.000      0.000
+P  3      8388608            8      0.000      0.011      1.941      0.000            0      0.000      0.000      0.000
+P  4      4194304           16      0.000      0.011      2.463      0.000            0      0.000      0.000      0.000
+P  5      2097152           32      0.000      0.015      2.890      0.000            0      0.000      0.000      0.000
+P  6      1048576           64      0.000      0.019      3.180      0.000            0      0.000      0.000      0.000
+P  7       524288          128      0.000      0.023      3.410      0.000            0      0.000      0.000      0.000
+P  8       262144          256      0.000      0.028      3.578      0.000            0      0.000      0.000      0.000
+P  9       131072          512      0.000      0.039      3.826      0.000            0      0.000      0.000      0.000
+P 10        65536         1024      0.000      0.128      4.473      0.001            0      0.000      0.000      0.000
+P 11        32768         2048      0.000      0.065      5.202      0.093            0      0.000      0.000      0.000
+P 12        16384         4096      0.000      0.064      6.305      1.461            0      0.000      0.000      0.000
+P 13         8192         8192      0.000      0.066      4.087      0.591            0      0.000      0.000      0.000
+P 14         4096        16384      0.000      0.067      4.058      1.000            0      0.000      0.000      0.000
+P 15         2048        32768      0.000      0.077      4.187      1.294            0      0.000      0.000      0.000
+P 16         1024        65536      0.000      0.091      4.415      1.813            0      0.000      0.000      0.000
+P 17          512       131072      0.000      0.090      1.843      0.654            0      0.000      0.000      0.000
+P 18          256       262144      0.000      0.114      2.018      1.259       262144      4.596      0.000      0.000
+n 19          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+N=4294967296 bits=2512394814 mod4=1 time=13.734 maxrss_mb=7150.6
+wall 13.81 s, user 602.43 s, sys 26.84 s, peak RSS 7322204 KB
+== B256 hub range CRT: E=32, -PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000 -UW 1 -TK 4096 4 -TC 1 -TP 1
+pipeline: K <= 256, c 16, mode 0, 26 stages on 26 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+chain pool and disk products on 8 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 34, teams 6 of size 4, cores used 56, workers without a core 11
+team sizes by K: 256:6 512:6 1024:4 2048:4 4096:4 8192:4
+main thread: user 6.067 sys 3.027 s, voluntary cs 24777, involuntary cs 2840
+processor: user 591.5 s, sys 33.0 s, 43.2 cores on average over 14.457 s; peak RSS 6.9 GB; page faults 84697 minor, 0 major
+processor by thread kind (s): main 9.1 pstage 264.7 wteam 47.0 thelp 180.1 wbig 27.9 wsmall 0.0 flint 90.9 omp 0.0 power 0.0 other 0.0 exited 4.9
+context switches by thread kind (voluntary/involuntary): main 24777/2840 pstage 4306475/1775 wteam 237531/1394 thelp 365568/219 wbig 876878/55563 wsmall 0/0 flint 180663/109706 omp 139/0 power 0/0 other 0/0
+main thread: setup before the recursion 0.027 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3735
+pipeline: 26 stages; stage threads 1..25 working 37.6 s, spinning in nodes 54.2 s, spinning between nodes 167.2 s, napping 101.7 s; stage 0 (main) in nodes 4.4 s, of it leaf 1.7 s, waiting 2.2 s
+checked RAM products: 16355 (prime 1701781683795531749)
+precomp 2560.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     67108864            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     33554432            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2     16777216            4      0.000      0.006      0.978      0.000            0      0.000      0.000      0.000
+P  3      8388608            8      0.000      0.010      2.003      0.000            0      0.000      0.000      0.000
+P  4      4194304           16      0.000      0.011      2.444      0.000            0      0.000      0.000      0.000
+P  5      2097152           32      0.000      0.015      2.930      0.000            0      0.000      0.000      0.000
+P  6      1048576           64      0.000      0.018      3.148      0.000            0      0.000      0.000      0.000
+P  7       524288          128      0.000      0.022      3.273      0.000            0      0.000      0.000      0.000
+P  8       262144          256      0.000      0.027      3.479      0.000            0      0.000      0.000      0.000
+P  9       131072          512      0.000      0.038      3.631      0.000            0      0.000      0.000      0.000
+P 10        65536         1024      0.000      0.101      4.261      0.002            0      0.000      0.000      0.000
+P 11        32768         2048      0.000      0.065      4.651      0.068            0      0.000      0.000      0.000
+P 12        16384         4096      0.000      0.066      5.384      0.820            0      0.000      0.000      0.000
+P 13         8192         8192      0.000      0.068      5.056      1.007            0      0.000      0.000      0.000
+P 14         4096        16384      0.000      0.069      5.558      1.829            0      0.000      0.000      0.000
+P 15         2048        32768      0.000      0.077      5.089      1.818            0      0.000      0.000      0.000
+P 16         1024        65536      0.000      0.092      4.362      1.555            0      0.000      0.000      0.000
+P 17          512       131072      0.000      0.090      2.015      0.467            0      0.000      0.000      0.000
+P 18          256       262144      0.000      0.113      2.255      1.524       262144      4.423      0.000      0.000
+n 19          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+team d13 K=8192 size 4: 8190 team products of 8190; worker per product 617.35 us, of it in the team product 605.45 us, overhang 0.06 us; hand-over 43.73 us; hand-back 27.50 us (3319 times main was waiting); posts finding sleepers 8190/1308/8189, leader yields 5030329
+  residues   set-up 0.06  leader share 26.33  leader waits 104.66  helpers start 94.21/43.35  longest share 21.16  last end 114.61
+  transforms set-up 0.03  leader share 262.93  leader waits 22.17  helpers start 18.01/8.06  longest share 132.92  last end 276.41
+  CRT        set-up 0.02  leader share 90.43  leader waits 98.75  helpers start 96.93/44.95  longest share 85.72  last end 182.14
+  longest 10001.4 us; products by length (us from: count): 262.1:3016 393.2:3470 524.3:547 786.4:397 1048.6:218 1572.9:325 2097.2:73 3145.7:95 4194.3:23 6291.5:12 8388.6:14; last to finish (thread: phases): 0:8477 1:5184 2:4567 3:6342
+team d14 K=4096 size 4: 16382 team products of 16382; worker per product 339.27 us, of it in the team product 339.24 us, overhang 0.07 us; hand-over 26.85 us; hand-back 31.79 us (4947 times main was waiting); posts finding sleepers 14018/1687/16382, leader yields 7108830
+  residues   set-up 0.07  leader share 15.62  leader waits 69.66  helpers start 65.19/27.78  longest share 11.41  last end 76.09
+  transforms set-up 0.02  leader share 122.18  leader waits 10.91  helpers start 9.14/3.64  longest share 62.17  last end 129.74
+  CRT        set-up 0.02  leader share 48.13  leader waits 72.57  helpers start 72.93/30.21  longest share 43.05  last end 115.63
+  longest 10543.6 us; products by length (us from: count): 131.1:6670 196.6:7245 262.1:428 393.2:427 524.3:315 786.4:353 1048.6:298 1572.9:415 2097.2:96 3145.7:91 4194.3:22 6291.5:7 8388.6:15; last to finish (thread: phases): 0:16558 1:9340 2:10138 3:13110
+team d15 K=2048 size 4: 32766 team products of 32766; worker per product 155.32 us, of it in the team product 155.29 us, overhang 0.06 us; hand-over 11.99 us; hand-back 17.90 us (15674 times main was waiting); posts finding sleepers 12368/1326/32131, leader yields 6039616
+  residues   set-up 0.04  leader share 7.26  leader waits 30.74  helpers start 29.59/11.78  longest share 5.69  last end 35.18
+  transforms set-up 0.02  leader share 59.06  leader waits 3.25  helpers start 2.79/1.21  longest share 29.83  last end 61.31
+  CRT        set-up 0.02  leader share 25.70  leader waits 29.15  helpers start 31.98/12.79  longest share 22.09  last end 53.76
+  longest 9003.0 us; products by length (us from: count): 65.5:15196 98.3:15370 131.1:476 196.6:152 262.1:236 393.2:183 524.3:254 786.4:164 1048.6:181 1572.9:364 2097.2:107 3145.7:54 4194.3:14 6291.5:6 8388.6:9; last to finish (thread: phases): 0:34017 1:18210 2:21126 3:24945
+team d16 K=1024 size 4: 65534 team products of 65534; worker per product 66.55 us, of it in the team product 66.52 us, overhang 0.06 us; hand-over 7.44 us; hand-back 45.22 us (3880 times main was waiting); posts finding sleepers 12490/1847/148, leader yields 4747270
+  residues   set-up 0.04  leader share 4.34  leader waits 21.36  helpers start 20.97/8.57  longest share 3.54  last end 24.46
+  transforms set-up 0.02  leader share 22.41  leader waits 2.10  helpers start 1.87/0.85  longest share 22.39  last end 24.27
+  CRT        set-up 0.02  leader share 14.60  leader waits 1.57  helpers start 1.01/0.48  longest share 15.00  last end 15.97
+  longest 8846.6 us; products by length (us from: count): 32.8:60575 49.2:3061 65.5:134 98.3:88 131.1:94 196.6:84 262.1:142 393.2:78 524.3:220 786.4:797 1048.6:60 1572.9:85 2097.2:79 3145.7:28 4194.3:6 6291.5:1 8388.6:2; last to finish (thread: phases): 0:12939 1:75744 2:80502 3:27417
+team d17 K=512 size 6: 131070 team products of 131070; worker per product 15.37 us, of it in the team product 15.35 us, overhang 0.09 us; hand-over 6.79 us; hand-back 72.56 us (826 times main was waiting); posts finding sleepers 112/0/0, leader yields 149399
+  residues   set-up 0.07  leader share 1.19  leader waits 1.15  helpers start 0.72/0.35  longest share 1.32  last end 2.02
+  transforms set-up 0.02  leader share 6.37  leader waits 0.66  helpers start 0.31/0.26  longest share 6.59  last end 6.87
+  CRT        set-up 0.04  leader share 5.41  leader waits 0.34  helpers start 0.30/0.24  longest share 5.36  last end 5.61
+  longest 4860.2 us; products by length (us from: count): 12.3:128007 16.4:2924 24.6:93 32.8:7 49.2:1 65.5:1 98.3:2 131.1:2 196.6:1 393.2:2 524.3:1 786.4:6 1048.6:4 1572.9:3 2097.2:14 4194.3:2; last to finish (thread: phases): 0:12507 1:15553 2:54032 3:51725 4:111828 5:147565
+team d18 K=256 size 6: 262142 team products of 262142; worker per product 8.60 us, of it in the team product 8.57 us, overhang 0.09 us; hand-over 4.08 us; hand-back 157.89 us (4144 times main was waiting); posts finding sleepers 78/0/0, leader yields 134328
+  residues   set-up 0.06  leader share 0.56  leader waits 0.73  helpers start 0.41/0.24  longest share 0.68  last end 1.03
+  transforms set-up 0.02  leader share 3.97  leader waits 0.48  helpers start 0.22/0.19  longest share 4.07  last end 4.27
+  CRT        set-up 0.04  leader share 2.12  leader waits 0.51  helpers start 0.25/0.21  longest share 2.23  last end 2.46
+  longest 3008.2 us; products by length (us from: count): 6.1:109383 8.2:150664 12.3:1860 16.4:197 24.6:3 32.8:1 49.2:1 65.5:2 262.1:1 393.2:3 524.3:3 786.4:5 1048.6:3 1572.9:4 2097.2:12; last to finish (thread: phases): 0:1603 1:225180 2:211219 3:142374 4:56445 5:149605
+N=4294967296 bits=2512394814 mod4=1 time=14.457 maxrss_mb=7091.4
+wall 14.53 s, user 591.55 s, sys 33.13 s, peak RSS 7261604 KB
+== B256 teams 8 flat range CRT: E=32, -PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -PI 1000 -UW 1 -TK 4096 4 -TF 2 8 -TQ 1 -TC 1 -TP 1
+pipeline: K <= 256, c 16, mode 0, 26 stages on 26 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+chain pool and disk products on 8 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 34, teams 6 of size 3, cores used 56, workers without a core 11
+team sizes by K: 256:8 512:8 1024:3 2048:3 4096:3 8192:3
+main thread: user 6.426 sys 3.091 s, voluntary cs 19801, involuntary cs 3438
+processor: user 650.9 s, sys 27.1 s, 48.1 cores on average over 14.103 s; peak RSS 7.1 GB; page faults 84112 minor, 0 major
+processor by thread kind (s): main 9.5 pstage 272.0 wteam 45.4 thelp 228.1 wbig 27.4 wsmall 0.0 flint 90.6 omp 0.0 power 0.0 other 0.0 exited 4.8
+context switches by thread kind (voluntary/involuntary): main 19801/3438 pstage 3495108/2629 wteam 226516/2688 thelp 135867/501 wbig 798782/85289 wsmall 0/0 flint 181927/99961 omp 130/0 power 0/0 other 0/0
+main thread: setup before the recursion 0.027 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3232
+pipeline: 26 stages; stage threads 1..25 working 36.9 s, spinning in nodes 62.7 s, spinning between nodes 168.4 s, napping 83.8 s; stage 0 (main) in nodes 4.9 s, of it leaf 1.7 s, waiting 2.7 s
+checked RAM products: 16355 (prime 2146033293155220743)
+precomp 2560.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     67108864            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     33554432            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2     16777216            4      0.000      0.006      0.997      0.000            0      0.000      0.000      0.000
+P  3      8388608            8      0.000      0.012      2.004      0.000            0      0.000      0.000      0.000
+P  4      4194304           16      0.000      0.013      2.607      0.000            0      0.000      0.000      0.000
+P  5      2097152           32      0.000      0.016      3.026      0.000            0      0.000      0.000      0.000
+P  6      1048576           64      0.000      0.019      3.350      0.000            0      0.000      0.000      0.000
+P  7       524288          128      0.000      0.023      3.583      0.000            0      0.000      0.000      0.000
+P  8       262144          256      0.000      0.029      3.799      0.000            0      0.000      0.000      0.000
+P  9       131072          512      0.000      0.045      4.013      0.000            0      0.000      0.000      0.000
+P 10        65536         1024      0.000      0.130      4.650      0.000            0      0.000      0.000      0.000
+P 11        32768         2048      0.000      0.064      5.393      0.115            0      0.000      0.000      0.000
+P 12        16384         4096      0.000      0.065      6.535      1.447            0      0.000      0.000      0.000
+P 13         8192         8192      0.000      0.067      4.093      0.549            0      0.000      0.000      0.000
+P 14         4096        16384      0.000      0.069      4.030      0.848            0      0.000      0.000      0.000
+P 15         2048        32768      0.000      0.078      4.342      1.419            0      0.000      0.000      0.000
+P 16         1024        65536      0.000      0.089      4.491      1.783            0      0.000      0.000      0.000
+P 17          512       131072      0.000      0.090      1.711      0.719            0      0.000      0.000      0.000
+P 18          256       262144      0.000      0.112      1.999      1.378       262144      4.861      0.000      0.000
+n 19          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+team d13 K=8192 size 3: 8190 team products of 8190; worker per product 499.81 us, of it in the team product 487.63 us, overhang 0.04 us; hand-over 54.39 us; hand-back 13.99 us (3176 times main was waiting); posts finding sleepers 8183/0/0, leader yields 0
+  residues   set-up 0.03  leader share 26.27  leader waits 75.38  helpers start 79.30/45.98  longest share 26.83  last end 105.76
+  transforms set-up 0.00  leader share 261.39  leader waits 2.46  helpers start 1.20/0.61  longest share 261.69  last end 264.40
+  CRT        set-up 0.00  leader share 113.31  leader waits 4.02  helpers start 0.99/0.53  longest share 116.10  last end 117.27
+  longest 9975.7 us; products by length (us from: count): 262.1:3583 393.2:3653 524.3:411 786.4:221 1048.6:187 1572.9:58 2097.2:49 3145.7:25 4194.3:2 8388.6:1; last to finish (thread: phases): 0:6169 1:6712 2:11689
+team d14 K=4096 size 3: 16382 team products of 16382; worker per product 246.00 us, of it in the team product 245.90 us, overhang 0.03 us; hand-over 38.08 us; hand-back 12.35 us (6765 times main was waiting); posts finding sleepers 13015/0/0, leader yields 0
+  residues   set-up 0.02  leader share 13.74  leader waits 48.44  helpers start 51.53/29.46  longest share 14.32  last end 65.57
+  transforms set-up 0.00  leader share 121.02  leader waits 0.86  helpers start 0.32/0.18  longest share 121.17  last end 122.01
+  CRT        set-up 0.00  leader share 56.67  leader waits 1.54  helpers start 0.33/0.21  longest share 57.77  last end 58.16
+  longest 3987.4 us; products by length (us from: count): 131.1:7483 196.6:7512 262.1:356 393.2:265 524.3:292 786.4:272 1048.6:110 1572.9:27 2097.2:41 3145.7:24; last to finish (thread: phases): 0:12392 1:17039 2:19715
+team d15 K=2048 size 3: 32766 team products of 32766; worker per product 132.53 us, of it in the team product 132.44 us, overhang 0.02 us; hand-over 16.77 us; hand-back 21.04 us (15921 times main was waiting); posts finding sleepers 10274/0/0, leader yields 0
+  residues   set-up 0.02  leader share 6.90  leader waits 35.51  helpers start 36.43/21.31  longest share 7.14  last end 43.52
+  transforms set-up 0.00  leader share 58.11  leader waits 0.69  helpers start 0.19/0.12  longest share 58.44  last end 58.95
+  CRT        set-up 0.00  leader share 28.80  leader waits 1.05  helpers start 0.33/0.20  longest share 29.45  last end 29.81
+  longest 3809.4 us; products by length (us from: count): 65.5:15080 98.3:15811 131.1:243 196.6:129 262.1:191 393.2:140 524.3:387 786.4:611 1048.6:86 1572.9:20 2097.2:52 3145.7:16; last to finish (thread: phases): 0:26377 1:34614 2:37307
+team d16 K=1024 size 3: 65534 team products of 65534; worker per product 68.53 us, of it in the team product 68.44 us, overhang 0.02 us; hand-over 9.87 us; hand-back 8.12 us (33970 times main was waiting); posts finding sleepers 12269/0/0, leader yields 0
+  residues   set-up 0.02  leader share 4.29  leader waits 21.72  helpers start 22.15/12.29  longest share 4.45  last end 26.58
+  transforms set-up 0.00  leader share 22.06  leader waits 0.49  helpers start 0.29/0.17  longest share 22.23  last end 22.68
+  CRT        set-up 0.00  leader share 18.74  leader waits 0.33  helpers start 0.12/0.10  longest share 18.87  last end 19.08
+  longest 6050.0 us; products by length (us from: count): 32.8:30864 49.2:32503 65.5:231 98.3:114 131.1:144 196.6:122 262.1:166 393.2:91 524.3:298 786.4:819 1048.6:59 1572.9:30 2097.2:66 3145.7:25 4194.3:2; last to finish (thread: phases): 0:75331 1:67183 2:54088
+team d17 K=512 size 8: 131070 team products of 131070; worker per product 13.06 us, of it in the team product 12.94 us, overhang 0.13 us; hand-over 9.04 us; hand-back 83.52 us (1129 times main was waiting); posts finding sleepers 87/0/0, leader yields 0
+  residues   set-up 0.03  leader share 0.96  leader waits 1.02  helpers start 0.87/0.38  longest share 1.08  last end 1.83
+  transforms set-up 0.00  leader share 6.34  leader waits 0.32  helpers start 0.29/0.19  longest share 6.48  last end 6.72
+  CRT        set-up 0.00  leader share 3.88  leader waits 0.23  helpers start 0.22/0.14  longest share 3.97  last end 4.13
+  longest 3011.4 us; products by length (us from: count): 8.2:61499 12.3:67947 16.4:1537 24.6:27 32.8:12 49.2:1 65.5:1 98.3:2 131.1:1 196.6:1 262.1:1 393.2:1 524.3:7 786.4:12 1048.6:5 1572.9:5 2097.2:11; last to finish (thread: phases): 0:52055 1:65409 2:68808 3:44190 4:36302 5:33868 6:25221 7:67357
+team d18 K=256 size 8: 262142 team products of 262142; worker per product 7.63 us, of it in the team product 7.50 us, overhang 0.11 us; hand-over 4.53 us; hand-back 111.00 us (4224 times main was waiting); posts finding sleepers 53/0/0, leader yields 0
+  residues   set-up 0.02  leader share 0.54  leader waits 0.74  helpers start 0.49/0.33  longest share 0.58  last end 1.05
+  transforms set-up 0.00  leader share 3.94  leader waits 0.20  helpers start 0.32/0.25  longest share 4.01  last end 4.29
+  CRT        set-up 0.00  leader share 1.61  leader waits 0.32  helpers start 0.23/0.16  longest share 1.76  last end 1.91
+  longest 3007.8 us; products by length (us from: count): 4.1:1 6.1:257678 8.2:2872 12.3:1461 16.4:86 24.6:20 49.2:1 65.5:1 131.1:2 196.6:1 262.1:1 393.2:2 524.3:2 786.4:5 1048.6:2 1572.9:2 2097.2:5; last to finish (thread: phases): 0:74651 1:135486 2:72020 3:87720 4:120481 5:12505 6:46130 7:237433
+N=4294967296 bits=2512394814 mod4=1 time=14.103 maxrss_mb=7247.2
+wall 14.18 s, user 651.04 s, sys 27.09 s, peak RSS 7421120 KB
+== B512 flat range CRT: E=31, -PK 512 -PC 16 -TF 1 8 -PI 1000 -UW 1 -TK 4096 4 -TH 512 -s 2048 -R 0 -TQ 1 -TC 1 -TP 1
+pipeline: K <= 512, c 16, mode 0, 51 stages on 51 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50
+chain pool and disk products on 4 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 53, teams 1 of size 6, cores used 60, workers without a core 15
+team sizes by K: 512:8
+main thread: user 5.229 sys 4.824 s, voluntary cs 11564, involuntary cs 11347
+processor: user 754.0 s, sys 23.1 s, 54.0 cores on average over 14.398 s; peak RSS 3.7 GB; page faults 54212 minor, 0 major
+processor by thread kind (s): main 10.0 pstage 578.0 wteam 7.4 thelp 98.3 wbig 13.6 wsmall 23.1 flint 43.5 omp 0.0 power 0.0 other 0.0 exited 3.2
+context switches by thread kind (voluntary/involuntary): main 11564/11347 pstage 5926310/21728 wteam 18142/10443 thelp 2336/365 wbig 794552/1824272 wsmall 108706/3134799 flint 168151/180041 omp 125/0 power 0/0 other 0/0
+main thread: setup before the recursion 0.027 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3030
+pipeline: 51 stages; stage threads 1..50 working 38.7 s, spinning in nodes 129.1 s, spinning between nodes 407.0 s, napping 143.8 s; stage 0 (main) in nodes 4.4 s, of it leaf 0.8 s, waiting 3.2 s
+checked RAM products: 8165 (prime 1432399685990038471)
+precomp 1280.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     33554432            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     16777216            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2      8388608            4      0.000      0.004      0.625      0.000            0      0.000      0.000      0.000
+P  3      4194304            8      0.000      0.008      1.290      0.000            0      0.000      0.000      0.000
+P  4      2097152           16      0.000      0.010      1.632      0.000            0      0.000      0.000      0.000
+P  5      1048576           32      0.000      0.014      1.866      0.000            0      0.000      0.000      0.000
+P  6       524288           64      0.000      0.017      2.083      0.000            0      0.000      0.000      0.000
+P  7       262144          128      0.000      0.021      2.478      0.000            0      0.000      0.000      0.000
+P  8       131072          256      0.000      0.041      2.780      0.000            0      0.000      0.000      0.000
+P  9        65536          512      0.000      0.135      3.458      0.000            0      0.000      0.000      0.000
+P 10        32768         1024      0.000      0.031      4.567      0.000            0      0.000      0.000      0.000
+P 11        16384         2048      0.000      0.031      6.292      0.107            0      0.000      0.000      0.000
+P 12         8192         4096      0.000      0.034      8.429      1.730            0      0.000      0.000      0.000
+P 13         4096         8192      0.000      0.036      4.624      0.304            0      0.000      0.000      0.000
+P 14         2048        16384      0.000      0.041      4.437      1.349            0      0.000      0.000      0.000
+P 15         1024        32768      0.000      0.045      4.265      3.472            0      0.000      0.000      0.000
+P 16          512        65536      0.000      0.056      0.994      2.435        65536      4.389      0.000      0.000
+n 17          256            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 18          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 19           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+team d16 K=512 size 8: 65534 team products of 65534; worker per product 15.17 us, of it in the team product 15.03 us, overhang 0.12 us; hand-over 37.19 us; hand-back 106.38 us (6014 times main was waiting); posts finding sleepers 98/0/0, leader yields 0
+  residues   set-up 0.03  leader share 0.94  leader waits 2.96  helpers start 2.39/0.61  longest share 0.98  last end 3.35
+  transforms set-up 0.00  leader share 6.21  leader waits 0.39  helpers start 0.34/0.26  longest share 6.43  last end 7.08
+  CRT        set-up 0.00  leader share 3.88  leader waits 0.46  helpers start 0.41/0.17  longest share 3.96  last end 4.30
+  longest 11999.5 us; products by length (us from: count): 8.2:31760 12.3:32808 16.4:799 24.6:8 32.8:45 49.2:11 65.5:7 98.3:8 131.1:3 196.6:5 262.1:6 393.2:4 524.3:9 786.4:19 1048.6:3 1572.9:7 2097.2:22 3145.7:2 4194.3:5 6291.5:1 8388.6:2; last to finish (thread: phases): 0:27477 1:15351 2:22216 3:14491 4:18330 5:21336 6:33003 7:44398
+N=2147483648 bits=1256197409 mod4=2 time=14.398 maxrss_mb=3805.3
+wall 14.47 s, user 754.24 s, sys 23.08 s, peak RSS 3896636 KB
+== B512 flat range CRT pools on free cpus: E=31, -PK 512 -PC 16 -TF 1 8 -PI 1000 -UW 1 -TK 4096 4 -TH 512 -s 2048 -R 0 -TQ 1 -TC 1 -PX -TP 1
+pipeline: K <= 512, c 16, mode 0, 51 stages on 51 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50
+chain pool and disk products on 4 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 53, teams 1 of size 6, cores used 60, workers without a core 15
+team sizes by K: 512:8
+main thread: user 3.192 sys 6.400 s, voluntary cs 65530, involuntary cs 186
+processor: user 731.1 s, sys 25.4 s, 38.8 cores on average over 19.495 s; peak RSS 3.7 GB; page faults 60327 minor, 0 major
+processor by thread kind (s): main 9.6 pstage 537.1 wteam 8.2 thelp 119.4 wbig 13.8 wsmall 22.6 flint 42.9 omp 0.0 power 0.0 other 0.0 exited 3.0
+context switches by thread kind (voluntary/involuntary): main 65530/186 pstage 20592415/340 wteam 74232/93 thelp 17836/92 wbig 848562/1631807 wsmall 149489/2957591 flint 179382/104671 omp 291/62 power 0/0 other 0/0
+main thread: setup before the recursion 0.030 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3248
+pipeline: 51 stages; stage threads 1..50 working 37.9 s, spinning in nodes 31.8 s, spinning between nodes 436.4 s, napping 467.4 s; stage 0 (main) in nodes 1.5 s, of it leaf 0.8 s, waiting 0.5 s
+checked RAM products: 8165 (prime 2063429746652028647)
+precomp 1280.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     33554432            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     16777216            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2      8388608            4      0.000      0.006      1.749      0.000            0      0.000      0.000      0.000
+P  3      4194304            8      0.000      0.012      2.904      0.000            0      0.000      0.000      0.000
+P  4      2097152           16      0.000      0.015      4.019      0.000            0      0.000      0.000      0.000
+P  5      1048576           32      0.000      0.018      4.713      0.000            0      0.000      0.000      0.000
+P  6       524288           64      0.000      0.023      5.275      0.000            0      0.000      0.000      0.000
+P  7       262144          128      0.000      0.033      5.360      0.000            0      0.000      0.000      0.000
+P  8       131072          256      0.000      0.060      5.765      0.000            0      0.000      0.000      0.000
+P  9        65536          512      0.000      0.176      6.824      0.000            0      0.000      0.000      0.000
+P 10        32768         1024      0.000      0.034      8.078      0.063            0      0.000      0.000      0.000
+P 11        16384         2048      0.000      0.032      9.965      0.492            0      0.000      0.000      0.000
+P 12         8192         4096      0.000      0.034     12.377      5.089            0      0.000      0.000      0.000
+P 13         4096         8192      0.000      0.036      4.996      1.433            0      0.000      0.000      0.000
+P 14         2048        16384      0.000      0.042      4.727      6.410            0      0.000      0.000      0.000
+P 15         1024        32768      0.000      0.045      4.219      2.944            0      0.000      0.000      0.000
+P 16          512        65536      0.000      0.055      0.825      0.841        65536      1.542      0.000      0.000
+n 17          256            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 18          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 19           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+team d16 K=512 size 8: 65534 team products of 65534; worker per product 12.59 us, of it in the team product 12.46 us, overhang 0.12 us; hand-over 8.41 us; hand-back 92.23 us (4364 times main was waiting); posts finding sleepers 477/0/0, leader yields 0
+  residues   set-up 0.02  leader share 0.93  leader waits 0.63  helpers start 0.47/0.34  longest share 0.97  last end 1.42
+  transforms set-up 0.00  leader share 6.23  leader waits 0.33  helpers start 0.33/0.25  longest share 6.41  last end 6.69
+  CRT        set-up 0.00  leader share 3.91  leader waits 0.18  helpers start 0.24/0.16  longest share 3.94  last end 4.11
+  longest 85.2 us; products by length (us from: count): 8.2:31872 12.3:32475 16.4:724 24.6:454 32.8:8 65.5:1; last to finish (thread: phases): 0:32544 1:18081 2:21766 3:13991 4:13671 5:21345 6:30269 7:44935
+N=2147483648 bits=1256197409 mod4=2 time=19.495 maxrss_mb=3799.2
+wall 19.57 s, user 731.35 s, sys 25.48 s, peak RSS 3890404 KB
+== B512 hub range CRT: E=31, -PK 512 -PC 16 -TF 1 8 -PI 1000 -UW 1 -TK 4096 4 -TH 512 -s 2048 -R 0 -TC 1 -TP 1
+pipeline: K <= 512, c 16, mode 0, 51 stages on 51 threads, splits in units of 16, B(r, K) nodes
+stage cpus (main 0, sibling -1): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50
+chain pool and disk products on 4 cpus free of spinning threads
+cpus 64, cores 64, ccx 64, spinning threads 53, teams 1 of size 6, cores used 60, workers without a core 15
+team sizes by K: 512:8
+main thread: user 5.369 sys 4.771 s, voluntary cs 11787, involuntary cs 10964
+processor: user 756.8 s, sys 22.9 s, 53.8 cores on average over 14.502 s; peak RSS 3.6 GB; page faults 67407 minor, 0 major
+processor by thread kind (s): main 10.1 pstage 580.0 wteam 7.3 thelp 99.0 wbig 13.7 wsmall 23.2 flint 43.2 omp 0.0 power 0.0 other 0.0 exited 3.1
+context switches by thread kind (voluntary/involuntary): main 11787/10964 pstage 6082160/21897 wteam 18348/10518 thelp 2322/346 wbig 798974/1850469 wsmall 112591/3155938 flint 168632/173064 omp 126/0 power 0/0 other 0/0
+main thread: setup before the recursion 0.027 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3263
+pipeline: 51 stages; stage threads 1..50 working 38.5 s, spinning in nodes 128.0 s, spinning between nodes 410.2 s, napping 147.1 s; stage 0 (main) in nodes 4.4 s, of it leaf 0.8 s, waiting 3.2 s
+checked RAM products: 8165 (prime 1824522493354788431)
+precomp 1280.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0     33554432            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1     16777216            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  2      8388608            4      0.000      0.003      0.646      0.000            0      0.000      0.000      0.000
+P  3      4194304            8      0.000      0.007      1.418      0.000            0      0.000      0.000      0.000
+P  4      2097152           16      0.000      0.010      1.623      0.000            0      0.000      0.000      0.000
+P  5      1048576           32      0.000      0.014      1.937      0.000            0      0.000      0.000      0.000
+P  6       524288           64      0.000      0.016      2.061      0.000            0      0.000      0.000      0.000
+P  7       262144          128      0.000      0.021      2.331      0.000            0      0.000      0.000      0.000
+P  8       131072          256      0.000      0.041      2.681      0.000            0      0.000      0.000      0.000
+P  9        65536          512      0.000      0.142      3.545      0.000            0      0.000      0.000      0.000
+P 10        32768         1024      0.000      0.032      4.569      0.002            0      0.000      0.000      0.000
+P 11        16384         2048      0.000      0.031      6.547      0.137            0      0.000      0.000      0.000
+P 12         8192         4096      0.000      0.034      8.529      1.783            0      0.000      0.000      0.000
+P 13         4096         8192      0.000      0.035      4.544      0.236            0      0.000      0.000      0.000
+P 14         2048        16384      0.000      0.041      4.347      1.324            0      0.000      0.000      0.000
+P 15         1024        32768      0.000      0.045      4.260      3.470            0      0.000      0.000      0.000
+P 16          512        65536      0.000      0.056      1.164      2.538        65536      4.393      0.000      0.000
+n 17          256            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 18          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 19           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 20           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 21           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+team d16 K=512 size 8: 65534 team products of 65534; worker per product 17.77 us, of it in the team product 17.74 us, overhang 0.16 us; hand-over 37.62 us; hand-back 103.64 us (6223 times main was waiting); posts finding sleepers 108/2/0, leader yields 233373
+  residues   set-up 0.11  leader share 0.98  leader waits 4.32  helpers start 2.31/0.68  longest share 1.02  last end 3.30
+  transforms set-up 0.06  leader share 6.28  leader waits 1.10  helpers start 0.49/0.27  longest share 6.55  last end 7.01
+  CRT        set-up 0.07  leader share 4.02  leader waits 0.64  helpers start 0.38/0.27  longest share 4.09  last end 4.45
+  longest 13841.8 us; products by length (us from: count): 12.3:64273 16.4:1082 24.6:12 32.8:45 49.2:3 65.5:6 98.3:4 131.1:5 196.6:1 262.1:5 393.2:5 524.3:11 786.4:4 1048.6:8 1572.9:10 2097.2:46 3145.7:3 4194.3:6 6291.5:1 8388.6:3 12582.9:1; last to finish (thread: phases): 0:2876 1:4829 2:11597 3:19052 4:21422 5:33049 6:58009 7:45768
+N=2147483648 bits=1256197409 mod4=2 time=14.502 maxrss_mb=3690.9
+wall 14.58 s, user 757.01 s, sys 22.96 s, peak RSS 3779520 KB

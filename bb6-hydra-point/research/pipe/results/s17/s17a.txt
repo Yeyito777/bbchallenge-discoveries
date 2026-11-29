@@ -1,0 +1,12 @@
+mismatches 0 (200,000 chains, recurrence vs classic; 2,000 passes, classic vs literal steps)
+classic rounds             0.227 us per block (79 table rounds: 2.87 ns per round) [20422959933713]
+index recurrence (lead)    0.178 us per block (79 table rounds: 2.26 ns per round) [29737990998986]
+LL2_TB 13, 39 steps per pass, 27 passes
+base (ll2_A as today)                            0 mismatches; independent 0.477 us/block, dependent 0.484 us/block
+(c) passes unrolled, constant shifts             0 mismatches; independent 0.438 us/block, dependent 0.441 us/block
+(b)+(c)                                          0 mismatches; independent 0.427 us/block, dependent 0.430 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.472 us/block, dependent 0.475 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.432 us/block, dependent 0.436 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.257 us/block, dependent 0.279 us/block
+generated, rounds of 4 passes                    0 mismatches; independent 0.485 us/block, dependent 0.486 us/block
+generated, rounds of 8 passes                    0 mismatches; independent 0.486 us/block, dependent 0.489 us/block

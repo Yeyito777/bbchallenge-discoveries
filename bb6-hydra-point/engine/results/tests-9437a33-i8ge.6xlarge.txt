@@ -1,0 +1,19 @@
+== 00:49:13 test_disk
+N=100003 ok (disk depths 0)
+N=1000037 ok (disk depths 3)
+N=3333333 ok (disk depths 5)
+N=16777216 ok (disk depths 7)
+N=25000001 ok (disk depths 8)
+40 checks, 0 failures
+test_disk exit 0
+== 00:53:25 test_cert
+1. true runs: 32 accepted with the reference output, 0 bad
+2. injected faults: 12 caught, 0 missed (4 runs where the hook did not fire)
+  killed at 48 checkpoints
+  killed at 120 checkpoints
+  killed at 263 checkpoints
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+3. kill and resume: 3 of 3 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed
+test_cert exit 0
+== 01:01:00 DONE

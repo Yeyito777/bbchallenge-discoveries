@@ -1,0 +1,63 @@
+01:50:42 (1) test_disk.sh and test_cert.sh on the drives, at once
+N=25000001 ok (disk depths 7; disk products per config: 508 0 28 252 252 252 252 124)
+disk products per config over all sizes: 825 0 38 402 402 402 402 191 
+50 checks, 0 failures
+test_disk exit 0
+  killed at 136 checkpoints
+  killed at 257 checkpoints
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+3. kill and resume: 3 of 3 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed
+test_cert exit 0
+01:57:18 (2) before (edge pages, session 2 code) and after (8x8 row transposes, fused packing, pass 3 read-ahead)
+new t=8                        t=   91.8s wall   161.1s 2.672 s/GB  io  471.4 GB = 13.72 B/B    5.1 GB/s  cpu    587 core-s (17.1 core-s/GB)  RSS   7.3 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.741 p2 38.761 p3 26.317 fix 0.001) stores ram 0.00 disk 80.53 GB residues ok 
+new t=24                       t=   77.1s wall   145.3s 2.244 s/GB  io  471.4 GB = 13.72 B/B    6.1 GB/s  cpu    684 core-s (19.9 core-s/GB)  RSS  18.2 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.740 p2 26.842 p3 23.526 fix 0.001) stores ram 0.00 disk 80.53 GB residues ok 
+new t=24, pass-3 ring 32 deep  t=   75.8s wall   144.0s 2.206 s/GB  io  471.4 GB = 13.72 B/B    6.2 GB/s  cpu    666 core-s (19.4 core-s/GB)  RSS  14.6 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.742 p2 26.811 p3 22.225 fix 0.003) stores ram 0.00 disk 80.53 GB residues ok 
+02:04:49 (3) 51 KB tiles (1 row) against 200 KB (4 rows), same shape otherwise
+new t=8 G=4 (200 KB tiles)     t=   89.5s wall   157.8s 2.605 s/GB  io  454.6 GB = 13.23 B/B    5.1 GB/s  cpu    688 core-s (20.0 core-s/GB)  RSS   8.6 GB  disk peak  233.1 GB (operands+product  68.7)  (p1 25.629 p2 32.819 p3 31.051 fix 0.003) stores ram 0.00 disk 77.18 GB residues ok 
+new t=8 G=1 (51 KB tiles)      t=   95.3s wall   166.0s 2.775 s/GB  io  470.1 GB = 13.68 B/B    4.9 GB/s  cpu    756 core-s (22.0 core-s/GB)  RSS   8.1 GB  disk peak  239.7 GB (operands+product  68.7)  (p1 26.660 p2 35.838 p3 32.837 fix 0.002) stores ram 0.00 disk 80.26 GB residues ok 
+02:10:12 (4) compute only, RAM, 2^29 x 2^29, 8 threads: before and after; profile of after
+bin/oocbench: product cpu 124.3 time=15.670 (p1 3.938 p2 6.449 p3 5.207 fix 0.003) 
+    11.48%  oocbench  libflint.so.22.0.0     [.] sd_fft_basecase_4_0
+    10.28%  oocbench  oocbench               [.] pass1._omp_fn.0
+     9.17%  oocbench  libflint.so.22.0.0     [.] sd_fft_no_trunc_block
+     6.98%  oocbench  oocbench               [.] pack50.isra.0
+     6.71%  oocbench  oocbench               [.] _mpn_from_ffts_7
+     5.39%  oocbench  oocbench               [.] pass3._omp_fn.0
+     5.03%  oocbench  libflint.so.22.0.0     [.] sd_fft_basecase_6_0
+     4.99%  oocbench  libflint.so.22.0.0     [.] sd_ifft_basecase_4_0
+     4.58%  oocbench  libflint.so.22.0.0     [.] sd_ifft_no_trunc_block
+     4.43%  oocbench  libc.so.6              [.] __memcpy_sve
+     4.40%  oocbench  oocbench               [.] mpn_to_ffts_7_160
+     4.23%  oocbench  libflint.so.22.0.0     [.] sd_fft_basecase_8_0
+     3.69%  oocbench  libflint.so.22.0.0     [.] sd_fft_no_trunc_internal.constprop.0
+     2.80%  oocbench  oocbench               [.] pass2._omp_fn.0
+     2.55%  oocbench  libflint.so.22.0.0     [.] sd_ifft_basecase_6_0
+     2.06%  oocbench  oocbench               [.] pass2_b_only._omp_fn.0
+02:11:04 (5) OOC_IOTH=256 under gdb
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/aarch64-linux-gnu/libthread_db.so.1".
+
+Thread 5 "oocbench" received signal SIGSEGV, Segmentation fault.
+[Switching to Thread 0xffffed77bde0 (LWP 163497)]
+__GI_____strtol_l_internal (nptr=0xfffffffffffffdf1 <error: Cannot access memory at address 0xfffffffffffffdf1>, endptr=endptr@entry=0x0, base=base@entry=10, group=group@entry=0, bin_cst=bin_cst@entry=true, loc=0xfffff7221350 <_nl_global_locale>) at ../stdlib/strtol_l.c:304
+warning: 304	../stdlib/strtol_l.c: No such file or directory
+#0  __GI_____strtol_l_internal (nptr=0xfffffffffffffdf1 <error: Cannot access memory at address 0xfffffffffffffdf1>, endptr=endptr@entry=0x0, base=base@entry=10, group=group@entry=0, bin_cst=bin_cst@entry=true, loc=0xfffff7221350 <_nl_global_locale>) at ../stdlib/strtol_l.c:304
+#1  0x0000fffff70b9578 in __GI___isoc23_strtol (nptr=<optimized out>, endptr=endptr@entry=0x0, base=base@entry=10) at ../stdlib/strtol.c:126
+#2  0x0000fffff70ae0f4 in __GI_atoi (nptr=<optimized out>) at ./stdlib/atoi.c:27
+#3  0x0000aaaaaaab4f38 in io_init ()
+#4  0x0000fffff70faaac in __pthread_once_slow (once_control=0xaaaaaaaf0340 <IO_ONCE>, init_routine=0xaaaaaaab4e08 <io_init>) at ./nptl/pthread_once.c:116
+#5  0x0000aaaaaaacdad0 in pass1._omp_fn ()
+#6  0x0000fffff724fc2c in ?? () from /lib/aarch64-linux-gnu/libgomp.so.1
+#7  0x0000fffff70f582c [PAC] in start_thread (arg=0xfffff7fe6760) at ./nptl/pthread_create.c:447
+#8  0x0000fffff715bb4c in thread_start () at ../sysdeps/unix/sysv/linux/aarch64/clone3.S:76
+  Id   Target Id                                     Frame 
+  1    Thread 0xfffff7fe6020 (LWP 163492) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+  2    Thread 0xffffeefabde0 (LWP 163494) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+  3    Thread 0xffffee79bde0 (LWP 163495) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+  4    Thread 0xffffedf8bde0 (LWP 163496) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+* 5    Thread 0xffffed77bde0 (LWP 163497) "oocbench" __GI_____strtol_l_internal (nptr=0xfffffffffffffdf1 <error: Cannot access memory at address 0xfffffffffffffdf1>, endptr=endptr@entry=0x0, base=base@entry=10, group=group@entry=0, bin_cst=bin_cst@entry=true, loc=0xfffff7221350 <_nl_global_locale>) at ../stdlib/strtol_l.c:304
+  6    Thread 0xffffecf6bde0 (LWP 163498) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+  7    Thread 0xffffec75bde0 (LWP 163499) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+  8    Thread 0xffffebf4bde0 (LWP 163500) "oocbench" futex_wait (private=0, expected=1, futex_word=0xaaaaaaaf0340 <IO_ONCE>) at ../sysdeps/nptl/futex-internal.h:146
+02:11:05 done

@@ -1,0 +1,93 @@
+PRODS test_disk N=100003 [-M 1024 -DS 1024] 0 products 0
+PRODS test_disk N=100003 [-M 4096 -t 4] 
+PRODS test_disk N=100003 [-M 16384 -nodirect -DS 4096] 
+PRODS test_disk N=100003 [-M 2048 -O 2 -DS 2048] 
+PRODS test_disk N=100003 [-M 2048 -DS 2048 -U 0.00002] 
+PRODS test_disk N=100003 [-M 2048 -DS 2048 -O 6 -XB 2.5] 
+PRODS test_disk N=100003 [-b 1] 
+PRODS test_disk N=100003 [-b 17] 
+PRODS test_disk N=1000037 [-M 1024 -DS 1024] 12 products 1
+PRODS test_disk N=1000037 [-M 4096 -t 4] 0 products 0
+PRODS test_disk N=1000037 [-M 16384 -nodirect -DS 4096] 
+PRODS test_disk N=1000037 [-M 2048 -O 2 -DS 2048] 4 products 0
+PRODS test_disk N=1000037 [-M 2048 -DS 2048 -U 0.00002] 4 products 0
+PRODS test_disk N=1000037 [-M 2048 -DS 2048 -O 6 -XB 2.5] 4 products 0
+PRODS test_disk N=1000037 [-b 1] 2 products 0
+PRODS test_disk N=1000037 [-b 17] 2 products 0
+PRODS test_disk N=3333333 [-M 1024 -DS 1024] 59 products 9
+PRODS test_disk N=3333333 [-M 4096 -t 4] 0 products 0
+PRODS test_disk N=3333333 [-M 16384 -nodirect -DS 4096] 0 products 0
+PRODS test_disk N=3333333 [-M 2048 -O 2 -DS 2048] 27 products 6
+PRODS test_disk N=3333333 [-M 2048 -DS 2048 -U 0.00002] 27 products 7
+PRODS test_disk N=3333333 [-M 2048 -DS 2048 -O 6 -XB 2.5] 27 products 4
+PRODS test_disk N=3333333 [-b 1] 24 products 3
+PRODS test_disk N=3333333 [-b 17] 24 products 3
+PRODS test_disk N=16777216 [-M 1024 -DS 1024] 246 products 3
+PRODS test_disk N=16777216 [-M 4096 -t 4] 0 products 0
+PRODS test_disk N=16777216 [-M 16384 -nodirect -DS 4096] 10 products 0
+PRODS test_disk N=16777216 [-M 2048 -O 2 -DS 2048] 119 products 2
+PRODS test_disk N=16777216 [-M 2048 -DS 2048 -U 0.00002] 119 products 2
+PRODS test_disk N=16777216 [-M 2048 -DS 2048 -O 6 -XB 2.5] 119 products 1
+PRODS test_disk N=16777216 [-b 1] 114 products 1
+PRODS test_disk N=16777216 [-b 17] 114 products 1
+PRODS test_disk N=25000001 [-M 1024 -DS 1024] 508 products 8
+PRODS test_disk N=25000001 [-M 4096 -t 4] 0 products 0
+PRODS test_disk N=25000001 [-M 16384 -nodirect -DS 4096] 28 products 2
+PRODS test_disk N=25000001 [-M 2048 -O 2 -DS 2048] 252 products 5
+PRODS test_disk N=25000001 [-M 2048 -DS 2048 -U 0.00002] 252 products 6
+PRODS test_disk N=25000001 [-M 2048 -DS 2048 -O 6 -XB 2.5] 252 products 4
+PRODS test_disk N=25000001 [-b 1] 242 products 3
+PRODS test_disk N=25000001 [-b 17] 242 products 3
+PRODS test_cert N=1000037 c=[-M 1024 -DS 1024] b=[-b 1] f=[] k=[] rc=0 8 products 1
+PRODS test_cert N=1000037 c=[-M 1024 -DS 1024] b=[] f=[] k=[] rc=0 12 products 1
+PRODS test_cert N=1000037 c=[-M 4096] b=[-b 1] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=1000037 c=[-M 4096] b=[] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=1000037 c=[-M 2048 -DS 2048 -O 2] b=[-b 1] f=[] k=[] rc=0 2 products 0
+PRODS test_cert N=1000037 c=[-M 2048 -DS 2048 -O 2] b=[] f=[] k=[] rc=0 4 products 1
+PRODS test_cert N=1000037 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[] k=[] rc=0 
+PRODS test_cert N=1000037 c=[-M 16384 -nodirect -DS 4096] b=[] f=[] k=[] rc=0 
+PRODS test_cert N=3333333 c=[-M 1024 -DS 1024] b=[-b 1] f=[] k=[] rc=0 55 products 9
+PRODS test_cert N=3333333 c=[-M 1024 -DS 1024] b=[] f=[] k=[] rc=0 59 products 1
+PRODS test_cert N=3333333 c=[-M 4096] b=[-b 1] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=3333333 c=[-M 4096] b=[] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=3333333 c=[-M 2048 -DS 2048 -O 2] b=[-b 1] f=[] k=[] rc=0 24 products 7
+PRODS test_cert N=3333333 c=[-M 2048 -DS 2048 -O 2] b=[] f=[] k=[] rc=0 27 products 6
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=16777216 c=[-M 1024 -DS 1024] b=[-b 1] f=[] k=[] rc=0 240 products 3
+PRODS test_cert N=16777216 c=[-M 1024 -DS 1024] b=[] f=[] k=[] rc=0 246 products 3
+PRODS test_cert N=16777216 c=[-M 4096] b=[-b 1] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=16777216 c=[-M 4096] b=[] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=16777216 c=[-M 2048 -DS 2048 -O 2] b=[-b 1] f=[] k=[] rc=0 114 products 2
+PRODS test_cert N=16777216 c=[-M 2048 -DS 2048 -O 2] b=[] f=[] k=[] rc=0 119 products 2
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[] k=[] rc=0 8 products 0
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[] f=[] k=[] rc=0 10 products 0
+PRODS test_cert N=25000001 c=[-M 1024 -DS 1024] b=[-b 1] f=[] k=[] rc=0 497 products 9
+PRODS test_cert N=25000001 c=[-M 1024 -DS 1024] b=[] f=[] k=[] rc=0 508 products 9
+PRODS test_cert N=25000001 c=[-M 4096] b=[-b 1] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=25000001 c=[-M 4096] b=[] f=[] k=[] rc=0 0 products 0
+PRODS test_cert N=25000001 c=[-M 2048 -DS 2048 -O 2] b=[-b 1] f=[] k=[] rc=0 242 products 6
+PRODS test_cert N=25000001 c=[-M 2048 -DS 2048 -O 2] b=[] f=[] k=[] rc=0 252 products 6
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[] k=[] rc=0 22 products 1
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[] f=[] k=[] rc=0 28 products 2
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[HYDRA_FAULT=9] k=[] rc=3 
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[] f=[HYDRA_FAULT=9] k=[] rc=3 
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[HYDRA_FAULT=11] k=[] rc=0 55 products 1
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[] f=[HYDRA_FAULT=11] k=[] rc=0 59 products 1
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[HYDRA_FAULT=13] k=[] rc=0 55 products 1
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[] f=[HYDRA_FAULT=13] k=[] rc=0 59 products 1
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[OOC_FAULT=1] k=[] rc=3 
+PRODS test_cert N=3333333 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[HYDRA_FAULT=9] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[] f=[HYDRA_FAULT=9] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[HYDRA_FAULT=11] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[] f=[HYDRA_FAULT=11] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[HYDRA_FAULT=13] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[] f=[HYDRA_FAULT=13] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[-b 1] f=[OOC_FAULT=1] k=[] rc=3 
+PRODS test_cert N=16777216 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[] rc=3 
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[40] rc=0 231 products 4
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[120] rc=0 216 products 3
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[250] rc=0 190 products 3
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[5] rc=3 
+PRODS test_cert N=25000001 c=[-M 16384 -nodirect -DS 4096] b=[] f=[OOC_FAULT=1] k=[20] rc=3 

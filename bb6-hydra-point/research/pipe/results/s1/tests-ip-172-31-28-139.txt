@@ -1,0 +1,17 @@
+CPU(s):                                  48
+Model name:                              Neoverse-V2
+Thread(s) per core:                      1
+L3 cache:                                36 MiB (1 instance)
+NUMA node(s):                            1
+pipetest S=26 c=16 mode=0 local0=1 kmax=256: 600 cases (n <= c 127, short 139, long 190, at capacity 144), 1465 nodes, 12 also vs plain iteration, 0 chains cut, 0 failures (0.3 s)
+pipetest S=26 c=16 mode=1 local0=1 kmax=256: 600 cases (n <= c 127, short 139, long 190, at capacity 144), 1465 nodes, 12 also vs plain iteration, 0 chains cut, 0 failures (0.3 s)
+pipetest S=26 c=16 mode=2 local0=1 kmax=256: 600 cases (n <= c 127, short 139, long 190, at capacity 144), 1465 nodes, 12 also vs plain iteration, 0 chains cut, 0 failures (0.3 s)
+pipetest S=26 c=16 mode=2 local0=1 kmax=256: 300 cases (n <= c 58, short 69, long 94, at capacity 79), 725 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.1 s)
+pipetest S=26 c=16 mode=1 local0=1 kmax=256: 300 cases (n <= c 58, short 69, long 94, at capacity 79), 725 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.1 s)
+pipetest S=26 c=32 mode=2 local0=1 kmax=512: 400 cases (n <= c 107, short 69, long 138, at capacity 86), 974 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.4 s)
+pipetest S=26 c=8 mode=2 local0=1 kmax=128: 400 cases (n <= c 89, short 80, long 148, at capacity 83), 998 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.1 s)
+pipetest S=44 c=16 mode=2 local0=1 kmax=448: 300 cases (n <= c 51, short 67, long 107, at capacity 75), 738 nodes, 10 also vs plain iteration, 0 chains cut, 0 failures (0.3 s)
+pipetest S=44 c=16 mode=2 local0=1 kmax=448: 150 cases (n <= c 19, short 37, long 59, at capacity 35), 380 nodes, 15 also vs plain iteration, 0 chains cut, 0 failures (0.3 s)
+pipetest S=96 c=4 mode=1 local0=1 kmax=128: 150 cases (n <= c 23, short 43, long 49, at capacity 35), 396 nodes, 15 also vs plain iteration, 0 chains cut, 0 failures (0.1 s)
+pipetest S=12 c=16 mode=1 local0=1 kmax=128: 60 cases (n <= c 16, short 12, long 16, at capacity 16), 139 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.0 s)
+pipetest S=12 c=16 mode=2 local0=1 kmax=128: 60 cases (n <= c 16, short 12, long 16, at capacity 16), 139 nodes, 0 also vs plain iteration, 0 chains cut, 0 failures (0.0 s)

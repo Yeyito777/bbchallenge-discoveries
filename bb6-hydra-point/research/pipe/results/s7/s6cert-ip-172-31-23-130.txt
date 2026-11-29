@@ -1,0 +1,15 @@
+== test_engine.sh, plain build
+1. true runs: 117 accepted with identical output, 0 bad
+2. injected faults: 43 caught, 0 missed (2 runs where the hook did not fire)
+3. forced disk mode: 6 accepted with identical output, 0 bad
+== test_engine.sh, with -PK 256 -PC 16 -M3 3
+1. true runs: 117 accepted with identical output, 0 bad
+2. injected faults: 36 caught, 0 missed (9 runs where the hook did not fire)
+3. forced disk mode: 6 accepted with identical output, 0 bad
+== PIPE_FAULT (must fail with exit 3)
+N=3333333 PIPE_FAULT=1 rc=0 certificate: OK (3333333 steps: the firs
+N=3333333 PIPE_FAULT=100 rc=3 certificate: FAILED (3333333 steps: the 
+N=3333333 PIPE_FAULT=5000 rc=0 certificate: OK (3333333 steps: the firs
+N=16777216 PIPE_FAULT=1 rc=0 certificate: OK (16777216 steps: the fir
+N=16777216 PIPE_FAULT=100 rc=3 certificate: FAILED (16777216 steps: the
+N=16777216 PIPE_FAULT=5000 rc=0 certificate: OK (16777216 steps: the fir

@@ -1,0 +1,3 @@
+m3addtest: 3000 trials, 10490 checks (final values and readers following the progress), 0 bad
+mutant nowait: m3addtest: 300 trials, 1038 checks (final values and readers following the progress), 547 bad
+mutant early: m3addtest: 300 trials, 1038 checks (final values and readers following the progress), 60 bad

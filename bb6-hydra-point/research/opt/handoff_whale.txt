@@ -1,0 +1,13 @@
+Mon Nov  9 12:39:15 AM UTC 2026
+cores 1<->2: mean round trip 1485 ns, min 70 ns
+cores 1<->2: mean round trip 429 ns, min 80 ns
+cores 1<->2: mean round trip 513 ns, min 70 ns
+cores 3<->5: mean round trip 543 ns, min 70 ns
+cores 3<->5: mean round trip 459 ns, min 70 ns
+cores 3<->5: mean round trip 131 ns, min 70 ns
+cores 2<->4: mean round trip 1629 ns, min 210 ns
+cores 2<->4: mean round trip 841 ns, min 210 ns
+cores 2<->4: mean round trip 786 ns, min 210 ns
+cores 2<->8: mean round trip 249 ns, min 30 ns
+cores 2<->8: mean round trip 449 ns, min 30 ns
+cores 2<->8: mean round trip 322 ns, min 30 ns

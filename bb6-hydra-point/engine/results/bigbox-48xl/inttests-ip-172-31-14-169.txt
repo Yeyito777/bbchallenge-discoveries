@@ -1,0 +1,21 @@
+03:44:07 integration tests on 192 cores, 16 drives, THP [always] madvise never, code bdb0554 integration: inttests SHORT=1 (the all-on suites), int38 measu
+03:44:07 with the pipeline, one at a time
+== ram_pipe_cert: test.sh PIPE="-PK 256 -PC 16 -Z 2" exit 0 (20 s)
+main thread: setup before the recursion 0.052 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 3454
+pipeline: 26 stages; stage threads 1..25 working 0.2 s, spinning in nodes 0.2 s, spinning between nodes 0.7 s, napping 1.5 s; stage 0 (main) in nodes 0.0 s, of it leaf 0.0 s, waiting 0.0 s
+N=25000001 ok ref=d4c3db75fb746f16
+272 checks, 0 failures
+== disk_pipe_cert: test_disk.sh PIPE="-PK 256 -PC 16 -Z 2" exit 0 (221 s)
+N=16777216 ok (disk depths 7; disk products per config: 246 0 10 119 119 119 119 56 119)
+N=25000001 ok (disk depths 8; disk products per config: 526 0 31 266 266 266 266 134 266)
+disk products per config over all sizes: 843 0 41 415 415 415 415 200 415 
+55 checks, 0 failures
+== cert_pipe: test_cert.sh PIPE="-PK 256 -PC 16" exit 1 (398 s)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  control, engine checks on: INTEGRITY FAILURE: product residue (s12192)
+  not tested: the fault did not change the result (w=0, products Tr000010; resume gives the reference low limb, certificate OK)
+  not tested: no disk product had finished at the kill (w=5)
+  not tested: no disk product had finished at the kill (w=20)
+3. kill and resume: 3 of 3 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed (RAM product), 0 caught, 0 bad, 3 not tested (disk product; control 1)
+03:54:46 done

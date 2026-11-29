@@ -1,0 +1,22 @@
+# Reconstructed from the session's console output (the file itself was lost: a zsh glob on the remote path, box torn
+# down before the copy). i8ge.12xlarge, 48 Graviton4 cores, 4 NVMe, THP always; integration 7ee46cc
+# (main d3e1087 + disk 45181f4 + pipe e4b95ce), bench/inttests.sh. Times are wall seconds per suite.
+02:44:56 without the pipeline, in parallel: test_disk -Z 2 (certificate + disk), test_cert (certificate + disk)
+== disk_cert: test_disk.sh PIPE="-Z 2" exit 0 (172 s)
+disk products per config over all sizes: 825 0 38 402 402 402 402 191
+50 checks, 0 failures
+== cert_nopipe: test_cert.sh PIPE="" exit 1 (349 s)   [run in parallel with disk_cert]
+1. and 2. passed (true runs accepted, injected faults caught; counts not printed in this summary)
+disk-product fault before the kill (w=0; Tr000010): caught after the resume
+BAD: no disk product had finished at the kill (w=20)      <- the case's precondition not met (timing)
+3. kill and resume: 3 of 3 accepted; faults before the kill: 2 caught, 0 missed (RAM product), 1 caught, 1 bad (disk product; control 1)
+== ram_pipe_cert: test.sh PIPE="-PK 256 -PC 16 -Z 2" exit 0 (14 s): 272 checks, 0 failures
+== disk_pipe_cert: test_disk.sh PIPE="-PK 256 -PC 16 -Z 2" exit 0 (189 s): 50 checks, 0 failures
+== disk_pipe: test_disk.sh PIPE="-PK 256 -PC 16" exit 0 (189 s): 50 checks, 0 failures
+== cert_pipe: test_cert.sh PIPE="-PK 256 -PC 16": 1. and 2. passed;
+MISSED disk-product fault before kill (w=0, products Tr000010,Tr0000101): rc=0 certificate: OK (25000001 steps, 9 segments, 23271 leaves)
+BAD: no disk product had finished at the kill (w=20)
+3. kill and resume: 3 of 3 accepted; faults before the kill: 2 caught, 0 missed (RAM product), 0 caught, 2 bad (disk product; control 1)
+== afterwards, each alone:
+test_cert.sh alone, integration (no pipeline): faults before the kill 2 caught, 0 missed (RAM), 2 caught, 0 bad (disk; w=0 Tr000010, w=20 Tr000011)
+test_cert.sh alone, main d3e1087: the same (2 caught, 0 missed; 2 caught, 0 bad)

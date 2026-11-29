@@ -1,0 +1,64 @@
+== CPU(s): 96;Model name: Intel(R) Xeon(R) Platinum 8559C;Thread(s) per core: 2;L3 cache: 320 MiB (1 instance);
+               total        used        free      shared  buff/cache   available
+Mem:             743           7         739           0           1         735
+== test
+70 checks, 0 failures
+== drives: 8 (/dev/nvme1n1
+/dev/nvme3n1
+/dev/nvme2n1
+/dev/nvme5n1
+/dev/nvme4n1
+/dev/nvme6n1
+/dev/nvme7n1
+/dev/nvme8n1)
+== fio
+  fio write 1M qd32:   WRITE: bw=11.8GiB/s (12.7GB/s), 11.8GiB/s-11.8GiB/s (12.7GB/s-12.7GB/s), io=295GiB (316GB), run=25012-25012msec
+  fio read 1M qd32:    READ: bw=23.7GiB/s (25.5GB/s), 23.7GiB/s-23.7GiB/s (25.5GB/s-25.5GB/s), io=594GiB (637GB), run=25010-25010msec
+  fio randread 256k qd32:    READ: bw=23.1GiB/s (24.8GB/s), 23.1GiB/s-23.1GiB/s (24.8GB/s-24.8GB/s), io=578GiB (621GB), run=25004-25004msec
+  fio randwrite 256k qd32:   WRITE: bw=11.9GiB/s (12.7GB/s), 11.9GiB/s-11.9GiB/s (12.7GB/s-12.7GB/s), io=297GiB (319GB), run=25006-25006msec
+  fio randrw 512k qd32:    READ: bw=11.4GiB/s (12.3GB/s), 11.4GiB/s-11.4GiB/s (12.3GB/s-12.3GB/s), io=286GiB (307GB), run=25011-25011msec
+  fio randrw 512k qd32:   WRITE: bw=11.4GiB/s (12.3GB/s), 11.4GiB/s-11.4GiB/s (12.3GB/s-12.3GB/s), io=286GiB (307GB), run=25011-25011msec
+== mulbench 1 thread
+n=2^20 limbs gmp=3.380e-01 s flint=1.259e-01 s  ratio=2.69  flint ns/limb(out)=60.02 ok
+n=2^22 limbs gmp=1.452e+00 s flint=6.243e-01 s  ratio=2.33  flint ns/limb(out)=74.42 ok
+n=2^24 limbs gmp=6.797e+00 s flint=2.763e+00 s  ratio=2.46  flint ns/limb(out)=82.35 ok
+== mulbench2 latency vs threads
+K=2^9 (811 x 811 limbs):  t1=56.5us (1.73 ns/step)  t2=56.7us (1.73 ns/step)  t4=56.7us (1.73 ns/step)  t8=56.7us (1.73 ns/step)  t16=56.7us (1.73 ns/step)
+K=2^10 (1623 x 1623 limbs):  t1=90.8us (1.39 ns/step)  t2=77.5us (1.18 ns/step)  t4=59.1us (0.90 ns/step)  t8=52.0us (0.79 ns/step)  t16=52.7us (0.80 ns/step)
+K=2^11 (3246 x 3246 limbs):  t1=185.2us (1.41 ns/step)  t2=141.1us (1.08 ns/step)  t4=123.6us (0.94 ns/step)  t8=83.2us (0.63 ns/step)  t16=107.6us (0.82 ns/step)
+K=2^12 (6492 x 6492 limbs):  t1=409.0us (1.56 ns/step)  t2=280.7us (1.07 ns/step)  t4=202.2us (0.77 ns/step)  t8=237.6us (0.91 ns/step)  t16=146.5us (0.56 ns/step)
+K=2^13 (12984 x 12984 limbs):  t1=878.5us (1.68 ns/step)  t2=578.5us (1.10 ns/step)  t4=361.4us (0.69 ns/step)  t8=973.5us (1.86 ns/step)  t16=227.2us (0.43 ns/step)
+K=2^14 (25968 x 25968 limbs):  t1=1857.8us (1.77 ns/step)  t2=1171.3us (1.12 ns/step)  t4=981.6us (0.94 ns/step)  t8=1181.8us (1.13 ns/step)  t16=1157.4us (1.10 ns/step)
+K=2^15 (51937 x 51937 limbs):  t1=3838.3us (1.83 ns/step)  t2=2363.2us (1.13 ns/step)  t4=1765.4us (0.84 ns/step)  t8=1442.2us (0.69 ns/step)  t16=1539.0us (0.73 ns/step)
+K=2^16 (103874 x 103874 limbs):  t1=8087.0us (1.93 ns/step)  t2=4963.2us (1.18 ns/step)  t4=3526.8us (0.84 ns/step)  t8=2137.5us (0.51 ns/step)  t16=2161.0us (0.52 ns/step)
+K=2^17 (207749 x 207749 limbs):  t1=17337.8us (2.07 ns/step)  t2=10275.5us (1.22 ns/step)  t4=6466.8us (0.77 ns/step)  t8=3731.5us (0.44 ns/step)  t16=3687.6us (0.44 ns/step)
+K=2^18 (415498 x 415498 limbs):  t1=36591.8us (2.18 ns/step)  t2=21543.6us (1.28 ns/step)  t4=12527.2us (0.75 ns/step)  t8=6726.6us (0.40 ns/step)  t16=6698.0us (0.40 ns/step)
+K=2^19 (830996 x 830996 limbs):  t1=80253.7us (2.39 ns/step)  t2=46791.2us (1.39 ns/step)  t4=26069.8us (0.78 ns/step)  t8=12782.7us (0.38 ns/step)  t16=12859.5us (0.38 ns/step)
+K=2^20 (1661992 x 1661992 limbs):  t1=177883.0us (2.65 ns/step)  t2=104337.2us (1.55 ns/step)  t4=56755.8us (0.85 ns/step)  t8=25390.4us (0.38 ns/step)  t16=25010.3us (0.37 ns/step)
+== hydra E=32 -t 96
+main thread: user 12.539 sys 0.636 s, voluntary cs 235, involuntary cs 33
+N=4294967296 bits=2512394814 mod4=1 time=13.209 maxrss_mb=6929.5
+== hydra E=34 -t 96
+main thread: user 51.523 sys 2.721 s, voluntary cs 320, involuntary cs 121
+N=17179869184 bits=10049579244 mod4=1 time=54.295 maxrss_mb=27427.9
+== hydra E=36 -t 96
+main thread: user 227.473 sys 9.618 s, voluntary cs 63523, involuntary cs 727
+N=68719476736 bits=40198316963 mod4=2 time=246.712 maxrss_mb=96794.0
+== hydra E=32 1 thread
+N=4294967296 bits=2512394814 mod4=1 time=110.353 maxrss_mb=6513.0
+== ooc check in RAM
+an=16777216 bn=26591232 np=8 bits=184 l1=10 l2=14 Rout=1024 time=1.706 (p1 0.133 p2 0.056 p3 0.629 fix 0.064) store=2.15 GB io=7.83 GB (22.6x out) 4.59 GB/s flint=3.826 ok
+== ooc check files
+an=268435456 bn=268435456 np=7 bits=160 l1=10 l2=18 Rout=1024 time=10.588 (p1 3.562 p2 2.767 p3 2.551 fix 1.704) store=30.06 GB io=107.40 GB (25.0x out) 10.14 GB/s flint=52.691 ok
+== ooc 1073741824 1073741824 -l2 19
+an=1073741824 bn=1073741824 np=8 bits=184 l1=11 l2=19 Rout=1536 time=33.373 (p1 9.452 p2 9.834 p3 6.259 fix 7.821) store=103.08 GB io=378.05 GB (22.0x out) 11.33 GB/s
+== ooc 4294967296 4294967296 -l2 20
+no plan
+== ooc 4294967296 6807355392 -l2 20
+no plan
+== ooc 8589934592 8589934592 -l2 21
+no plan
+== ooc 2^32 tile variants
+no plan
+no plan
+DONE

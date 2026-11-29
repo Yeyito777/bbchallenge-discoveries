@@ -1,0 +1,18 @@
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+K3 = 1.62227050288476731595695098289932411307
+c, 1                               n= 2  log10|coef| at 2000 digits:  802 (random ~1000), at 4000: 1604 (random ~2000)  spurious
+c, 1, pi                           n= 3  log10|coef| at 2000 digits:  534 (random ~ 666), at 4000: 1069 (random ~1333)  spurious
+c, 1, e                            n= 3  log10|coef| at 2000 digits:  535 (random ~ 666), at 4000: 1069 (random ~1333)  spurious
+c, 1, log2, log3                   n= 4  log10|coef| at 2000 digits:  401 (random ~ 500), at 4000:  802 (random ~1000)  spurious
+c, 1, log2/log3                    n= 3  log10|coef| at 2000 digits:  535 (random ~ 666), at 4000: 1069 (random ~1333)  spurious
+c, 1, K3                           n= 3  log10|coef| at 2000 digits:  534 (random ~ 666), at 4000: 1069 (random ~1333)  spurious
+c, 1, K3, K3^2, c*K3               n= 5  log10|coef| at 2000 digits:  321 (random ~ 400), at 4000:  642 (random ~ 800)  spurious
+c,1,pi,e,log2,log3,z3,G,gamma      n= 9  log10|coef| at 2000 digits:  179 (random ~ 222), at 4000:  357 (random ~ 444)  spurious
+c,1,sqrt2,sqrt3,sqrt5,2^(1/3),3^(1/3) n= 7  log10|coef| at 2000 digits:  229 (random ~ 285), at 4000:  458 (random ~ 571)  spurious
+c,1,pi^2,z3,z5,log2^2,log3^2,log2log3 n= 8  log10|coef| at 2000 digits:  201 (random ~ 250), at 4000:  401 (random ~ 500)  spurious
+c,1,G(1/3),G(1/4),pi*log2          n= 5  log10|coef| at 2000 digits:  321 (random ~ 400), at 4000:  642 (random ~ 800)  spurious
+log c, log2, log3, log5, log7, logpi n= 6  log10|coef| at 2000 digits:  267 (random ~ 333), at 4000:  535 (random ~ 666)  spurious
+log c, log2, log3, log K3          n= 4  log10|coef| at 2000 digits:  401 (random ~ 500), at 4000:  801 (random ~1000)  spurious
+log(10-c), log2, log3, log5, log7  n= 5  log10|coef| at 2000 digits:  321 (random ~ 400), at 4000:  641 (random ~ 800)  spurious
+c, 1, c(r) for 13 other roots r    n=15  log10|coef| at 2000 digits:  107 (random ~ 133), at 4000:  214 (random ~ 266)  spurious
+c,1,c(20),c(11),c(9) (neighbours)  n= 6  log10|coef| at 2000 digits:  267 (random ~ 333), at 4000:  535 (random ~ 666)  spurious

@@ -1,0 +1,10 @@
+07:00:06 bootstrap done
+07:05:15 s14 test.sh: 2 of 2 at 0 failures
+07:10:32 s14 2^34: base 41.053 B5a 35.406 B5b 32.725 B5c 34.663 B5d 34.675 B5e 34.040 B5f 32.344 B2a 34.599 B2b 35.700 
+07:20:07 s14 2^36: base 167.734 B5a 139.708 B5f 130.647 B2a 136.583 
+07:26:38 s14 M3 on B5f: off 130.647 M3 4 126.250 M3 5 136.370 M3 4 S 127.367
+07:28:33 s14 one thread 2^32: 114.517
+07:28:33 SESSION DONE
+07:31:57 s14b: 2^34 PH2 PX 32.689 PH2 33.200 2^36 PH2 PX 128.725
+07:32:28 s14b pipebench: 0.823 us/block; leaf 0.396 0.948 us/block; leaf 0.411 0.895 us/block; leaf 0.376 
+07:32:28 SESSION DONE 14b

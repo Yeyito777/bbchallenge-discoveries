@@ -1,0 +1,21 @@
+run 3.27 days; 1004 disk products; disk powers 9.23 TB
+peak disk 72.8 TB at day 2.10 (usable 110.0 TB, 10% margin -> 99 TB): stores 38.5, A (first child, held) 9.5, P 9.2, bhat 8.4, T 7.2
+tightest product window: depth 9, 0.09 TB product, 0.02 h of disk in a 0.15 h window; worst product end past its node's end (main waits): 0.11 h
+checkpoint live set (manifest) peak 35.4 TB; dnum bytes written over the run 369 TB = 4.70 TB/h
+off-box copy, rounds back to back at 7.0 GB/s up / 5.75 GB/s down: 68354 rounds, round avg 0.1 min / max 22.0 min; 378 TB uploaded (avg 1.34 GB/s); pool 9344 objects; snapshot links hold up to 0.0 TB extra
+  staleness avg 0.5 min, worst 22.5 min; restore avg 65 min, worst 103 min; per reclaim lost ~ staleness + the RAM subtree in progress (4/9 min) + 30 min relaunch + restore + 15 min verify = avg 1.9 h, worst 3.0 h
+checkpoint live set average 22.5 TB: off-box storage ~$62 for the run at $0.022/GB-month
+off-box copy at 5.0 GB/s: new data needs 26% of that bandwidth; restoring the largest live set takes 2.0 h
+  MTBF   1 d, no off-box copy: 3.27 reclaims expected, each restarts the run: ~130.1 h lost (165.7%)
+  MTBF   1 d, copy every 1 h: 3.3 reclaims expected, ~9.7 h lost (12%)
+  MTBF   1 d, copy every 3 h: 3.3 reclaims expected, ~13.0 h lost (17%)
+  MTBF   1 d, copy every 6 h: 3.3 reclaims expected, ~17.9 h lost (23%)
+  MTBF   3 d, no off-box copy: 1.09 reclaims expected, each restarts the run: ~43.4 h lost (55.2%)
+  MTBF   3 d, copy every 1 h: 1.1 reclaims expected, ~3.2 h lost (4%)
+  MTBF   3 d, copy every 3 h: 1.1 reclaims expected, ~4.3 h lost (6%)
+  MTBF   3 d, copy every 6 h: 1.1 reclaims expected, ~6.0 h lost (8%)
+  MTBF  10 d, no off-box copy: 0.33 reclaims expected, each restarts the run: ~13.0 h lost (16.6%)
+  MTBF  10 d, copy every 1 h: 0.3 reclaims expected, ~1.0 h lost (1%)
+  MTBF  10 d, copy every 3 h: 0.3 reclaims expected, ~1.3 h lost (2%)
+  MTBF  10 d, copy every 6 h: 0.3 reclaims expected, ~1.8 h lost (2%)
+  MTBF 600 d, no off-box copy: 0.01 reclaims expected, each restarts the run: ~0.2 h lost (0.3%)

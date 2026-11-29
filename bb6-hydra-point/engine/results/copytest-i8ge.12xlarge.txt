@@ -1,0 +1,41 @@
+# bench/copytest.sh ~/urls-run.json 35 33554432 64 on i8ge.12xlarge (48 vCPU, 4 NVMe), 2026-11-09, plus two repeat
+# pairs (A2/B2, A3/B3) and two runs with persistent push workers (B4, B5). The file on the box was lost at teardown;
+# transcribed from the session output, line for line.
+== 20:38:55 A: alone
+N=34359738368 bits=20099158484 mod4=2 time=132.645 maxrss_mb=28064.1
+A wall 133.02 s
+== 20:41:08 B: with push (64 workers)
+N=34359738368 bits=20099158484 mod4=2 time=136.485 maxrss_mb=27430.6
+B wall 136.86 s
+B push rounds 21
+  (push uploaded 25.87 GB)
+== 20:43:25 C: kill at 60%, push, wipe, pull, resume
+== 20:44:47 C: engine killed
+C push rounds 12
+20:44:51 1794257091.4 stored checkpoint seq 33 (CHAIN e3fe2f92e9c9494e 28), 6 files, 24 objects, 1.90 GB new in 4.4 s (0.43 GB/s)
+== 20:44:53 C: drives wiped
+restored checkpoint seq 33 (manifest-A): 24 chunks, 7.13 GB in 5.0 s (1.44 GB/s), all sha256 ok
+== 20:44:58 C: resume
+N=34359738368 bits=20099158484 mod4=2 time=73.628 maxrss_mb=25249.3
+C resume wall 74.01 s
+3169.708 resume verified 6 entries, 7.1 GB in 0.6 s, 0 bad
+3169.708 resume from ckpt 28, 6 entries, chain e3fe2f92e9c9494e
+oA db71e726edb85027
+oB db71e726edb85027
+oC db71e726edb85027
+ALL THREE IDENTICAL
+DONE
+A2 wall 153.29 s
+B2 wall 155.90 s
+run 2 identical
+A3 wall 153.16 s
+B3 wall 155.32 s
+run 3 identical
+DONE2
+B4 (persistent workers) wall 153.24 s
+run 4 identical
+  uploaded 24.48 GB in 19 rounds
+B5 (persistent workers) wall 153.38 s
+run 5 identical
+  uploaded 27.55 GB in 21 rounds
+DONE3

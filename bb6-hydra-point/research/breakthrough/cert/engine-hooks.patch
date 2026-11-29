@@ -1,0 +1,83 @@
+--- engine/hydra.c	2026-11-09 23:06:29.674366203 -0500
++++ engine/hydra.c	2026-11-11 15:48:03.161681404 -0500
+@@ -46,6 +46,7 @@
+ #include "ooc.h"
+ #include "resid.h"
+ #include "hp_team.h"      // LOWLEVEL: spin-team split of hp_mul_precomp (fftp/hp_team.c)
++#include "cert.h"         // BREAKTHROUGH: run certificate (breakthrough/cert), -Z threads
+ #include "ll_kern2.h"     // LOWLEVEL: 40-step-pass bottom kernel for K <= LLK (fftp/ll_kern2.h)
+ 
+ typedef mp_limb_t limb;
+@@ -58,6 +59,7 @@
+ 
+ static uint64_t LEAFK = 1, PARK = 32, WTH = 8, PREK = 512, SPINK = 1u << 16, WTHK = 8192;
+ static int PIN = 1, SYNCPOW = 0, ALLPOW = 0; static uint64_t ADDBENCH;
++static cert_t *CERT; static int CERTTH;   // -Z n: log every leaf input to n checker threads, check the run at the end
+ static uint64_t LLK = 16;                  // nodes with K <= LLK (no truncation) run ll2_A
+ static int RESERVE = 8;                    // cores kept free of spinning threads (-R)
+ static int TEAM = 6; static uint64_t TEAMLO = 512, TEAMHI = 8192;   // team products at TEAMLO <= K <= TEAMHI
+@@ -345,12 +347,13 @@
+ // out = H^(64K)(in) [mod 2^(64 bl) if bl]; out must not alias in. Returns normalized length.
+ static size_t A(int d, const limb *in, size_t n, uint64_t K, limb *out, size_t bl) {
+   if (bl) { if (n > K + bl) n = norm(in, K + bl); if (bl >= n + (size_t)(K * LOG2_15) + 2) bl = 0; }
+-  if (!bl && K <= LLK) { NNODE[d]++; return ll2_A(out, in, n, K); }
++  if (!bl && K <= LLK) { NNODE[d]++; if (CERT) cert_leaf(CERT, in, n < K ? n : K, (uint32_t)K); return ll2_A(out, in, n, K); }
+   const pw_t *s = 0; size_t pn = 0, qn = n > K ? n - K : 0, rn = n > K ? norm(in, K) : n;
+   const limb *q = in + K;
+   if (qn) { s = getpow(d, K); pn = s->n; if (bl && pn > bl) pn = norm(s->p, bl); if (bl && qn > bl) qn = norm(q, bl); }
+   size_t on;
+   if (is_leaf(K)) {
++    if (CERT) cert_leaf(CERT, in, rn, (uint32_t)K);
+     memcpy(out, in, rn * sizeof(limb));
+     on = rounds(out, rn, K * (64 / TB));
+     if (bl && on > bl) on = norm(out, bl);
+@@ -418,6 +421,7 @@
+     else if (!strcmp(argv[i], "-s")) SPINK = strtoull(argv[++i], 0, 10);
+     else if (!strcmp(argv[i], "-v")) VERB = 1;
+     else if (!strcmp(argv[i], "-L")) LLK = strtoull(argv[++i], 0, 10);
++    else if (!strcmp(argv[i], "-Z")) CERTTH = atoi(argv[++i]);
+     else if (!strcmp(argv[i], "-T")) TEAM = atoi(argv[++i]);
+     else if (!strcmp(argv[i], "-R")) RESERVE = atoi(argv[++i]);
+     else if (!strcmp(argv[i], "-TL")) TEAMLO = strtoull(argv[++i], 0, 10);
+@@ -485,6 +489,7 @@
+   flint_set_num_threads(TH > 1 ? TH : 1);
+   _flint_set_num_workers(0);
+   if (PRE_K) { int rv = dpretest(); struct rusage ru; getrusage(RUSAGE_SELF, &ru); fprintf(stderr, "pretest maxrss_mb=%.1f\n", ru.ru_maxrss / 1024.0); return rv; }
++  if (CERTTH && K) { uint64_t cp[CERT_NP]; cert_random_primes(cp); CERT = cert_new(cp, CERTTH, 0); }
+   if (!K) { out = xalloc(2); out[0] = (limb)x0; out[1] = (limb)(x0 >> 64); on = norm(out, 2); }
+   else {
+     plan(0, K);
+@@ -602,6 +607,19 @@
+     }
+     if (!SYNCPOW) pthread_join(pth, 0);
+   }
++  if (CERT) {   // certificate: x0 = A + (2/3)^(64K) out modulo every prime (uninterrupted runs with the whole output only)
++    limb xc[2] = {(limb)x0, (limb)(x0 >> 64)}; uint64_t rin[CERT_NP], rout[CERT_NP], nl, st; cert_sum_t cs;
++    double c0 = now(); cert_take(CERT, &cs); double c1 = now();
++    cert_stats(CERT, &nl, &st);
++    if (BL) fprintf(stderr, "certificate: not checked, the output is truncated (-b); %lu leaves logged\n", (unsigned long)nl);
++    else {
++      cert_resid(CERT, xc, norm(xc, 2), rin); cert_resid(CERT, out, on, rout);
++      int okc = cs.steps == 64 * K && cert_check(CERT, rin, rout, &cs);
++      fprintf(stderr, "certificate: %s (%lu steps in %lu leaves, %d checker threads, chain waited %lu times, drain %.3f s)\n",
++              okc ? "OK" : "FAILED", (unsigned long)cs.steps, (unsigned long)nl, CERTTH, (unsigned long)st, c1 - c0);
++      if (!okc) { fprintf(stderr, "INTEGRITY FAILURE: run certificate\n"); exit(3); }
++    }
++  }
+   double t2 = now();
+   struct rusage rt; getrusage(RUSAGE_THREAD, &rt);
+   if (VERB) fprintf(stderr, "main thread: user %.3f sys %.3f s, voluntary cs %ld, involuntary cs %ld\n",
+--- engine/Makefile	2026-11-09 18:51:43.998662690 -0500
++++ engine/Makefile	2026-11-11 15:48:03.161741446 -0500
+@@ -9,8 +9,9 @@
+ 	@mkdir -p bin; $(CC) -O3 -march=native -I$(FS) -I$(F)/include -Ifftp -c -o $@ $<
+ bin/kernels.o: fftp/kernels.c fftp/hp_team.c fftp/hp_team.h fftp/hp_mul.c fftp/hp_mul.h ooc/ooc.c ooc/ooc.h fftp/resid.h
+ 	@mkdir -p bin; $(CC) -O3 -march=native -fopenmp -I$(FS) -I$(F)/include -Ifftp -Iooc -c -o $@ $<
+-bin/hydra: hydra.c dlevel.c fftp/ll_kern2.h fftp/resid.h bin/kernels.o
+-	@mkdir -p bin; $(CC) $(CFLAGS) -fopenmp -Iooc -o $@ hydra.c bin/kernels.o $(LDFLAGS) -lmpfr -lm
++CERT = ../breakthrough/cert
++bin/hydra: hydra.c dlevel.c fftp/ll_kern2.h fftp/resid.h bin/kernels.o $(CERT)/cert.c $(CERT)/cert.h
++	@mkdir -p bin; $(CC) $(CFLAGS) -fopenmp -Iooc -I$(CERT) -o $@ hydra.c $(CERT)/cert.c bin/kernels.o $(LDFLAGS) -lmpfr -lm
+ bin/hydra_v1: hydra_v1.c
+ 	@mkdir -p bin; $(CC) $(CFLAGS) -o $@ $< $(LDFLAGS)
+ bin/hydra_ref: ref/hydra_ref.c

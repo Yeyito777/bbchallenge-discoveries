@@ -1,0 +1,7 @@
+00:57:08 start, 48 cores, THP [always] madvise never
+00:57:24 built
+00:57:25 tests: 7 of 7 at 0 failures
+00:57:56 bench: 3 runs
+00:58:34 prodbench done
+01:00:24 engine done: time=26.454 time=26.252 time=26.687 time=30.637 
+01:00:24 SESSION DONE

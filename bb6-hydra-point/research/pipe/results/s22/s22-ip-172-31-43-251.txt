@@ -1,0 +1,38 @@
+== pipetest_asm 26: pipetest S=26 c=16 mode=0 early=0 fold=0/1/0/1 local0=1 kmax=256: 1500 cases (n <= c 314, short 319, long 515, at capacity 352), 3698 nodes, 150 also vs plain iteration, 0 chains cut, 0 failures (1.0 s)
+== pipetest_asm 51: pipetest S=51 c=16 mode=0 early=0 fold=0/1/0/1 local0=1 kmax=512: 500 cases (n <= c 93, short 126, long 171, at capacity 110), 1233 nodes, 50 also vs plain iteration, 0 chains cut, 0 failures (1.0 s)
+== pipetest_asmi 26: pipetest S=26 c=16 mode=0 early=0 fold=0/1/0/1 local0=1 kmax=256: 1500 cases (n <= c 314, short 319, long 515, at capacity 352), 3698 nodes, 150 also vs plain iteration, 0 chains cut, 0 failures (1.0 s)
+== pipetest_asmi 51: pipetest S=51 c=16 mode=0 early=0 fold=0/1/0/1 local0=1 kmax=512: 500 cases (n <= c 93, short 126, long 171, at capacity 110), 1233 nodes, 50 also vs plain iteration, 0 chains cut, 0 failures (1.0 s)
+== leafasm_test run 1
+asm, sequential                            0 mismatches in 20000 cases; dependent 0.397 us/block
+asm, chain interleaved with the multiply   0 mismatches in 20000 cases; dependent 0.382 us/block
+== leafasm_test run 2
+asm, sequential                            0 mismatches in 20000 cases; dependent 0.395 us/block
+asm, chain interleaved with the multiply   0 mismatches in 20000 cases; dependent 0.380 us/block
+== leafbench_t13
+base (ll2_A as today)                            0 mismatches; independent 0.477 us/block, dependent 0.484 us/block
+per pass + index recurrence (b)+(c)+rec          0 mismatches; independent 0.386 us/block, dependent 0.390 us/block
+same, next pass's rounds before the limb multiply 0 mismatches; independent 0.380 us/block, dependent 0.384 us/block
+== pipebench_rec K=512 S=51
+pipebench S=51 (need 51) c=16 mode=0 early=0 local0=1 kern=0 pf=0 K=512 n=512: 21.845 us/node, 0.667 ns/step, 0.683 us/block; leaf 0.536 us/block, stage product 17x26 0.297 us, short product 0.087 us
+  stage 0: busy 71.9% (leaf 56.2%), waiting 28.1%; per block busy 0.490 us, leaf 0.384 us, wait 0.192 us
+  stage busy%: 1:71 2:72 3:72 4:73 5:74 6:69 7:70 8:71 9:70 10:70 11:71 12:71 13:70 14:71 15:70 16:72 17:72 18:72 19:71 20:70 21:72 22:72 23:72 24:71 25:72 26:71 27:71 28:73 29:73 30:72 31:72 32:68 33:67 34:63 35:58 36:55 37:51 38:44 39:45 40:38 41:35 42:32 43:28 44:24 45:20 46:18 47:15 48:10 49:6 50:4
+== pipebench_asm K=512 S=51
+pipebench S=51 (need 51) c=16 mode=0 early=0 local0=1 kern=0 pf=0 K=512 n=512: 22.057 us/node, 0.673 ns/step, 0.689 us/block; leaf 0.537 us/block, stage product 17x26 0.296 us, short product 0.087 us
+  stage 0: busy 72.7% (leaf 58.0%), waiting 27.3%; per block busy 0.501 us, leaf 0.399 us, wait 0.188 us
+  stage busy%: 1:70 2:71 3:73 4:70 5:70 6:70 7:71 8:71 9:71 10:70 11:70 12:69 13:70 14:69 15:72 16:70 17:73 18:72 19:71 20:71 21:71 22:71 23:69 24:70 25:72 26:71 27:71 28:71 29:71 30:73 31:72 32:69 33:68 34:63 35:58 36:56 37:51 38:49 39:45 40:41 41:36 42:30 43:29 44:24 45:19 46:17 47:14 48:9 49:5 50:3
+== pipebench_asmi K=512 S=51
+pipebench S=51 (need 51) c=16 mode=0 early=0 local0=1 kern=0 pf=0 K=512 n=512: 21.669 us/node, 0.661 ns/step, 0.677 us/block; leaf 0.536 us/block, stage product 17x26 0.297 us, short product 0.087 us
+  stage 0: busy 71.3% (leaf 56.7%), waiting 28.7%; per block busy 0.482 us, leaf 0.384 us, wait 0.194 us
+  stage busy%: 1:69 2:72 3:71 4:68 5:69 6:69 7:71 8:70 9:71 10:70 11:70 12:72 13:70 14:73 15:71 16:71 17:69 18:69 19:71 20:71 21:70 22:72 23:71 24:73 25:73 26:72 27:74 28:72 29:72 30:71 31:70 32:70 33:68 34:62 35:59 36:57 37:52 38:49 39:46 40:40 41:36 42:31 43:28 44:24 45:20 46:18 47:14 48:9 49:5 50:3
+== pipebench_rec K=256 S=26
+pipebench S=26 (need 26) c=16 mode=0 early=0 local0=1 kern=0 pf=0 K=256 n=256: 11.076 us/node, 0.676 ns/step, 0.692 us/block; leaf 0.541 us/block, stage product 17x26 0.296 us, short product 0.088 us
+  stage 0: busy 69.5% (leaf 55.7%), waiting 30.5%; per block busy 0.481 us, leaf 0.385 us, wait 0.211 us
+  stage busy%: 1:70 2:72 3:71 4:71 5:70 6:69 7:69 8:69 9:70 10:72 11:71 12:72 13:71 14:72 15:72 16:65 17:60 18:52 19:43 20:38 21:29 22:22 23:17 24:9 25:1
+== pipebench_asm K=256 S=26
+pipebench S=26 (need 26) c=16 mode=0 early=0 local0=1 kern=0 pf=0 K=256 n=256: 10.998 us/node, 0.671 ns/step, 0.687 us/block; leaf 0.544 us/block, stage product 17x26 0.296 us, short product 0.088 us
+  stage 0: busy 73.0% (leaf 58.2%), waiting 27.0%; per block busy 0.501 us, leaf 0.399 us, wait 0.185 us
+  stage busy%: 1:68 2:70 3:70 4:68 5:70 6:69 7:70 8:71 9:70 10:71 11:71 12:71 13:71 14:71 15:72 16:66 17:61 18:51 19:42 20:39 21:30 22:22 23:18 24:9 25:2
+== pipebench_asmi K=256 S=26
+pipebench S=26 (need 26) c=16 mode=0 early=0 local0=1 kern=0 pf=0 K=256 n=256: 10.982 us/node, 0.670 ns/step, 0.686 us/block; leaf 0.533 us/block, stage product 17x26 0.296 us, short product 0.087 us
+  stage 0: busy 71.0% (leaf 56.2%), waiting 29.0%; per block busy 0.487 us, leaf 0.385 us, wait 0.199 us
+  stage busy%: 1:70 2:71 3:69 4:72 5:72 6:72 7:72 8:73 9:72 10:71 11:72 12:72 13:72 14:71 15:71 16:67 17:63 18:53 19:45 20:40 21:30 22:22 23:17 24:8 25:1

@@ -1,0 +1,20 @@
+Beatty diff floor((n+1)a)-floor(na), a=log2 3 max|z| over lags -8..8 =  2.29 (lag 5)   z at lag 0 =  1.79
+Beatty parity floor(na) mod 2, a=log2 3      max|z| over lags -8..8 =  1.05 (lag 1)   z at lag 0 = -0.10
+Beatty diff floor((n+1)a)-floor(na), a=log2 (3/2) max|z| over lags -8..8 =  2.29 (lag 5)   z at lag 0 = -1.79
+Beatty parity floor(na) mod 2, a=log2 (3/2)  max|z| over lags -8..8 =  2.10 (lag 3)   z at lag 0 =  1.24
+Beatty diff floor((n+1)a)-floor(na), a=log_{3/2} 2 max|z| over lags -8..8 =  1.34 (lag -3)   z at lag 0 =  0.20
+Beatty parity floor(na) mod 2, a=log_{3/2} 2 max|z| over lags -8..8 =  1.42 (lag 7)   z at lag 0 = -0.83
+Beatty diff floor((n+1)a)-floor(na), a=golden max|z| over lags -8..8 =  1.77 (lag 3)   z at lag 0 =  0.76
+Beatty parity floor(na) mod 2, a=golden      max|z| over lags -8..8 =  1.38 (lag -8)   z at lag 0 = -0.89
+binary digits of log2 3                      max|z| over lags -64..64 =  2.45 (lag 55)   z at lag 0 = -0.54
+binary digits of pi                          max|z| over lags -64..64 =  2.76 (lag 60)   z at lag 0 = -1.08
+floor((3/2)^n) mod 2  (n<2^16)               max|z| over lags -16..16 =  1.58 (lag -2)   z at lag 0 = -0.45
+Thue-Morse                                   max|z| over lags -16..16 =  2.99 (lag 8)   z at lag 0 = -1.00
+Rudin-Shapiro                                max|z| over lags -16..16 =  2.17 (lag 11)   z at lag 0 = -0.49
+period-doubling                              max|z| over lags -16..16 =  1.46 (lag -14)   z at lag 0 = -0.20
+regular paperfolding                         max|z| over lags -16..16 =  2.83 (lag 15)   z at lag 0 =  0.11
+v_3(n+1) mod 2                               max|z| over lags -16..16 =  2.14 (lag -10)   z at lag 0 =  1.46
+parity of H-orbit of 2                       max|z| over lags -64..64 =  2.77 (lag -27)   z at lag 0 =  1.32
+parity of H-orbit of 8                       max|z| over lags -64..64 =  3.52 (lag -40)   z at lag 0 = -0.45
+parity of H-orbit of 11                      max|z| over lags -64..64 =  3.00 (lag -10)   z at lag 0 = -0.54
+parity of H-orbit of 20                      max|z| over lags -64..64 =  2.92 (lag -18)   z at lag 0 =  0.82

@@ -1,0 +1,11 @@
+== crttest: 118800 products, 0 mismatches (exit 0)
+== fusetest TQ 0 TC 0 team 8: fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries; plain team products 0 bad (flat 0, range CRT 0)
+== fusetest TQ 0 TC 0 team 16: fusetest: 500 products, 0 bad, 0 not applicable, 4672 chunk carries; plain team products 0 bad (flat 0, range CRT 0)
+== fusetest TQ 0 TC 1 team 8: fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries; plain team products 0 bad (flat 0, range CRT 1)
+== fusetest TQ 0 TC 1 team 16: fusetest: 500 products, 0 bad, 0 not applicable, 4672 chunk carries; plain team products 0 bad (flat 0, range CRT 1)
+== fusetest TQ 1 TC 0 team 8: fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries; plain team products 0 bad (flat 1, range CRT 0)
+== fusetest TQ 1 TC 0 team 16: fusetest: 500 products, 0 bad, 0 not applicable, 4672 chunk carries; plain team products 0 bad (flat 1, range CRT 0)
+== fusetest TQ 1 TC 1 team 8: fusetest: 500 products, 0 bad, 0 not applicable, 2417 chunk carries; plain team products 0 bad (flat 1, range CRT 1)
+== fusetest TQ 1 TC 1 team 16: fusetest: 500 products, 0 bad, 0 not applicable, 4672 chunk carries; plain team products 0 bad (flat 1, range CRT 1)
+== test.sh PIPE=-PK 512 -PC 16 -TF 1 8 -UW 1 -TK 4096 4 -SM 1 -SMF 1 -TQ 1 -TC 1 -WS 1 -PI 1000: 272 checks, 0 failures
+== test.sh PIPE=-PK 256 -PC 16 -k 256 -TL 256 -TF 2 6 -UW 1 -TK 4096 4 -SM 1 -SMF 1 -TQ 1 -TC 1 -WS 1 -PI 1000: 272 checks, 0 failures

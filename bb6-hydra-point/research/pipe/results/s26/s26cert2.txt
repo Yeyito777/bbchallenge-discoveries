@@ -1,0 +1,20 @@
+1. true runs: 48 accepted with the reference output, 0 bad
+2. injected faults: 22 caught, 0 missed (6 runs where the hook did not fire)
+  killed at 62 checkpoints []
+  killed at 125 checkpoints []
+  killed at 264 checkpoints []
+  killed at 132 checkpoints [-P -PK 32 -PC 16 -SM 1 -SMF 1 -UW 1 -TK 64 2 -TQ 1 -TC 1 -WS 1]
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  fault caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  control, engine checks on: INTEGRITY FAILURE: product residue (tr0000010)
+  disk-product fault before the kill (w=0; finished products in the manifest at the kill: Tr000010): caught after the resume: INTEGRITY FAILURE: certificate segment does not check (recompute it: resume with -drop of its A entry) (r0)
+  not tested: no disk product had finished at the kill (w=5)
+  not tested: no disk product had finished at the kill (w=20)
+3. kill and resume: 4 of 4 accepted with the reference low limb; faults before the kill: 2 caught, 0 missed (RAM product), 1 caught, 0 bad, 2 not tested (disk product; control 1)
+  resumed with 1 addend entries of sums in the manifest (-b 1, m=1 ): OK
+  resumed with 4 addend entries of sums in the manifest (-b 1, m=3 ): OK
+  resumed with 1 addend entries of sums in the manifest (whole output, m=1 ): OK
+  resumed with 4 addend entries of sums in the manifest (whole output, m=3 ): OK
+  resumed with 2 addend entries of sums in the manifest (-b 1, m=3 -P -PK 32 -PC 16 -SM 1 -SMF 1 -UW 1 -TK 64 2 -TQ 1 -TC 1 -WS 1): OK
+  resumed with 2 addend entries of sums in the manifest (whole output, m=3 -P -PK 32 -PC 16 -SM 1 -SMF 1 -UW 1 -TK 64 2 -TQ 1 -TC 1 -WS 1): OK
+4. sums: kill while a value is a sum, resume: 6 accepted, 0 bad, 0 not tested

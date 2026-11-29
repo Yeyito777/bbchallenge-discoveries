@@ -1,0 +1,7 @@
+# whale, nice -n 19, GMP (system), one thread, 2026-11-08. Random B-bit numbers, B = output sizes of naive/bench_whale.txt.
+# Hydra naive (naive/bench_whale.txt) at the same output size for comparison.
+bits        hydra_naive  gmp_get_str(base3)  gmp_set_str(base3)   one_middle_base3_digit
+78512342    7.807        5.448               1.914                0.990
+157024679   17.640       11.319              5.735                -
+314049355   39.238       33.127              13.158               -
+628098706   85.625       80.839              33.314               11.798

@@ -1,0 +1,5 @@
+# copied from the session output (bench/addtest.sh, i8ge.6xlarge, 2^34, RAMK 2^22, 6 disk depths; the box's results/ dir was missing)
+[pre]   56 products 198.0 s (400.3 GB moved), adds 11.4 s; time=97.071  sha 07d89812fdf8ba6a
+[nopre] 56 products 211.9 s (400.3 GB moved), adds 12.0 s; time=100.073 sha 07d89812fdf8ba6a
+[pre]   56 products 233.3 s, adds 11.9 s; time=99.180  sha 07d89812fdf8ba6a
+[nopre] 56 products 218.0 s, adds 11.8 s; time=99.858  sha 07d89812fdf8ba6a

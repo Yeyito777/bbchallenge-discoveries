@@ -1,0 +1,26 @@
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=0 pf=0 K=256 n=256: 11.848 us/node, 0.723 ns/step, 0.741 us/block; leaf 0.532 us/block, stage product 17x26 0.297 us, short product 0.088 us
+  wall 10.000 s, processor 260.000 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 119.185 s, spinning in nodes 101.389 s, between nodes 28.930 s, napping 0.000 s; core-ns per step (S threads) 18.80, (processor) 18.80
+  stage 0: busy 89.6% (leaf 71.8%), waiting 10.4%; per block busy 0.662 us, leaf 0.531 us, wait 0.077 us
+  stage busy%: 1:63 2:68 3:68 4:66 5:65 6:64 7:64 8:66 9:67 10:67 11:69 12:69 13:67 14:69 15:71 16:64 17:59 18:51 19:43 20:38 21:30 22:22 23:17 24:9 25:1
+  stage node time / stage-0 node time: 1:0.93 2:0.92 3:0.91 4:0.92 5:0.92 6:0.92 7:0.91 8:0.91 9:0.90 10:0.89 11:0.89 12:0.88 13:0.88 14:0.87 15:0.87 16:0.88 17:0.87 18:0.87 19:0.86 20:0.86 21:0.85 22:0.85 23:0.84 24:0.84 25:0.83
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=0 pf=1 K=256 n=256: 11.925 us/node, 0.728 ns/step, 0.745 us/block; leaf 0.533 us/block, stage product 17x26 0.297 us, short product 0.088 us
+  wall 10.001 s, processor 260.033 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 117.913 s, spinning in nodes 101.606 s, between nodes 30.010 s, napping 0.000 s; core-ns per step (S threads) 18.92, (processor) 18.92
+  stage 0: busy 89.9% (leaf 71.4%), waiting 10.1%; per block busy 0.669 us, leaf 0.531 us, wait 0.075 us
+  stage busy%: 1:62 2:66 3:66 4:67 5:66 6:63 7:64 8:67 9:66 10:67 11:67 12:69 13:71 14:70 15:70 16:66 17:59 18:50 19:43 20:38 21:30 22:21 23:17 24:8 25:1
+  stage node time / stage-0 node time: 1:0.92 2:0.92 3:0.90 4:0.90 5:0.89 6:0.92 7:0.91 8:0.90 9:0.90 10:0.90 11:0.88 12:0.88 13:0.87 14:0.87 15:0.86 16:0.87 17:0.86 18:0.87 19:0.86 20:0.86 21:0.86 22:0.85 23:0.85 24:0.83 25:0.83
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=0 pf=2 K=256 n=256: 12.108 us/node, 0.739 ns/step, 0.757 us/block; leaf 0.533 us/block, stage product 17x26 0.297 us, short product 0.088 us
+  wall 10.002 s, processor 260.060 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 116.071 s, spinning in nodes 100.456 s, between nodes 33.031 s, napping 0.000 s; core-ns per step (S threads) 19.21, (processor) 19.21
+  stage 0: busy 86.6% (leaf 70.4%), waiting 13.4%; per block busy 0.654 us, leaf 0.532 us, wait 0.101 us
+  stage busy%: 1:62 2:66 3:66 4:66 5:63 6:65 7:66 8:66 9:65 10:65 11:66 12:69 13:69 14:68 15:71 16:65 17:59 18:51 19:44 20:38 21:29 22:21 23:16 24:8 25:1
+  stage node time / stage-0 node time: 1:0.92 2:0.91 3:0.90 4:0.90 5:0.91 6:0.91 7:0.89 8:0.90 9:0.89 10:0.89 11:0.87 12:0.86 13:0.87 14:0.86 15:0.85 16:0.84 17:0.84 18:0.84 19:0.83 20:0.83 21:0.84 22:0.83 23:0.83 24:0.83 25:0.83
+pipebench S=26 (need 26) c=16 mode=0 local0=1 kern=0 pf=0 K=256 n=256: 11.792 us/node, 0.720 ns/step, 0.737 us/block; leaf 0.532 us/block, stage product 17x26 0.296 us, short product 0.087 us
+  wall 10.001 s, processor 260.034 s (26.0 cores busy of 26 threads), maxrss 1.6 MB; stages 1..25: working 107.460 s, spinning in nodes 118.366 s, between nodes 23.694 s, napping 0.000 s; core-ns per step (S threads) 18.71, (processor) 18.71
+  stage 0: busy 85.8% (leaf 72.2%), waiting 14.2%; per block busy 0.632 us, leaf 0.532 us, wait 0.104 us
+  stage busy%: 1:59 2:59 3:60 4:59 5:58 6:58 7:60 8:59 9:60 10:60 11:60 12:60 13:60 14:60 15:60 16:55 17:52 18:44 19:38 20:34 21:27 22:19 23:16 24:9 25:1
+  stage node time / stage-0 node time: 1:0.91 2:0.92 3:0.91 4:0.91 5:0.92 6:0.93 7:0.90 8:0.91 9:0.90 10:0.91 11:0.90 12:0.90 13:0.90 14:0.90 15:0.90 16:0.91 17:0.90 18:0.91 19:0.89 20:0.90 21:0.89 22:0.90 23:0.89 24:0.89 25:0.87
+pipeline: K <= 256, c 16, mode 0, 26 stages, splits in units of 16, B(r, K) nodes
+processor: user 570.6 s, sys 33.6 s, 37.5 cores on average over 16.110 s; peak RSS 6.9 GB
+pipeline: 26 stages; stage threads 1..25 working 38.1 s, spinning in nodes 36.0 s, spinning between nodes 320.6 s, napping 7.3 s; stage 0 (main) in nodes 3.4 s, of it leaf 2.3 s, waiting 0.6 s
+P 17          512       131072      0.000      0.080      8.856      2.018            0      0.000
+n 18          256       262144      0.000      0.112      7.088      6.011       262144      3.407
+N=4294967296 bits=2512394814 mod4=1 time=16.110 maxrss_mb=7113.3

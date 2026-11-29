@@ -1,0 +1,12 @@
+made 6 x 16 x 4 GiB in 10.651697944 s
+04:05:22 1794283522.8 stored checkpoint seq 1 (CHAIN 0000000000000001 1), 6 files, 96 objects, 412.32 GB new in 74.3 s (5.55 GB/s)
+pull 64 workers: restored checkpoint seq 1 (manifest-A): 96 chunks, 412.32 GB in 86.7 s (4.75 GB/s), all sha256 ok
+pull 160 workers: restored checkpoint seq 1 (manifest-A): 96 chunks, 412.32 GB in 49.8 s (8.27 GB/s), all sha256 ok
+pull 256 workers: restored checkpoint seq 1 (manifest-A): 96 chunks, 412.32 GB in 47.2 s (8.73 GB/s), all sha256 ok
+DONE
+--- 256 objects:
+made 16 x 16 x 4 GiB in 38.060166594 s
+04:15:02 1794284102.8 stored checkpoint seq 2 (CHAIN 0000000000000001 1), 16 files, 256 objects, 687.19 GB new in 127.9 s (5.37 GB/s)
+pull 160 workers: restored checkpoint seq 2 (manifest-B): 256 chunks, 1099.51 GB in 93.0 s (11.83 GB/s), all sha256 ok
+pull 256 workers: restored checkpoint seq 2 (manifest-B): 256 chunks, 1099.51 GB in 55.7 s (19.73 GB/s), all sha256 ok
+DONE

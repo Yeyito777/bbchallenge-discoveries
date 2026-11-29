@@ -1,0 +1,23 @@
+K=512 q=256 x 812: flint_mpn_mul 1 thread 44.4 us
+  np 6 bits 136 transform 2^9 (size-optimal): 1:38.3/42 2:22.7/47 3:20.1/62 4:20.6/84 5:19.8/100 6:17.1/103 7:17.9/125 8:18.0/144 9:18.0/162 10:18.1/181 11:18.3/201 12:18.4/220  (threads:latency us/processor us)
+  np 6 bits 136 transform 2^9: 1:38.3/42 2:22.7/47 3:20.1/62 4:20.6/83 5:20.0/101 6:17.1/103 7:17.7/124 8:18.0/144 9:18.0/162 10:18.2/182 11:18.2/200 12:18.5/222  (threads:latency us/processor us)
+  np 6 bits 136 transform 2^9: 1:38.3/42 2:22.6/47 3:19.9/61 4:20.5/83 5:19.6/99 6:16.8/102 7:17.5/123 8:17.9/143 9:17.8/160 10:18.0/180 11:18.1/199 12:18.4/221  (threads:latency us/processor us)
+  np 7 bits 160 transform 2^9: 1:38.2/42 2:24.7/51 3:21.7/67 4:18.9/77 5:18.7/94 6:18.3/111 7:15.7/111 8:15.8/126 9:15.8/142 10:15.8/158 11:15.8/174 12:16.1/194  (threads:latency us/processor us)
+  np 8 bits 152 transform 2^9: 1:54.2/60 2:32.5/68 3:29.3/90 4:26.4/107 5:26.4/133 6:26.5/159 7:25.9/182 8:23.2/186 9:23.2/209 10:23.2/232 11:23.4/257 12:23.4/281  (threads:latency us/processor us)
+K=512 q=300 x 812: flint_mpn_mul 1 thread 49.3 us
+  np 6 bits 140 transform 2^9 (size-optimal): 1:39.1/43 2:23.0/48 3:20.0/61 4:20.1/82 5:20.5/103 6:17.4/105 7:18.2/128 8:18.4/147 9:18.5/167 10:18.7/187 11:18.9/208 12:18.8/226  (threads:latency us/processor us)
+  np 6 bits 140 transform 2^9: 1:39.0/43 2:23.0/48 3:20.3/62 4:20.9/85 5:19.9/100 6:17.6/106 7:18.2/128 8:18.3/146 9:18.5/167 10:18.3/183 11:18.8/207 12:18.7/225  (threads:latency us/processor us)
+  np 6 bits 140 transform 2^9: 1:39.0/43 2:23.0/48 3:19.9/61 4:20.5/83 5:20.1/101 6:17.6/106 7:18.2/128 8:18.2/146 9:18.5/166 10:18.4/184 11:18.9/208 12:18.8/226  (threads:latency us/processor us)
+  np 7 bits 160 transform 2^9: 1:39.2/43 2:24.9/52 3:21.8/67 4:18.9/77 5:19.0/96 6:18.3/110 7:15.8/111 8:15.8/126 9:15.8/142 10:15.9/159 11:15.9/175 12:16.2/195  (threads:latency us/processor us)
+  np 8 bits 152 transform 2^9: 1:55.8/61 2:32.4/68 3:29.3/90 4:27.1/109 5:26.4/133 6:26.1/157 7:25.6/180 8:22.9/183 9:23.0/207 10:23.1/230 11:23.2/255 12:23.4/281  (threads:latency us/processor us)
+K=512 q=406 x 812: flint_mpn_mul 1 thread 52.1 us
+  np 7 bits 160 transform 2^9 (size-optimal): 1:41.7/46 2:25.8/54 3:22.8/70 4:20.1/82 5:19.9/100 6:19.9/120 7:16.9/119 8:17.0/136 9:17.2/155 10:17.2/172 11:17.4/191 12:17.4/209  (threads:latency us/processor us)
+  np 7 bits 160 transform 2^9: 1:41.8/46 2:25.8/54 3:22.5/69 4:19.7/80 5:19.7/99 6:19.6/118 7:16.6/116 8:16.9/136 9:17.1/154 10:17.1/171 11:17.2/189 12:17.2/207  (threads:latency us/processor us)
+  np 7 bits 160 transform 2^9: 1:41.7/46 2:25.8/54 3:22.8/70 4:20.0/81 5:19.7/99 6:19.7/119 7:16.8/118 8:16.9/135 9:17.1/154 10:17.2/172 11:17.4/192 12:17.3/207  (threads:latency us/processor us)
+  np 7 bits 160 transform 2^9: 1:41.8/46 2:25.8/54 3:22.7/70 4:19.9/81 5:19.7/99 6:19.3/117 7:16.8/118 8:16.9/135 9:16.9/153 10:17.1/171 11:17.1/188 12:17.2/207  (threads:latency us/processor us)
+  np 8 bits 160 transform 2^9: 1:57.2/63 2:32.3/67 3:29.4/90 4:28.6/115 5:26.7/135 6:27.0/162 7:26.2/184 8:23.2/186 9:23.9/215 10:23.9/239 11:24.2/266 12:24.3/291  (threads:latency us/processor us)
+split K=512 q=512 (halves 256 + 256) x 812, two teams of 4 (np 6, transform 2^9): 22.7 us, processor 182 us
+split K=512 q=512 (halves 256 + 256) x 812, two teams of 5 (np 6, transform 2^9): 22.2 us, processor 222 us
+split K=512 q=512 (halves 256 + 256) x 812, two teams of 6 (np 6, transform 2^9): 19.5 us, processor 234 us
+split K=512 q=812 (halves 406 + 406) x 812, two teams of 5 (np 7, transform 2^9): 22.8 us, processor 229 us
+split K=512 q=812 (halves 406 + 406) x 812, two teams of 6 (np 7, transform 2^9): 22.5 us, processor 270 us

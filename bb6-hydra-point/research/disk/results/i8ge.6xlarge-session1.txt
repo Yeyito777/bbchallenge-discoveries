@@ -1,0 +1,51 @@
+23:47:51 fio: 2 drives, O_DIRECT, 4 MB, 30 s each
+fio write read 0.00 GB/s write 0.00 GB/s
+fio write read 2.18 GB/s write 0.00 GB/s
+fio write read 2.15 GB/s write 0.00 GB/s
+fio read  read 0.00 GB/s write 0.00 GB/s
+fio read  read 2.16 GB/s write 0.00 GB/s
+fio read  read 2.13 GB/s write 0.00 GB/s
+fio rw    read 0.00 GB/s write 0.00 GB/s
+fio rw    read 2.16 GB/s write 0.00 GB/s
+fio rw    read 2.13 GB/s write 0.00 GB/s
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d1/mnt': Is a directory
+23:49:08 bit-exact checks (flint_mpn_mul), files on all drives, O_DIRECT
+/home/ubuntu/engine-base/bin/oocbench 1000003 700001: residues ok flint=0.145 ok 
+/home/ubuntu/engine-base/bin/oocbench 4194304 6648000 -bhat 2: residues ok flint=1.102 ok 
+/home/ubuntu/engine-base/bin/oocbench 16777216 26591232 -bhat 2 -mem 0.2: residues ok flint=4.580 ok 
+bin/oocbench 1000003 700001: residues ok flint=0.146 ok 
+bin/oocbench 4194304 6648000 -bhat 2: residues ok flint=1.102 ok 
+bin/oocbench 16777216 26591232 -bhat 2 -mem 0.2: residues ok flint=4.579 ok 
+new 16777216 26591232 -bhat 2 -mem 0.2 -ram 0.3: residues ok stores ram 0.30 disk 0.77 GB, flint=4.572 ok 
+new 16777216 16777216 -mem 0.2 -ram 100: residues ok stores ram 1.28 disk 0.00 GB, flint=3.298 ok 
+fault: RESIDUE CHECK FAILED
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d1/mnt': Is a directory
+23:49:44 test_disk.sh on the drives (3 sizes)
+LEAK N=100003: 1 files left
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d1/mnt': Is a directory
+23:49:45 A/B at 2147483648 x 2147483648 limbs, cached 3^K transform (-bhat), -mem 1, files on 2 drives, O_DIRECT
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d1/mnt': Is a directory
+base t=24                      t=  108.5s wall   197.2s 3.157 s/GB  io  610.0 GB = 17.75 B/B    5.6 GB/s  cpu    890 core-s (25.9 core-s/GB)  RSS  12.9 GB  disk peak  292.1 GB (operands+product  68.7)  (p1 37.084 p2 38.854 p3 24.350 fix 8.191)  residues ok 
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d1/mnt': Is a directory
+base t=8                       t=  178.8s wall   271.0s 5.205 s/GB  io  610.0 GB = 17.75 B/B    3.4 GB/s  cpu    848 core-s (24.7 core-s/GB)  RSS   4.5 GB  disk peak  292.1 GB (operands+product  68.7)  (p1 37.490 p2 65.786 p3 58.903 fix 16.650)  residues ok 
+rm: cannot remove '/mnt/d0/mnt': Is a directory
+rm: cannot remove '/mnt/d1/mnt': Is a directory
+async raw t=8                  t=  131.5s wall   230.4s 3.828 s/GB  io  627.2 GB = 18.25 B/B    4.8 GB/s  cpu    848 core-s (24.7 core-s/GB)  RSS   4.6 GB  disk peak  249.1 GB (operands+product  68.7)  (p1 47.536 p2 45.732 p3 32.706 fix 5.564) stores ram 0.00 disk 111.67 GB residues ok 
+async packed t=8               t=  104.6s wall   176.8s 3.044 s/GB  io  505.1 GB = 14.70 B/B    4.8 GB/s  cpu    906 core-s (26.4 core-s/GB)  RSS   4.6 GB  disk peak  243.2 GB (operands+product  68.7)  (p1 28.967 p2 41.983 p3 28.060 fix 5.586) stores ram 0.00 disk 87.24 GB residues ok 
+async packed t=24              t=   86.9s wall   159.0s 2.529 s/GB  io  505.1 GB = 14.70 B/B    5.8 GB/s  cpu   1014 core-s (29.5 core-s/GB)  RSS  13.2 GB  disk peak  243.2 GB (operands+product  68.7)  (p1 28.973 p2 29.025 p3 23.314 fix 5.570) stores ram 0.00 disk 87.24 GB residues ok 
+async packed t=8 RAM stores 40 GB t=   86.3s wall   158.4s 2.511 s/GB  io  345.1 GB = 10.04 B/B    4.0 GB/s  cpu    905 core-s (26.3 core-s/GB)  RSS  43.7 GB  disk peak  203.2 GB (operands+product  68.7)  (p1 18.966 p2 35.362 p3 26.290 fix 5.577) stores ram 40.00 disk 47.24 GB residues ok 
+async packed t=8 RAM stores all t=   78.6s wall   150.9s 2.288 s/GB  io  156.1 GB =  4.54 B/B    2.0 GB/s  cpu    899 core-s (26.2 core-s/GB)  RSS  89.8 GB  disk peak  156.0 GB (operands+product  68.7)  (p1 17.077 p2 29.823 p3 25.973 fix 5.578) stores ram 87.24 disk 0.00 GB residues ok 
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+base t=8 small tiles (-mem 0.05) t=    0.0s wall   702.8s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu    971 core-s (28.3 core-s/GB)  RSS   0.6 GB  disk peak  292.1 GB (operands+product  68.7)    
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+async packed t=8 small tiles   t=    0.0s wall   212.0s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu   2093 core-s (60.9 core-s/GB)  RSS   0.6 GB  disk peak  180.4 GB (operands+product  68.7)    

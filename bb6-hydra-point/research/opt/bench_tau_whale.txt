@@ -1,0 +1,27 @@
+Mon Nov  9 12:39:11 AM UTC 2026
+ 19:39:11 up 5 days, 16:15,  8 users,  load average: 65.66, 55.70, 39.79
+# K_limbs  tau_ns_per_step  t_prod2_us
+tau K=     1    0.566 ns/step  prod2      0.034 us
+tau K=     2    0.286 ns/step  prod2      0.038 us
+tau K=     4    0.200 ns/step  prod2      0.057 us
+tau K=     8    0.234 ns/step  prod2      0.152 us
+tau K=    16    0.454 ns/step  prod2      0.474 us
+tau K=    32    0.646 ns/step  prod2      1.501 us
+tau K=    64    1.002 ns/step  prod2      4.768 us
+tau K=   128    1.506 ns/step  prod2     14.671 us
+tau K=   256    2.045 ns/step  prod2     37.670 us
+tau K=   512    2.470 ns/step  prod2     89.096 us
+tau K=  1024    2.132 ns/step  prod2    145.767 us
+tau K=  2048    2.157 ns/step  prod2    298.931 us
+tau K=  4096    2.262 ns/step  prod2    673.642 us
+tau K=  8192    2.345 ns/step  prod2   1335.464 us
+tau K= 16384    3.800 ns/step  prod2   2576.714 us
+tau K= 32768    4.247 ns/step  prod2   6856.539 us
+tau K= 65536    4.205 ns/step  prod2  12058.775 us
+round C=  1    0.921 ns/step
+round C=  2    0.781 ns/step
+round C=  4    0.772 ns/step
+round C=  8    0.908 ns/step
+round C= 16    1.298 ns/step
+round C= 32    2.141 ns/step
+round C= 64    5.251 ns/step

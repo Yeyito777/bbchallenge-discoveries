@@ -1,0 +1,68 @@
+disk product shapes (9), per-thread buffers up to 4.3 GB, 24 threads per product, 29.4 TB free on 4 drives, -U 0.0 TB
+kind    d              K       an limbs       bn limbs       bl limbs  out TB | np bits l1 l2 Lt 2adic Pbits  head idxbt store TB thr GB  OH GB thr RAM GB
+node    3       33554432        5701738       53182517              0    0.00 | 6 136  9 16 25 41  298.0   4.7  32.1    0.003   0.42   0.00  24     10 ok
+bhat    3       33554432       53182524       53182517              0    0.00 | 6 136  9 17 26 41  298.0   1.4  33.1    0.005   0.42   0.00  24     10 ok
+node    3       33554432       25329823       53182517              0    0.00 | 7 160  9 16 25 41  347.9   4.6  32.3    0.003   0.49   0.00  24     12 ok
+node    2       67108864       11403475      106365033              0    0.00 | 6 136  9 17 26 41  298.0   3.7  33.1    0.005   0.42   0.00  24     20 ok
+bhat    2       67108864      106365040      106365033              0    0.00 | 6 136 10 17 27 41  298.0   0.4  34.1    0.008   0.82   0.00  24     20 ok
+node    3       33554432       33554432       53182517              0    0.00 | 8 184  9 16 25 41  397.5   6.0  32.5    0.003   0.56   0.00  24     13 ok
+node    3       33554432       53182517       53182517              0    0.00 | 6 136  9 17 26 41  298.0   1.4  33.1    0.005   0.42   0.00  24     10 ok
+square -1       67108864       53182517       53182517              0    0.00 | 6 136  9 17 26 41  298.0   1.4  33.1    0.005   0.42   0.00  24     10 ok
+square -1       33554432       26591259       26591259              0    0.00 | 5 112  9 16 25 42  248.2   0.3  31.8    0.002   0.35   0.00  24      8 ok
+largest transform store 0.01 TB; 0 shapes outside the limits
+product buffers: 43.3 GB if a product runs at every disk depth and a power build at once, 24 threads each; RAM budget 159.3 GB (-XB)
+pipeline: K <= 256, c 16, mode 0, 26 stages, splits in units of 16, B(r, K) nodes
+chain pool and disk products on 2 cpus free of spinning threads
+cpus 48, cores 48, ccx 48, spinning threads 43, teams 0 of size 2, cores used 43
+team sizes by K:
+certificate: 3 checker threads on their own cpus
+disk power K=33554432: 53182517 limbs
+disk power K=67108864: 106365033 limbs
+certificate segment r0: OK (8589934592 steps, 0.00 TB out, residues 0.4 s)
+certificate segment r10: OK (4294967296 steps, 0.00 TB out, residues 1.0 s)
+certificate segment r110: OK (2147483648 steps, 0.00 TB out, residues 0.8 s)
+certificate segment r1110: OK (1073741824 steps, 0.00 TB out, residues 0.4 s)
+certificate segment r1111: OK (1073741824 steps, 0.00 TB out, residues 0.2 s)
+certificate: OK (17179869184 steps: the first 0 by the checker, 17179869184 certified, 5 segments, 16777216 leaves, 3 checker threads, chain waited 0 times, residues 2.9 s, final 0.0 s)
+main thread: user 34.621 sys 22.109 s, voluntary cs 67365, involuntary cs 8154
+processor: user 2179.5 s, sys 135.3 s, 30.5 cores on average over 75.849 s; peak RSS 15.7 GB; page faults 448384 minor, 0 major
+main thread: setup before the recursion 0.057 s, waiting for powers 0.000 s (0 times), final join of the power thread 0.000 s, own page faults 4821
+pipeline: 26 stages; stage threads 1..25 working 149.2 s, spinning in nodes 316.4 s, spinning between nodes 771.4 s, napping 657.2 s; stage 0 (main) in nodes 23.7 s, of it leaf 9.2 s, waiting 12.4 s
+checked RAM products: 65495 (prime 1320101850915131189)
+disk adds: 11.8 GB in 2.4 s (4.8 GB/s); background pauses 320; phases: create 0.0 s, loop 2.4 s, carries 0.0 s, norm 0.0 s, 540 chunks, team 32 of max 48; thread-s read a 9, read b 20, compute 30, write 14
+main thread in the disk recursion (count, seconds, GB): RAM-subtree buffers 8 0.27 s 6.9 GB; load into RAM 8 0.30 s 1.8 GB; RAM subtree (A) 8 69.96 s 0.0 GB; store from RAM 8 0.48 s 2.8 GB; free buffers 8 0.00 s 0.0 GB; segment check 5 2.88 s 4.4 GB; manifest put 17 0.04 s 0.0 GB; disk add 8 2.46 s 11.8 GB; wait for product 8 0.00 s 0.0 GB; wait for power 8 0.00 s 0.0 GB; normalize 15 0.00 s 0.0 GB; start product 8 0.00 s 0.0 GB;
+disk products: fewest threads 24 of 24, smallest per-thread buffers 4.29 GB; RAM budget 159.3 GB, peak held 33.2 GB, 0 waits; transform stores in RAM 0 GB summed
+disk depths 4 (RAMK 16777216 limbs): 8 products 16.6 s (100.0 GB moved), adds 2.5 s; cached 3^K transforms 2 built, 4 reused (6.4 GB); prime 1320101850915131189
+precomp 2560.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0    268435456            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1    134217728            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n  2     67108864            4      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n  3     33554432            8      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+P  4     16777216           16      0.000      0.039     11.852      0.000            0      0.000      0.000      0.000
+P  5      8388608           32      0.000      0.043     12.259      0.000            0      0.000      0.000      0.000
+P  6      4194304           64      0.000      0.045     13.340      0.000            0      0.000      0.000      0.000
+P  7      2097152          128      0.000      0.048     14.181      0.014            0      0.000      0.000      0.000
+P  8      1048576          256      0.000      0.055     15.156      0.023            0      0.000      0.000      0.000
+P  9       524288          512      0.000      0.062     18.578      0.000            0      0.000      0.000      0.000
+P 10       262144         1024      0.000      0.078     16.423      0.000            0      0.000      0.000      0.000
+P 11       131072         2048      0.000      0.125     15.640      0.000            0      0.000      0.000      0.000
+P 12        65536         4096      0.000      0.480     16.763      0.000            0      0.000      0.000      0.000
+P 13        32768         8192      0.000      0.262     19.300      0.138            0      0.000      0.000      0.000
+P 14        16384        16384      0.000      0.253     22.013      1.735            0      0.000      0.000      0.000
+P 15         8192        32768      0.000      0.257     25.610      7.129            0      0.000      0.000      0.000
+P 16         4096        65536      0.000      0.267     31.575      0.875            0      0.000      0.000      0.000
+P 17         2048       131072      0.000      0.324     30.794      1.196            0      0.000      0.000      0.000
+P 18         1024       262144      0.000      0.356     34.042      2.371            0      0.000      0.000      0.000
+P 19          512       524288      0.000      0.327     35.581      7.708            0      0.000      0.000      0.000
+n 20          256      1048576      0.000      0.446     28.309     20.708      1048576     23.766      0.000      0.000
+n 21          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 22           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 23           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 24           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 27            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 28            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+N=17179869184 bits=64 mod4=1 time=75.849 maxrss_mb=16124.6
+TIME wall 75.99 user 2179.61 sys 135.48 maxrss_kb 16511628

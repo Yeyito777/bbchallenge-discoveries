@@ -1,0 +1,2 @@
+max over r < 2^22 - 4096, p <= 512 of  L - (log2 x_r + p log2 3) = -1.629  at (r, p, L) = (3, 1, 5)   (theorem: < 0)
+largest initial repetition exponents L(0,p)/p: [(np.float64(2.0), 2, 4), (np.float64(1.25), 12, 15), (np.float64(1.222), 9, 11), (np.float64(1.15), 20, 23), (np.float64(1.125), 16, 18), (np.float64(1.125), 8, 9)]

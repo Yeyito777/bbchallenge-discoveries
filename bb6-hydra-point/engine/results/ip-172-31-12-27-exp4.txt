@@ -1,0 +1,16 @@
+== E=32 -t 128
+main thread: user 11.827 sys 1.078 s, voluntary cs 129, involuntary cs 58
+N=4294967296 bits=2512394814 mod4=1 time=12.909 maxrss_mb=6594.7
+== E=32 -t 1 -w 1
+main thread: user 10.746 sys 1.382 s, voluntary cs 26, involuntary cs 30
+N=4294967296 bits=2512394814 mod4=1 time=12.594 maxrss_mb=7174.3
+== E=32 -t 128 -s 1
+main thread: user 12.016 sys 2.073 s, voluntary cs 128, involuntary cs 62
+N=4294967296 bits=2512394814 mod4=1 time=14.093 maxrss_mb=6606.4
+== E=32 -t 64
+main thread: user 11.783 sys 0.961 s, voluntary cs 65, involuntary cs 30
+N=4294967296 bits=2512394814 mod4=1 time=12.745 maxrss_mb=6796.2
+== E=32 -t 128 -p 100000000
+main thread: user 114.360 sys 6.060 s, voluntary cs 130, involuntary cs 593
+N=4294967296 bits=2512394814 mod4=1 time=120.443 maxrss_mb=6541.9
+DONE

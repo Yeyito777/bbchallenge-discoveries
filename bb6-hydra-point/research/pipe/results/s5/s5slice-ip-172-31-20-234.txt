@@ -1,0 +1,16 @@
+Model name:                              Neoverse-V2
+  slices 512 x 812 (16 columns each): 0.581 ns per MAC, whole product 241.6 us on one thread, 0 mismatches
+  slices 812 x 812 (16 columns each): 0.579 ns per MAC, whole product 381.5 us on one thread, 0 mismatches
+  slices 300 x 812 (16 columns each): 0.586 ns per MAC, whole product 142.7 us on one thread, 0 mismatches
+pipebench S=4 (need 4) c=16 mode=1 local0=1 kern=1 pf=0 K=32 n=32: 2.114 us/node, 1.032 ns/step, 1.057 us/block; leaf 0.532 us/block, stage product 17x26 0.316 us, short product 0.088 us
+  kernels (us, GMP / unrolled): stage product 0.296 / 0.316, overflow product 0.205 / 0.215, short product 0.087 / 0.088; 0 mismatches
+  slices 512 x 812 (16 columns each): 0.581 ns per MAC, whole product 241.5 us on one thread, 0 mismatches
+  slices 812 x 812 (16 columns each): 0.578 ns per MAC, whole product 381.4 us on one thread, 0 mismatches
+  slices 300 x 812 (16 columns each): 0.586 ns per MAC, whole product 142.8 us on one thread, 0 mismatches
+pipebench S=4 (need 4) c=16 mode=1 local0=1 kern=1 pf=0 K=32 n=32: 2.099 us/node, 1.025 ns/step, 1.049 us/block; leaf 0.533 us/block, stage product 17x26 0.316 us, short product 0.088 us
+  kernels (us, GMP / unrolled): stage product 0.296 / 0.316, overflow product 0.206 / 0.215, short product 0.087 / 0.088; 0 mismatches
+  slices 512 x 812 (16 columns each): 0.581 ns per MAC, whole product 241.7 us on one thread, 0 mismatches
+  slices 812 x 812 (16 columns each): 0.579 ns per MAC, whole product 381.7 us on one thread, 0 mismatches
+  slices 300 x 812 (16 columns each): 0.586 ns per MAC, whole product 142.9 us on one thread, 0 mismatches
+pipebench S=4 (need 4) c=16 mode=1 local0=1 kern=1 pf=0 K=32 n=32: 2.145 us/node, 1.047 ns/step, 1.072 us/block; leaf 0.533 us/block, stage product 17x26 0.316 us, short product 0.088 us
+  kernels (us, GMP / unrolled): stage product 0.297 / 0.316, overflow product 0.206 / 0.215, short product 0.087 / 0.088; 0 mismatches

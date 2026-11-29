@@ -1,0 +1,5 @@
+02:49:06 bootstrap done
+02:49:42 s11 test.sh: 2 of 2 at 0 failures
+02:54:52 s11 m3addtest: m3addtest: 2000 trials, 6986 checks (final values and readers following the progress), 0 bad
+02:54:52 s11 2^34: time=55.341 time=62.955 time=71.689 time=57.326 time=61.324 
+02:54:52 SESSION DONE

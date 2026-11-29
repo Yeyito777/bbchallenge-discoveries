@@ -1,0 +1,17 @@
+base (ll2_A as today)                            0 mismatches; independent 0.476 us/block, dependent 0.484 us/block
+(c) passes unrolled, constant shifts             0 mismatches; independent 0.438 us/block, dependent 0.441 us/block
+(b)+(c)                                          0 mismatches; independent 0.427 us/block, dependent 0.430 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.476 us/block, dependent 0.481 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.432 us/block, dependent 0.436 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.256 us/block, dependent 0.279 us/block
+per pass + index recurrence (b)+(c)+rec          0 mismatches; independent 0.385 us/block, dependent 0.389 us/block
+base (ll2_A as today)                            0 mismatches; independent 0.479 us/block, dependent 0.487 us/block
+(c) passes unrolled, constant shifts             0 mismatches; independent 0.440 us/block, dependent 0.443 us/block
+(b)+(c)                                          0 mismatches; independent 0.428 us/block, dependent 0.432 us/block
+(a scalar)+(b)+(c)                               0 mismatches; independent 0.480 us/block, dependent 0.485 us/block
+(a aligned)+(b)+(c)                              0 mismatches; independent 0.434 us/block, dependent 0.438 us/block
+chain only: leaf rounds + glue, no limb multiply (timing only); independent 0.257 us/block, dependent 0.279 us/block
+per pass + index recurrence (b)+(c)+rec          0 mismatches; independent 0.386 us/block, dependent 0.390 us/block
+v_rec: 3580 instructions, 45 stack accesses
+LL2_TB 13, 27 passes (b)+(c): dependent 0.431 us/block 2795526958,cycles 7615580158,instructions 
+LL2_TB 13, 27 passes per pass + index recurrence (b)+(c)+rec: dependent 0.389 us/block 2795789165,cycles 9326844389,instructions 

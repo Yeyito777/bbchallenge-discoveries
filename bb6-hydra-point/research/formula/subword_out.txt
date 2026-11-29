@@ -1,0 +1,53 @@
+== hydra
+k=28 distinct=263514319
+k=29 distinct=464197911
+k=30 distinct=678696057
+k=31 distinct=844931006
+k=32 distinct=950009199
+windows of 40 bits among first 2^28 positions: repeats=32541 (random ~3.28e+04)
+windows of 48 bits among first 2^28 positions: repeats=114 (random ~128)
+windows of 56 bits among first 2^28 positions: repeats=0 (random ~0.5)
+== control 1
+k=28 distinct=263517112
+k=29 distinct=464212414
+k=30 distinct=678735882
+k=31 distinct=844977220
+k=32 distinct=950048941
+windows of 40 bits among first 2^28 positions: repeats=32641 (random ~3.28e+04)
+windows of 48 bits among first 2^28 positions: repeats=99 (random ~128)
+windows of 56 bits among first 2^28 positions: repeats=0 (random ~0.5)
+== control 2
+k=28 distinct=263519292
+k=29 distinct=464215989
+k=30 distinct=678730944
+k=31 distinct=844956328
+k=32 distinct=950030198
+windows of 40 bits among first 2^28 positions: repeats=32972 (random ~3.28e+04)
+windows of 48 bits among first 2^28 positions: repeats=130 (random ~128)
+windows of 56 bits among first 2^28 positions: repeats=0 (random ~0.5)
+== control A
+k=28 distinct=263516677
+k=29 distinct=464202181
+k=30 distinct=678723248
+k=31 distinct=844954382
+k=32 distinct=950032201
+windows of 40 bits among first 2^28 positions: repeats=32846 (random ~3.28e+04)
+windows of 48 bits among first 2^28 positions: repeats=108 (random ~128)
+windows of 56 bits among first 2^28 positions: repeats=0 (random ~0.5)
+== control 3
+k=28 distinct=263516974
+k=29 distinct=464202846
+k=30 distinct=678726941
+k=31 distinct=844970939
+k=32 distinct=950054906
+windows of 40 bits among first 2^28 positions: repeats=32795 (random ~3.28e+04)
+windows of 48 bits among first 2^28 positions: repeats=131 (random ~128)
+windows of 56 bits among first 2^28 positions: repeats=4 (random ~0.5)
+== 16 random controls (2^30 bits from /dev/urandom each), distinct k-words
+k=28: 263514766 263515237 263515603 263516677 263516757 263516974 263517006 263517016 263517112 263518149 263519292 263519574 263520775 263520910 263523148 263525493 
+k=29: 464200606 464202181 464202846 464202961 464203672 464204544 464204918 464207755 464209603 464209954 464212414 464215694 464215989 464221045 464229762 464245181 
+k=30: 678713521 678715313 678721012 678722250 678723248 678723839 678724550 678724801 678726879 678726941 678730944 678733026 678735882 678740485 678752842 678767953 
+== hydra, bits [2^30, 2^31) (fresh data)
+k=28 distinct=263522814
+k=29 distinct=464227413
+k=30 distinct=678752228

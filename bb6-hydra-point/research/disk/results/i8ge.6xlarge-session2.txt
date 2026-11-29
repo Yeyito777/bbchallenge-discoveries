@@ -1,0 +1,60 @@
+  135 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+  135 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+  158 |         if (o->fd[i] < 0) { perror(p); exit(1); }
+  189 |             if (r < 0) { fprintf(stderr, "DRIVE I/O ERROR on %s, drive %d: %s; resume from the last checkpoint (a failed drive means a new box and the off-box copy)\n", wr ? "write" : "read", f, strerror(errno)); exit(errno == ENOSPC ? 4 : 5); }
+  288 |     for (int i = 0; i < IO_NTH; i++) { pthread_t t; if (pthread_create(&t, &at, io_worker, 0)) { perror("ooc io thread"); exit(1); } pthread_detach(t); }
+  135 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+  135 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+  158 |         if (o->fd[i] < 0) { perror(p); exit(1); }
+  189 |             if (r < 0) { fprintf(stderr, "DRIVE I/O ERROR on %s, drive %d: %s; resume from the last checkpoint (a failed drive means a new box and the off-box copy)\n", wr ? "write" : "read", f, strerror(errno)); exit(errno == ENOSPC ? 4 : 5); }
+  288 |     for (int i = 0; i < IO_NTH; i++) { pthread_t t; if (pthread_create(&t, &at, io_worker, 0)) { perror("ooc io thread"); exit(1); } pthread_detach(t); }
+d0
+d1
+THP: [always] madvise never
+24
+/home/ubuntu/engine-base/bin/oocbench
+/home/ubuntu/engine/bin/oocbench
+00:47:50 (1) pass 3 without read-modify-writes, at 2147483648 x 2147483648 (also product-only CPU and the own-rows fix)
+async packed t=24 old pass 3   t=   81.1s wall   149.2s 2.361 s/GB  io  471.5 GB = 13.72 B/B    5.8 GB/s  cpu    644 core-s (18.8 core-s/GB)  RSS  14.5 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.752 p2 26.922 p3 21.873 fix 5.568) stores ram 0.00 disk 80.53 GB residues ok 
+async packed t=24 new pass 3   t=   78.2s wall   146.6s 2.277 s/GB  io  471.4 GB = 13.72 B/B    6.0 GB/s  cpu    671 core-s (19.5 core-s/GB)  RSS  14.6 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.740 p2 26.897 p3 24.584 fix 0.002) stores ram 0.00 disk 80.53 GB residues ok 
+async packed t=8 old pass 3    t=   98.4s wall   166.5s 2.863 s/GB  io  471.5 GB = 13.72 B/B    4.8 GB/s  cpu    578 core-s (16.8 core-s/GB)  RSS   5.9 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.738 p2 38.790 p3 27.267 fix 5.586) stores ram 0.00 disk 80.53 GB residues ok 
+async packed t=8 new pass 3    t=   92.2s wall   160.4s 2.683 s/GB  io  471.4 GB = 13.72 B/B    5.1 GB/s  cpu    585 core-s (17.0 core-s/GB)  RSS   6.0 GB  disk peak  236.5 GB (operands+product  68.7)  (p1 26.736 p2 38.204 p3 27.257 fix 0.002) stores ram 0.00 disk 80.53 GB residues ok 
+00:58:13 (2) one product against 3 at once, 2^30 x 2^30, 8 threads each
+base x1 t=8                    t=   83.0s wall   160.4s 4.831 s/GB  io  326.5 GB = 19.00 B/B    3.9 GB/s  cpu    429 core-s (25.0 core-s/GB)  RSS   6.0 GB  disk peak  154.6 GB (operands+product  34.4)  (p1 19.619 p2 35.427 p3 23.790 fix 4.167)  residues ok 
+async x1 t=8                   t=   47.1s wall    83.0s 2.744 s/GB  io  235.7 GB = 13.72 B/B    5.0 GB/s  cpu    277 core-s (16.1 core-s/GB)  RSS   6.0 GB  disk peak  121.6 GB (operands+product  34.4)  (p1 13.368 p2 20.001 p3 13.766 fix 0.000) stores ram 0.00 disk 40.27 GB residues ok 
+/home/ubuntu/engine-base/bin/oocbench x3 t=8 each: wall 294.691044193 s; time=156.694 io=326.46 GB time=156.819 io=326.46 GB time=155.879 io=326.46 GB 
+bin/oocbench x3 t=8 each: wall 219.292156019 s; product cpu 308.8 time=108.195 io=235.71 GB product cpu 310.2 time=109.851 io=235.71 GB product cpu 307.7 time=107.420 io=235.71 GB 
+01:10:19 (3) perf, RAM only, 2^29 x 2^29, 8 threads
+product cpu 135.3
+time=17.101 (p1 4.159 p2 7.046 p3 5.813 fix 0.004)
+    11.44%  oocbench  libflint.so.22.0.0     [.] sd_fft_basecase_4_0
+     9.29%  oocbench  oocbench               [.] pass1._omp_fn.0
+     9.23%  oocbench  libflint.so.22.0.0     [.] sd_fft_no_trunc_block
+     6.74%  oocbench  oocbench               [.] _mpn_from_ffts_7
+     6.71%  oocbench  oocbench               [.] pack50.isra.0
+     5.08%  oocbench  libflint.so.22.0.0     [.] sd_fft_basecase_6_0
+     5.05%  oocbench  libflint.so.22.0.0     [.] sd_ifft_basecase_4_0
+     5.00%  oocbench  oocbench               [.] pass3._omp_fn.0
+     4.57%  oocbench  libflint.so.22.0.0     [.] sd_ifft_no_trunc_block
+     4.50%  oocbench  oocbench               [.] unpack50
+     4.42%  oocbench  oocbench               [.] mpn_to_ffts_7_160
+     4.28%  oocbench  libflint.so.22.0.0     [.] sd_fft_basecase_8_0
+     3.71%  oocbench  libflint.so.22.0.0     [.] sd_fft_no_trunc_internal.constprop.0
+     2.89%  oocbench  libc.so.6              [.] 0x00000000000a1c40
+     2.58%  oocbench  libflint.so.22.0.0     [.] sd_ifft_basecase_6_0
+     2.04%  oocbench  libflint.so.22.0.0     [.] sd_ifft_basecase_8_0
+     1.50%  oocbench  libflint.so.22.0.0     [.] sd_ifft_no_trunc_internal.constprop.0
+     1.32%  oocbench  [unknown]              [k] 0xffffb4417f521c2c
+     1.22%  oocbench  libflint.so.22.0.0     [.] _convert_block
+     1.07%  oocbench  libflint.so.22.0.0     [.] sd_fft_trunc_block
+     0.96%  oocbench  oocbench               [.] pass2_b_only._omp_fn.0
+     0.89%  oocbench  libflint.so.22.0.0     [.] radix_4_moth_inv_trunc_block_3_4_0
+     0.87%  oocbench  oocbench               [.] pass2._omp_fn.0
+     0.83%  oocbench  libc.so.6              [.] 0x00000000000a1c34
+01:10:46 (4) the rest
+base t=24 big-box shape        t=  146.8s wall    83.0s 4.273 s/GB  io  661.6 GB = 19.26 B/B    4.5 GB/s  cpu    754 core-s (21.9 core-s/GB)  RSS   6.0 GB  disk peak  266.3 GB (operands+product  68.7)  (p1 65.593 p2 36.419 p3 42.716 fix 2.064)  residues ok 
+async packed t=24 big-box shape t=  106.8s wall   116.9s 3.108 s/GB  io  566.3 GB = 16.48 B/B    5.3 GB/s  cpu    819 core-s (23.8 core-s/GB)  RSS 103.0 GB  disk peak  223.1 GB (operands+product  68.7)  (p1 51.621 p2 28.324 p3 26.827 fix 0.000) stores ram 0.00 disk 154.35 GB residues ok 
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+(standard_in) 1: syntax error
+async packed t=8 pool 256      t=    0.0s wall   116.9s 0.000 s/GB  io    0.0 GB =  0.00 B/B    0.0 GB/s  cpu      6 core-s ( 0.2 core-s/GB)  RSS 103.0 GB  disk peak  156.0 GB (operands+product  68.7)    

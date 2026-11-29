@@ -1,0 +1,126 @@
+03:54:47 integration 2^38 on 192 cores, 16 drives, THP [always] madvise never, code bdb0554 integration: inttests SHORT=1 (the all-on suites), int38 measu
+03:54:47 == disk: bin/hydra 38 -t 192 -b 1 -Z 3 -PK 512 -PC 16 -TF 1 8 -PI 1000 -M 268435456 -D /mnt/d0/int,/mnt/d1/int,/mnt/d2/int,/mnt/d3/int,/mnt/d4/int,/mnt/d5/int,/mnt/d6/int,/mnt/d7/int,/mnt/d8/int,/mnt/d9/int,/mnt/d10/int,/mnt/d11/int,/mnt/d12/int,/mnt/d13/int,/mnt/d14/int,/mnt/d15/int -C -G /tmp/int38.ckpt
+disk product shapes (9), per-thread buffers up to 4.3 GB, 76 threads per product, 117.7 TB free on 16 drives, -U 0.0 TB
+kind    d              K       an limbs       bn limbs       bl limbs  out TB | np bits l1 l2 Lt 2adic Pbits  head idxbt store TB thr GB  OH GB thr RAM GB
+node    3      536870912       91227792      850920264              0    0.01 | 6 136 11 18 29 41  298.0   0.7  36.1    0.036   1.63   0.00  76    165 ok
+bhat    3      536870912      850920271      850920264              0    0.01 | 8 184 11 19 30 41  397.5   1.4  37.5    0.067   0.55   0.01  76     42 ok
+node    3      536870912      405277144      850920264              0    0.01 | 7 160 11 18 29 41  347.9   0.6  36.3    0.047   1.90   0.00  76    165 ok
+node    2     1073741824      182455583     1701840527              0    0.02 | 7 160 11 19 30 41  347.9   1.7  37.3    0.071   1.90   0.00  76    328 ok
+bhat    2     1073741824     1701840534     1701840527              0    0.03 | 8 184 12 19 31 41  397.5   0.4  38.5    0.121   0.55   0.03  76     42 ok
+node    3      536870912      536870912      850920264              0    0.01 | 8 184 11 18 29 41  397.5   2.0  36.5    0.054   0.55   0.01  76     42 ok
+node    3      536870912      850920264      850920264              0    0.01 | 8 184 11 19 30 41  397.5   1.4  37.5    0.067   0.55   0.01  76     42 ok
+square -1     1073741824      850920264      850920264              0    0.01 | 8 184 11 19 30 41  397.5   1.4  37.5    0.067   0.55   0.01  76     42 ok
+square -1      536870912      425460132      425460132              0    0.01 | 7 160 11 18 29 41  347.9   0.5  36.3    0.035   1.90   0.00  76    144 ok
+largest transform store 0.12 TB; 0 shapes outside the limits
+product buffers: 637.8 GB if a product runs at every disk depth and a power build at once, 76 threads each; RAM budget 637.9 GB (-XB)
+pipeline: K <= 512, c 16, mode 0, 51 stages, splits in units of 16, B(r, K) nodes
+chain pool and disk products on 91 cpus free of spinning threads
+cpus 192, cores 192, ccx 96, spinning threads 71, teams 5 of size 6, cores used 98
+team sizes by K: 512:8 1024:6 2048:6 4096:6 8192:6
+certificate: 3 checker threads on their own cpus
+disk power K=536870912: 850920264 limbs
+disk power K=1073741824: 1701840527 limbs
+certificate segment r0: OK (137438953472 steps, 0.01 TB out, residues 0.3 s)
+certificate segment r10: OK (68719476736 steps, 0.02 TB out, residues 0.7 s)
+certificate segment r110: OK (34359738368 steps, 0.01 TB out, residues 0.6 s)
+certificate segment r1110: OK (17179869184 steps, 0.01 TB out, residues 0.2 s)
+certificate segment r1111: OK (17179869184 steps, 0.00 TB out, residues 0.1 s)
+certificate: OK (274877906944 steps: the first 0 by the checker, 274877906944 certified, 5 segments, 268435456 leaves, 3 checker threads, chain waited 0 times, residues 1.9 s, final 0.0 s)
+main thread: user 303.436 sys 73.168 s, voluntary cs 388283, involuntary cs 8165
+processor: user 44512.6 s, sys 1730.3 s, 105.6 cores on average over 437.798 s; peak RSS 227.2 GB; page faults 7282017 minor, 0 major
+main thread: setup before the recursion 1.077 s, waiting for powers 7.417 s (7 times), final join of the power thread 0.000 s, own page faults 26976
+pipeline: 51 stages; stage threads 1..50 working 5075.2 s, spinning in nodes 4584.1 s, spinning between nodes 8837.0 s, napping 3330.1 s; stage 0 (main) in nodes 229.4 s, of it leaf 168.9 s, waiting 22.9 s
+checked RAM products: 1048527 (prime 1948160412704702783)
+disk adds: 188.0 GB in 4.1 s (46.0 GB/s); background pauses 320; phases: create 0.0 s, loop 3.6 s, carries 0.5 s, norm 0.0 s, 8575 chunks, team 32 of max 192; thread-s read a 25, read b 33, compute 35, write 22
+disk products: fewest threads 76 of 76, smallest per-thread buffers 0.54 GB; RAM budget 637.9 GB, peak held 370.1 GB, 0 waits; transform stores in RAM 0 GB summed
+disk depths 4 (RAMK 268435456 limbs): 8 products 84.3 s (1276.8 GB moved), adds 4.1 s; cached 3^K transforms 2 built, 4 reused (94.0 GB); prime 1948160412704702783
+precomp 11776.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0   4294967296            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1   2147483648            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n  2   1073741824            4      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n  3    536870912            8      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n  4    268435456           16      0.000      0.817    202.176      0.000            0      0.000      0.000      0.000
+n  5    134217728           32      0.000      0.897    235.983      0.000            0      0.000      0.000      0.000
+P  6     67108864           64      0.000      0.911    191.816      0.000            0      0.000      0.000      0.000
+P  7     33554432          128      0.000      1.114    183.625      0.000            0      0.000      0.000      0.000
+P  8     16777216          256      0.000      1.140    194.879      0.000            0      0.000      0.000      0.000
+P  9      8388608          512      0.000      1.151    187.764      0.000            0      0.000      0.000      0.000
+P 10      4194304         1024      0.000      1.144    185.261      0.000            0      0.000      0.000      0.000
+P 11      2097152         2048      0.000      1.344    184.616      0.122            0      0.000      0.000      0.000
+P 12      1048576         4096      0.000      1.710    180.998      0.000            0      0.000      0.000      0.000
+P 13       524288         8192      0.000      2.205    177.583      0.000            0      0.000      0.000      0.000
+P 14       262144        16384      0.000      2.931    172.843      0.008            0      0.000      0.000      0.000
+P 15       131072        32768      0.000      4.437    169.077      0.053            0      0.000      0.000      0.000
+P 16        65536        65536      0.000      9.547    172.943      0.454            0      0.000      0.000      0.000
+P 17        32768       131072      0.000      5.499    177.864      3.035            0      0.000      0.000      0.000
+P 18        16384       262144      0.000      5.089    197.914     12.342            0      0.000      0.000      0.000
+P 19         8192       524288      0.000      4.163    153.914     13.632            0      0.000      0.000      0.000
+P 20         4096      1048576      0.000      4.346    156.203     17.386            0      0.000      0.000      0.000
+P 21         2048      2097152      0.000      5.224    175.017     23.232            0      0.000      0.000      0.000
+P 22         1024      4194304      0.000      6.060    197.547     23.491            0      0.000      0.000      0.000
+P 23          512      8388608      0.000      7.319    205.846     26.579      8388608    229.687      0.000      0.000
+n 24          256            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 27           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 28           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 29            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 30            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 31            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 32            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+N=274877906944 bits=62 mod4=3 time=437.798 maxrss_mb=232663.2
+TIME wall 438.26 s user 44512.85 s sys 1730.92 s maxrss 238247160 KB
+04:02:05 SUMMARY disk rc=0 wall 438.26 s user 44512.85 s sys 1730.92 s maxrss 238247160 KB | 1.594 ns/step | processor 105.51 cores on average | peak disk 211.191 GB | 1276.8 GB moved | certificate: OK | N=274877906944 bits=62 mod4=3 time=437.798 maxrss_mb=232663.2
+04:02:05 == ram: bin/hydra 38 -t 192 -b 1 -Z 3 -PK 512 -PC 16 -TF 1 8 -PI 1000
+pipeline: K <= 512, c 16, mode 0, 51 stages, splits in units of 16, B(r, K) nodes
+chain pool and disk products on 87 cpus free of spinning threads
+cpus 192, cores 192, ccx 96, spinning threads 75, teams 5 of size 6, cores used 102
+team sizes by K: 512:8 1024:6 2048:6 4096:6 8192:6
+certificate: 3 checker threads on their own cpus
+certificate: OK (274877906944 steps: the first 0 by the checker, 274877906944 certified in 268435456 leaves, 3 checker threads, chain waited 0 times, drain 0.006 s)
+main thread: user 292.684 sys 42.674 s, voluntary cs 215945, involuntary cs 2441
+processor: user 41356.4 s, sys 1300.5 s, 119.5 cores on average over 356.953 s; peak RSS 490.5 GB; page faults 5964727 minor, 0 major
+main thread: setup before the recursion 0.066 s, waiting for powers 7.799 s (7 times), final join of the power thread 0.000 s, own page faults 30597
+pipeline: 51 stages; stage threads 1..50 working 5009.7 s, spinning in nodes 4227.2 s, spinning between nodes 6271.0 s, napping 2326.4 s; stage 0 (main) in nodes 210.6 s, of it leaf 153.9 s, waiting 20.0 s
+checked RAM products: 1048535 (prime 1359155489622813079)
+precomp 11776.0 MB
+depth  Kmax       nodes        inline_mul_s  add_s   worker_mul_s  main_wait_s  pipe_nodes  pipe_s  m3_wait_s  worker_add_s
+   0   4294967296            1      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+   1   2147483648            2      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n  2   1073741824            4      0.000      0.412    102.824      0.000            0      0.000      0.000      0.000
+n  3    536870912            8      0.000      0.714    191.930      0.000            0      0.000      0.000      0.000
+n  4    268435456           16      0.000      0.862    231.694      0.000            0      0.000      0.000      0.000
+n  5    134217728           32      0.000      0.955    247.139      0.000            0      0.000      0.000      0.000
+P  6     67108864           64      0.000      1.008    204.375      0.000            0      0.000      0.000      0.000
+P  7     33554432          128      0.000      0.994    195.570      0.000            0      0.000      0.000      0.000
+P  8     16777216          256      0.000      1.329    208.211      0.000            0      0.000      0.000      0.000
+P  9      8388608          512      0.000      1.397    200.835      0.000            0      0.000      0.000      0.000
+P 10      4194304         1024      0.000      1.275    197.686      0.000            0      0.000      0.000      0.000
+P 11      2097152         2048      0.000      1.317    196.408      1.551            0      0.000      0.000      0.000
+P 12      1048576         4096      0.000      1.644    185.600      0.004            0      0.000      0.000      0.000
+P 13       524288         8192      0.000      2.166    181.451      0.013            0      0.000      0.000      0.000
+P 14       262144        16384      0.000      2.891    174.495      0.038            0      0.000      0.000      0.000
+P 15       131072        32768      0.000      4.552    169.528      0.043            0      0.000      0.000      0.000
+P 16        65536        65536      0.000      9.916    169.541      0.340            0      0.000      0.000      0.000
+P 17        32768       131072      0.000      5.687    172.942      1.605            0      0.000      0.000      0.000
+P 18        16384       262144      0.000      5.075    191.215      6.655            0      0.000      0.000      0.000
+P 19         8192       524288      0.000      4.203    134.897      3.424            0      0.000      0.000      0.000
+P 20         4096      1048576      0.000      4.393    138.773      4.155            0      0.000      0.000      0.000
+P 21         2048      2097152      0.000      5.327    155.584      5.620            0      0.000      0.000      0.000
+P 22         1024      4194304      0.000      6.320    177.145      5.880            0      0.000      0.000      0.000
+P 23          512      8388608      0.000      7.537    205.401     23.505      8388608    210.818      0.000      0.000
+n 24          256            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 25          128            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 26           64            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 27           32            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 28           16            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 29            8            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 30            4            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 31            2            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+n 32            1            0      0.000      0.000      0.000      0.000            0      0.000      0.000      0.000
+N=274877906944 bits=62 mod4=3 time=356.953 maxrss_mb=502318.0
+TIME wall 357.36 s user 41356.51 s sys 1301.27 s maxrss 514373604 KB
+04:08:02 SUMMARY ram rc=0 wall 357.36 s user 41356.51 s sys 1301.27 s maxrss 514373604 KB | 1.300 ns/step | processor 119.36 cores on average | peak disk 0 GB | no disk | certificate: OK | N=274877906944 bits=62 mod4=3 time=356.953 maxrss_mb=502318.0
+04:08:02 disk and RAM results identical (9c161aa22eb3dcbf)
+04:08:02 done

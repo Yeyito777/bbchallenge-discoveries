@@ -1,0 +1,230 @@
+In file included from fftp/kernels.c:4:
+fftp/../ooc/ooc.c: In function ‘bigbuf’:
+fftp/../ooc/ooc.c:35:15: warning: implicit declaration of function ‘aligned_alloc’ [-Wimplicit-function-declaration]
+   35 |     void *p = aligned_alloc((size_t)2 << 20, sz);
+      |               ^~~~~~~~~~~~~
+fftp/../ooc/ooc.c:31:1: note: include ‘<stdlib.h>’ or provide a declaration of ‘aligned_alloc’
+   30 | #include <sys/mman.h>
+  +++ |+#include <stdlib.h>
+   31 | /* big per-thread work buffers: 2 MB pages (column blocks are walked with a page-sized stride) */
+fftp/../ooc/ooc.c:35:15: warning: incompatible implicit declaration of built-in function ‘aligned_alloc’ [-Wbuiltin-declaration-mismatch]
+   35 |     void *p = aligned_alloc((size_t)2 << 20, sz);
+      |               ^~~~~~~~~~~~~
+fftp/../ooc/ooc.c:35:15: note: include ‘<stdlib.h>’ or provide a declaration of ‘aligned_alloc’
+fftp/../ooc/ooc.c:36:75: warning: implicit declaration of function ‘exit’ [-Wimplicit-function-declaration]
+   36 |     if (!p) { fprintf(stderr, "ooc: out of memory (%zu bytes)\n", bytes); exit(1); }
+      |                                                                           ^~~~
+fftp/../ooc/ooc.c:36:75: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c:36:75: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+fftp/../ooc/ooc.c:36:75: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c: In function ‘prealloc’:
+fftp/../ooc/ooc.c:57:37: warning: implicit declaration of function ‘getenv’ [-Wimplicit-function-declaration]
+   57 |     if (o->kind != 1 || !o->size || getenv("OOC_NOPREALLOC")) return;
+      |                                     ^~~~~~
+fftp/../ooc/ooc.c:57:37: note: ‘getenv’ is defined in header ‘<stdlib.h>’; did you forget to ‘#include <stdlib.h>’?
+fftp/../ooc/ooc.c:62:182: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+   62 |         if (e == ENOSPC) { fprintf(stderr, "DISK FULL: cannot reserve %zu bytes on drive %d; the last checkpoint is intact, free space (lower -U/-H) and resume with -r\n", per, i); exit(4); }
+      |                                                                                                                                                                                      ^~~~
+fftp/../ooc/ooc.c:62:182: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_ram’:
+fftp/../ooc/ooc.c:69:20: warning: implicit declaration of function ‘calloc’ [-Wimplicit-function-declaration]
+   69 |     ooc_obj_t *o = calloc(1, sizeof *o);
+      |                    ^~~~~~
+fftp/../ooc/ooc.c:69:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:69:20: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+fftp/../ooc/ooc.c:69:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_wrap’:
+fftp/../ooc/ooc.c:80:20: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+   80 |     ooc_obj_t *o = calloc(1, sizeof *o);
+      |                    ^~~~~~
+fftp/../ooc/ooc.c:80:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_view’:
+fftp/../ooc/ooc.c:96:20: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+   96 |     ooc_obj_t *o = calloc(1, sizeof *o);
+      |                    ^~~~~~
+fftp/../ooc/ooc.c:96:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_named’:
+fftp/../ooc/ooc.c:105:20: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+  105 |     ooc_obj_t *o = calloc(1, sizeof *o);
+      |                    ^~~~~~
+fftp/../ooc/ooc.c:105:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:112:91: warning: implicit declaration of function ‘free’ [-Wimplicit-function-declaration]
+  112 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+      |                                                                                           ^~~~
+fftp/../ooc/ooc.c:112:91: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c:112:91: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+fftp/../ooc/ooc.c:112:91: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c:112:139: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  112 |         if (o->fd[i] < 0) { if (mode == 2) { for (int k = 0; k < i; k++) close(o->fd[k]); free(o->fd); free(o); return NULL; } perror(p); exit(1); }
+      |                                                                                                                                           ^~~~
+fftp/../ooc/ooc.c:112:139: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_files’:
+fftp/../ooc/ooc.c:126:20: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+  126 |     ooc_obj_t *o = calloc(1, sizeof *o);
+      |                    ^~~~~~
+fftp/../ooc/ooc.c:126:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:135:40: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  135 |         if (o->fd[i] < 0) { perror(p); exit(1); }
+      |                                        ^~~~
+fftp/../ooc/ooc.c:135:40: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_free’:
+fftp/../ooc/ooc.c:145:20: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  145 |     if (o->view) { free(o); return; }
+      |                    ^~~~
+fftp/../ooc/ooc.c:145:20: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c:147:61: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  147 |     else { for (int i = 0; i < o->nf; i++) close(o->fd[i]); free(o->fd); }
+      |                                                             ^~~~
+fftp/../ooc/ooc.c:147:61: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c:148:5: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  148 |     free(o);
+      |     ^~~~
+fftp/../ooc/ooc.c:148:5: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘fio’:
+fftp/../ooc/ooc.c:166:214: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  166 |             if (r < 0) { fprintf(stderr, "DRIVE I/O ERROR on %s, drive %d: %s; resume from the last checkpoint (a failed drive means a new box and the off-box copy)\n", wr ? "write" : "read", f, strerror(errno)); exit(errno == ENOSPC ? 4 : 5); }
+      |                                                                                                                                                                                                                      ^~~~
+fftp/../ooc/ooc.c:166:214: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c: In function ‘ooc_obj_rw’:
+fftp/../ooc/ooc.c:196:27: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  196 |     if (tbbn < a1 - a0) { free(tbb); tbbn = n_round_up(a1 - a0, (size_t)1 << 20); tbb = aligned_alloc(4096, tbbn); }
+      |                           ^~~~
+fftp/../ooc/ooc.c:196:27: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c:196:89: warning: incompatible implicit declaration of built-in function ‘aligned_alloc’ [-Wbuiltin-declaration-mismatch]
+  196 |     if (tbbn < a1 - a0) { free(tbb); tbbn = n_round_up(a1 - a0, (size_t)1 << 20); tbb = aligned_alloc(4096, tbbn); }
+      |                                                                                         ^~~~~~~~~~~~~
+fftp/../ooc/ooc.c:196:89: note: include ‘<stdlib.h>’ or provide a declaration of ‘aligned_alloc’
+fftp/../ooc/ooc.c: In function ‘pass1’:
+fftp/../ooc/ooc.c:403:9: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  403 |         free(blk); flint_aligned_free(d); flint_aligned_free(ab); flint_aligned_free(tile); flint_aligned_free(c0);
+      |         ^~~~
+fftp/../ooc/ooc.c:403:9: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘pass2’:
+fftp/../ooc/ooc.c:455:9: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  455 |         free(ra); free(rb); flint_aligned_free(tile);
+      |         ^~~~
+fftp/../ooc/ooc.c:455:9: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘pass2_b_only’:
+fftp/../ooc/ooc.c:495:9: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  495 |         free(rb); flint_aligned_free(tile);
+      |         ^~~~
+fftp/../ooc/ooc.c:495:9: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘pass3’:
+fftp/../ooc/ooc.c:556:9: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  556 |         free(blk); flint_aligned_free(d); flint_aligned_free(tile); flint_aligned_free(zr);
+      |         ^~~~
+fftp/../ooc/ooc.c:556:9: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘fixup’:
+fftp/../ooc/ooc.c:568:25: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+  568 |     unsigned char *cy = calloc(nruns + 1, 1);
+      |                         ^~~~~~
+fftp/../ooc/ooc.c:568:25: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:578:105: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  578 |             if (at >= P->zn) { fprintf(stderr, "ooc fixup: product overflowed its %lu limbs\n", P->zn); exit(1); }
+      |                                                                                                         ^~~~
+fftp/../ooc/ooc.c:578:105: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c:582:113: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  582 |             for (ulong j = len; j < n; j++) if (oh[j]) { fprintf(stderr, "ooc fixup: overhang past the end\n"); exit(1); }
+      |                                                                                                                 ^~~~
+fftp/../ooc/ooc.c:582:113: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c:592:85: warning: incompatible implicit declaration of built-in function ‘exit’ [-Wbuiltin-declaration-mismatch]
+  592 |             if (pos >= P->zn) { fprintf(stderr, "ooc fixup: carry past the end\n"); exit(1); }
+      |                                                                                     ^~~~
+fftp/../ooc/ooc.c:592:85: note: include ‘<stdlib.h>’ or provide a declaration of ‘exit’
+fftp/../ooc/ooc.c:597:5: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  597 |     free(cy);
+      |     ^~~~
+fftp/../ooc/ooc.c:597:5: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘ooc_mul’:
+fftp/../ooc/ooc.c:668:17: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+  668 |     ulong *OH = calloc((size_t)P.Rout * nJ3 * n, 8);
+      |                 ^~~~~~
+fftp/../ooc/ooc.c:668:17: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:691:5: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  691 |     free(OH); ooc_obj_free(SA); ooc_obj_free(SB); plan_clear(&P);
+      |     ^~~~
+fftp/../ooc/ooc.c:691:5: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘ooc_bhat_new’:
+fftp/../ooc/ooc.c:704:21: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+  704 |     ooc_bhat_t *H = calloc(1, sizeof *H);
+      |                     ^~~~~~
+fftp/../ooc/ooc.c:704:21: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:705:47: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  705 |     if (!plan_init(&H->P, an_max, bn, cfg)) { free(H); return NULL; }
+      |                                               ^~~~
+fftp/../ooc/ooc.c:705:47: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘ooc_bhat_free’:
+fftp/../ooc/ooc.c:717:93: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  717 | void ooc_bhat_free(ooc_bhat_t *H) { if (!H) return; ooc_obj_free(H->SB); plan_clear(&H->P); free(H); }
+      |                                                                                             ^~~~
+fftp/../ooc/ooc.c:717:93: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+fftp/../ooc/ooc.c: In function ‘ooc_mul_bhat’:
+fftp/../ooc/ooc.c:729:17: warning: incompatible implicit declaration of built-in function ‘calloc’ [-Wbuiltin-declaration-mismatch]
+  729 |     ulong *OH = calloc((size_t)P.Rout * nJ3 * n, 8);
+      |                 ^~~~~~
+fftp/../ooc/ooc.c:729:17: note: include ‘<stdlib.h>’ or provide a declaration of ‘calloc’
+fftp/../ooc/ooc.c:751:5: warning: incompatible implicit declaration of built-in function ‘free’ [-Wbuiltin-declaration-mismatch]
+  751 |     free(OH); ooc_obj_free(SA);
+      |     ^~~~
+fftp/../ooc/ooc.c:751:5: note: include ‘<stdlib.h>’ or provide a declaration of ‘free’
+In file included from hydra.c:446:
+dlevel.c: In function ‘dadd’:
+dlevel.c:167:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  167 |     if (ra) *ra = sa; if (rb) *rb = sb;
+      |     ^~
+dlevel.c:167:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  167 |     if (ra) *ra = sa; if (rb) *rb = sb;
+      |                       ^~
+dlevel.c: In function ‘prod_plan’:
+dlevel.c:223:7: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  223 |       if (L2.thread_bytes > tb) tb = L2.thread_bytes; if (L2.oh_bytes > fx) fx = L2.oh_bytes;
+      |       ^~
+dlevel.c:223:55: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  223 |       if (L2.thread_bytes > tb) tb = L2.thread_bytes; if (L2.oh_bytes > fx) fx = L2.oh_bytes;
+      |                                                       ^~
+dlevel.c: In function ‘dmul’:
+dlevel.c:272:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  272 |     if (ra) *ra = rx; if (rb) *rb = ry;
+      |     ^~
+dlevel.c:272:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  272 |     if (ra) *ra = rx; if (rb) *rb = ry;
+      |                       ^~
+dlevel.c:304:3: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  304 |   if (ra) *ra = st.ra; if (rb) *rb = st.rb;
+      |   ^~
+dlevel.c:304:24: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  304 |   if (ra) *ra = st.ra; if (rb) *rb = st.rb;
+      |                        ^~
+dlevel.c: At top level:
+dlevel.c:18:37: warning: ‘DSTAT_IO’ defined but not used [-Wunused-variable]
+   18 | static double DSTAT_MUL, DSTAT_ADD, DSTAT_IO, DSTAT_ADDB, DSTAT_ADDT; static size_t DSTAT_NMUL, DSTAT_BYTES;
+      |                                     ^~~~~~~~
+dlevel.c: In function ‘man_load’:
+dlevel.c:425:76: warning: ‘%s’ directive output may be truncated writing up to 79 bytes into a region of size 64 [-Wformat-truncation=]
+  425 |       dnum_t *d = calloc(1, sizeof *d); snprintf(d->name, sizeof d->name, "%s", file);
+      |                                                                            ^~   ~~~~
+In file included from /usr/include/stdio.h:980,
+                 from deps/flint/include/flint/flint.h:16,
+                 from hydra.c:20:
+In function ‘snprintf’,
+    inlined from ‘man_load’ at dlevel.c:425:41:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin_snprintf’ output between 1 and 80 bytes into a destination of size 64
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~
+dlevel.c: In function ‘man_load’:
+dlevel.c:429:54: warning: ‘%s’ directive output may be truncated writing up to 79 bytes into a region of size 72 [-Wformat-truncation=]
+  429 |       snprintf(MAN[NMAN].key, sizeof MAN[NMAN].key, "%s", key); MAN[NMAN].d = d; NMAN++;
+      |                                                      ^~   ~~~
+In function ‘snprintf’,
+    inlined from ‘man_load’ at dlevel.c:429:7:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:54:10: note: ‘__builtin_snprintf’ output between 1 and 80 bytes into a destination of size 72
+   54 |   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   55 |                                    __glibc_objsize (__s), __fmt,
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   56 |                                    __va_arg_pack ());
+      |                                    ~~~~~~~~~~~~~~~~~

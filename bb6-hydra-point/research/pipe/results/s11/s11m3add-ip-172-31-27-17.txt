@@ -1,0 +1,1 @@
+m3addtest: 2000 trials, 6986 checks (final values and readers following the progress), 0 bad
