@@ -10,6 +10,7 @@ Results from the [Busy Beaver Challenge](https://bbchallenge.org) community's op
 | [`bb6-holdout-2/`](bb6-holdout-2/README.md) | `1RB---_0RC0RD_1LD1RB_0LE0LC_1RA0LF_1LD1LE` halts in about 8.31×10^41 steps | Closed Rocq proof of `halts tm c0` in the kernel; step count from two independent counters |
 | [`bb6-hydra-point/`](bb6-hydra-point/README.md) | The BB(6) cryptid `1RB1RE_1LC1LD_---1LA_1LB1LE_0RF0RA_1LD1RF` halts: `H^m(10)` is odd for m = 114,817,814,715,809 | Closed Rocq proofs that the bit decides halting and that the run's checked identities give the bit; a 94-hour computation with an end-to-end certificate checked modulo 4 random primes (false accept < 2.7×10⁻¹⁷) |
 | [`bb6-reductions/g16/`](bb6-reductions/g16/README.md) | 16 BB(6) holdouts each halt iff one explicit orbit has a top event with P+2 a power of 2. **Settles none of them** | Rocq, both directions, no axioms |
+| [`bb6-cryptids/`](bb6-cryptids/README.md) | Which conjecture would settle each of the 19 listed BB(6) cryptid entries, and the Hydra Density Conjecture with its weaker forms ([PDF](bb6-cryptids/hydra-density.pdf)). **Settles none of them** | Two short lemmas proved in the text; not reviewed |
 
 ## Large files
 

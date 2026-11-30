@@ -1,0 +1,299 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tabularx,array}
+\usepackage[table]{xcolor}
+\usepackage{pdflscape}
+\definecolor{solved}{RGB}{214,245,214}
+\definecolor{tierbg}{gray}{0.93}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\tm}[1]{\texttt{\small #1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\title{The Hydra Density Conjecture\\[2pt]\large and its weaker forms, mapped to the Busy Beaver cryptids}
+\author{Yeyito (\href{https://github.com/Yeyito777/bbchallenge-discoveries}{bbchallenge-discoveries}), 30 November 2026}
+\date{}
+\sloppy
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Several of the hardest open Busy Beaver machines (``cryptids'') do not halt exactly when one specific orbit of
+$H(n)=\lfloor 3n/2\rfloor$, or of a similar $4/3$ map, keeps a balanced share of residues forever. We state the
+effective digit-frequency conjecture that would settle them, then a ladder of weaker statements. For each rung we
+say what it proves about BB(6) cryptids, or why it is still a useful stepping stone. Section~\ref{sec:all} classifies all 19 listed BB(6) cryptid entries by the statement that would settle them. We prove the two elementary
+facts that every rung builds on: a run-length lemma and a two-place (real and 2-adic) identity for the parity word.
+\end{abstract}
+
+\section{Setting}
+
+Let $H(n)=\lfloor 3n/2\rfloor$ and, for an integer $x_0\ge 2$, let $x_{i+1}=H(x_i)$. Write
+$e_i = x_i \bmod 2$, and define the parity counts
+\[
+O_n=\#\{0\le i<n: e_i=1\},\qquad E_n=n-O_n .
+\]
+Since $H(x)\ge x+1$ for $x\ge 2$, the orbit increases strictly and never reaches the fixed points $0$ and $1$.
+Heuristically the $e_i$ behave like fair coin flips, so $O_n/n\to 1/2$. Nothing of the kind is proved for any
+single starting value.
+
+\paragraph{Which cryptids reduce to this.} These reductions come from the published rule systems: wiki.bbchallenge.org
+and Shawn Ligocki's posts ``BB(6) is Hard'' and ``BB(2,5) is Hard''.
+\begin{itemize}
+\item \textbf{Antihydra} \tm{1RB1RA\_0LC1LE\_1LD1LC\_1LA0LB\_1LF1RE\_---0RA} (BB(6)). Its counter starts at $0$, moves
+$+2$ on an even orbit value and $-1$ on an odd one, and the machine halts when the counter would drop below $0$.
+The orbit is $H$ from $x_0=8$. So the counter after $n$ steps is $2E_n-O_n = 2n-3O_n$, and
+\[
+\text{Antihydra runs forever} \iff O_n\le \tfrac{2}{3}n \text{ for every } n\ge 1 \quad(x_0=8).
+\]
+\item \textbf{Hydra} \tm{1RB3RB---3LA1RA\_2LA3RA4LB0LB0LA} (BB(2,5)). The roles of the parities are swapped:
+$+2$ on odd, $-1$ on even, orbit from $x_0=3$. So
+\[
+\text{Hydra runs forever} \iff O_n\ge \tfrac{1}{3}n \text{ for every } n\ge 1 \quad(x_0=3).
+\]
+\item \textbf{Hydra variant} \tm{1RB1RC\_1LC1LE\_1RA1RD\_0RF0RE\_1LA0LB\_---1RA} (BB(6)). It runs the same orbit from 3
+with the counter one higher, plus an escape rule. So it can halt only if Hydra halts (D.~Yuan, wiki).
+\end{itemize}
+Antihydra has been simulated to $2^{38}$ steps, by which point its counter is above $2^{37}$ (wiki). Hydra has
+been simulated to $2^{38}$.
+
+\section{The conjecture}
+
+\begin{conjecture}[Hydra Density Conjecture, $\mathrm{HD}(x_0,\delta,N_0)$]
+For all $n\ge N_0$,
+\[
+\delta\, n \;\le\; O_n \;\le\; (1-\delta)\, n .
+\]
+\end{conjecture}
+
+\begin{proposition}[what HD settles]
+Suppose the initial segment $n<N_0$ has been checked by simulation, which is the case for $N_0\le 2^{38}$.
+\begin{enumerate}
+\item The upper half of $\mathrm{HD}(8,\tfrac13,N_0)$, i.e.\ $O_n\le \frac23 n$ for $n\ge N_0$, proves that \textbf{Antihydra} never halts.
+\item The lower half of $\mathrm{HD}(3,\tfrac13,N_0)$, i.e.\ $O_n\ge \frac13 n$ for $n\ge N_0$, proves that \textbf{Hydra} never halts, and therefore neither does the \textbf{Hydra variant}.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Both halting conditions are statements about single prefixes. Prefixes shorter than $N_0$ are covered by the
+simulation, and the longer ones by the bound.
+\end{proof}
+
+\begin{remark}[effectivity is essential]
+A non-effective statement such as $\limsup O_n/n<\tfrac23$ only says that Antihydra halts, if at all, before some
+unknown $N_0$. That settles nothing. The theorem must give $N_0$ explicitly and small enough to be inside the
+simulated range. The margin is huge, though: any $N_0$ up to $2^{38}$ will do, and any $\delta>1/3$ leaves slack.
+\end{remark}
+
+\paragraph{The base-$4/3$ form.} Several cryptids run an affine map $x\mapsto(4x+j_r)/3$, where $r=x\bmod 3$ selects
+the constant, and move a counter by an amount depending on $r$. The same statement, with residue frequencies in
+place of parity frequencies, settles them.
+\begin{itemize}
+\item \tm{1RB1LD\_1RC1RE\_0LA1LB\_0LD1LC\_1RF0RA\_---0RC}: the counter moves $+1,+1,-1$ on residues $0,1,2$ and
+the machine halts only at counter $0$ with residue $1$. A bound ``residue-2 frequency $\le\frac12-\varepsilon$ on every
+prefix past an explicit $N_0$'' settles it. The heuristic value is $1/3$, and at $10^6$ steps the counter is
+$331{,}762$.
+\item \tm{1RB0LD\_1RC1RF\ldots}, and the same table started in another state, \tm{1RB0LB\_1LC0RE\ldots}: the
+counter moves $-1,+4,+6$ on residues $0,1,2$. It stays positive as long as the residue-0 count is below
+$\frac45 n$. So ``residue-0 frequency $\le\frac45-\varepsilon$ past an explicit $N_0$'' suffices, against a
+heuristic value of $1/3$.
+\item Outside BB(6), the same form covers Bigfoot (BB(3,3)) and the Bonus Cryptid (BB(2,5)).
+\end{itemize}
+\textbf{In total, one theorem schema settles 8 cryptids}: 5 in BB(6), 2 in BB(2,5) and 1 in BB(3,3).
+
+
+\clearpage
+\section{All BB(6) cryptids, by what would settle them}\label{sec:all}
+
+\small Rows are grouped by the statement that settles each machine, strongest statement first. The solved machine is shaded green.
+
+\smallskip
+\scriptsize
+\renewcommand{\arraystretch}{1.07}
+\setlength{\tabcolsep}{3.5pt}%
+\noindent
+\begin{tabularx}{\linewidth}{@{}r >{\raggedright\arraybackslash\ttfamily}p{2.47in} >{\raggedright\arraybackslash}p{0.80in} >{\raggedright\arraybackslash}p{1.12in} L@{}}
+\toprule
+\# & \normalfont Machine & Type & Next decision / frontier & Heuristic verdict $\to$ what the statement gives\\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{A.\ Sparse-index digit control} (strongest): the deciding digit is not ``safe'' at every reset.}\\
+11 & 1RB0RE\_1LC1LD\_0RA0LD\_1LB0LA\_1RF1RA\_---1LB & base 3/2, single bit & $\sim10^{22.17}$ iterations & halts ($\tfrac12$ per reset) $\to$ halting \\
+13 & 1RB0LC\_0LC0RF\_1RD1LC\_0RA1LE\_---0LD\_1LF1LA & near-3/2, single bit & $\sim2^{1481}\approx10^{446}$ & halts ($\tfrac12$ per reset) $\to$ halting \\
+14 & 1RB0LD\_1RC1RA\_1LD0RB\_1LE1LA\_1RF0RC\_---1RE & 3/2 halving counter & $\sim10^{39991}$ & halts ($\tfrac12$ per reset) $\to$ halting \\
+15 & 1RB1RA\_0RC1RC\_1LD0LF\_0LE1LE\_1RA0LB\_---0LC {\normalfont(16 machines)} & near-3/2, single bit & $\sim10^{24{,}684{,}623}$ & halts ($\tfrac12$ per reset) $\to$ halting, for all 16 \\
+16 & 1RB0RD\_0RC1RE\_1RD0LA\_1LE1LC\_1RF0LD\_---0RA {\normalfont(Lucy's Moonlight)} & base 8/3, residue mod 3 & $\sim10^{2901}$ & halts $\to$ halting (base-8/3 version) \\
+18 & 1RB0LC\_1LC0RD\_1LF1LA\_1LB1RE\_1RB1LE\_---0LE {\normalfont(3 machines)} & base 3/2, single bit & halt time $\ge10^{10^{120395}}$ & halts ($\tfrac14$ per tower level) $\to$ halting, for all 3 \\
+12 & 1RB1LE\_0LC0LB\_1RD1LC\_1RD1RA\_1RF0LA\_---1RE & base 3/2, single bit & $\sim10^{1137}$ & undetermined: $\tfrac25$ halt, $\tfrac35$ translated cycler $\to$ that a decision is reached, not which way \\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{B.\ Every finite residue pattern occurs} in a base-8/3 orbit.}\\
+17 & 1RB---\_0RC0RE\_1RD1RF\_1LE0LB\_1RC0LD\_1RC1RA {\normalfont(\#85; also start D:} 1RB0RE\_1LC0RA\_1LA1LD\_1LC1LF\_0LC0LB\_1LE---{\normalfont)} & base 8/3, pattern & one word of length $\approx108$; $\sim3^{80}$ tries & halts, at $\sim10^{10^{38}}$ steps $\to$ halting, once the word is aligned to a reset \\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{C.\ Effective one-sided frequency bound} (HD, rung L4) on one orbit.}\\
+1 & 1RB1RA\_0LC1LE\_1LD1LC\_1LA0LB\_1LF1RE\_---0RA {\normalfont(Antihydra)} & base 3/2 walk & simulated to $2^{38}$ & runs forever $\to$ non-halting: $O_n\le\frac23n$, orbit from 8 \\
+2 & 1RB1RC\_1LC1LE\_1RA1RD\_0RF0RE\_1LA0LB\_---1RA & base 3/2 walk (Hydra from 3) & halts only if Hydra does & runs forever $\to$ non-halting: $O_n\ge\frac13n$, orbit from 3 \\
+3 & 1RB1LD\_1RC1RE\_0LA1LB\_0LD1LC\_1RF0RA\_---0RC & base 4/3 walk & $10^6$ steps, counter 331,762 & runs forever $\to$ non-halting: residue-2 share $\le\frac12-\varepsilon$ \\
+4 & 1RB0LD\_1RC1RF\_1LA0RA\_0LA0LE\_1LD1LA\_0RB--- {\normalfont(same table started in another state:} 1RB0LB\_1LC0RE\_1LA1LD\_0LC---\_0RB0RF\_1RE1RB{\normalfont)} & base 4/3 walk & $10^5$ steps & runs forever $\to$ non-halting: residue-0 share $\le\frac45-\varepsilon$ \\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{D.\ Exact avoidance of a sparse target} (never land on $2^k$ or a variant).}\\
+6 & 1RB1LA\_1LC0RE\_1LF1LD\_0RB0LA\_1RC1RE\_---0LD {\normalfont(Space Needle)} & $v_2$-driven additive & $10^8$ terms, no $2^k$ & runs forever $\to$ non-halting: avoid $2^k$ \\
+7 & 1RB0RB\_1LC1RE\_1LF0LD\_1RA1LD\_1RC1RB\_---1LC & $v_2$-driven additive & $10^8$ iterations & runs forever $\to$ non-halting: avoid $2^{N+1}-2$ \\
+8 & 1RB1LA\_0LC0RC\_1LE1RD\_1RE1RC\_1LF0LA\_---1LE & $v_2$-driven additive & $10^7$ iterations & runs forever $\to$ non-halting: avoid $2^k,\,3\cdot2^k$; two danger families left \\
+9 & 1RB0RF\_1RC1RF\_1LD0LE\_---1LC\_1RA1LE\_1LC1RB & $v_2$-driven additive & no deep run published & runs forever $\to$ non-halting \\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{E.\ Fast digit extraction} (parity of the $N$-th iterate in time polylog$(N)$).}\\
+\multicolumn{2}{@{}l}{\normalfont rows 11, 12, 13, 14, 15, 16} & single bit & as in tier A & decides the \emph{next} decision only, about a 50\% shot per machine; row 18 is out of reach even then \\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{F.\ Brute computation} (weakest; existing methods, one big machine).}\\
+\rowcolor{solved}10 & 1RB1RE\_1LC1LD\_---1LA\_1LB1LE\_0RF0RA\_1LD1RF & base 3/2, single bit & was $1.148\times10^{14}$ iterations & halts ($\tfrac12$) $\to$ \textbf{SOLVED: HALTS.} $H^{114817814715809}(10)$ is odd (29 Nov 2026) \\
+\midrule
+\rowcolor{tierbg}\multicolumn{5}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{G.\ No known math problem.}}\\
+19 & 1RB1LD\_1RC0LE\_1LA1RE\_0LF1LA\_1RB0RB\_---0LB & chaotic shift-overflow counter & halt time $\ge10^{3\cdot10^{48}}$ & halts (disputed) $\to$ none; needs its own analysis \\
+\bottomrule
+\end{tabularx}
+
+
+\normalsize\setlength{\tabcolsep}{6pt}
+\bigskip\noindent \textbf{How the table is built.} Every listed BB(6) cryptid: the 18 entries on the wiki's Cryptids page plus \tm{1RB0RF\_1RC1RF\ldots} from the BB(6) page. Equivalent machines are folded into one row. Rows are grouped by the statement that would settle each machine, ordered from the strongest statement required to the weakest. The ordering is by logical strength where an implication exists (effective normality $\Rightarrow$ every pattern occurs; effective normality $\Rightarrow$ the one-sided frequency bound HD) and by how much control of the digits the statement needs otherwise. Exact avoidance (tier D) is a different kind of statement, not comparable to tiers B--C, and is placed by difficulty. The solved machine is shaded green. ``Next decision'' is how far the orbit must run before the machine can next halt.
+
+\textbf{Count.} 19 listed entries (37 machines with equivalents): 1 solved; 7 in tier A; 1 in tier B; 5 in tier C, in 4 rows, because two of the listed entries are one table started in
+different states (plus Hydra, Bigfoot and the Bonus Cryptid outside BB(6)); 4 in tier D; 1 in tier G. Tier E overlaps tier A. Of the potential
+cryptids (not yet listed), BMO8 and suspect\_35 are tier F, by computation, if they halt.
+
+
+\section{Two elementary facts}
+
+\begin{lemma}[runs are 2-adic valuations]
+For $x\ge 2$: if $x$ is odd then $H(x)-1=\tfrac32(x-1)$, and if $x$ is even then $H(x)=\tfrac32 x$. Consequently:
+\begin{itemize}
+\item a maximal run of odd values starting at $x$ has length exactly $v_2(x-1)$, and it ends at $3^k m+1$, where $x-1=2^k m$ with $m$ odd;
+\item a maximal run of even values starting at $x$ has length exactly $v_2(x)$, and it ends at $3^j u$, where $x=2^j u$ with $u$ odd.
+\end{itemize}
+\end{lemma}
+\begin{proof}
+For odd $x$, $H(x)=(3x-1)/2$, so $H(x)-1=3(x-1)/2$. Iterating, $x_t-1=(3/2)^t(x-1)$ while the values stay odd, and
+$x_t$ is odd iff $2\mid x_t-1$ iff $2^{t+1}\mid x-1$. The even case is the same with $x$ in place of $x-1$.
+\end{proof}
+
+So the run-length sequence alternates $v_2(3^k m+1)$ and $v_2(3^j u-1)$, a Syracuse-type valuation sequence, and the
+conjecture asks that these valuations balance on average.
+
+\begin{proposition}[the only unconditional bound we know]
+For every $x_0\ge2$ there is a constant $C$ with $E_n,\ O_n\ \ge\ \dfrac{\log n}{\log(1+\log_2 \frac32)}-C$.
+\end{proposition}
+\begin{proof}
+By the lemma, a run starting at index $m$ has length at most $\log_2 x_m\le m\log_2\tfrac32+\log_2 x_0+1$. So if
+indices $m<m'$ are consecutive starts of runs of the same parity, then $m'\le (1+\log_2\frac32)\,m+C_0$. Iterating
+this gives at least logarithmically many runs of each parity up to $n$.
+\end{proof}
+
+\begin{lemma}[two-place identity]
+Let $c=\lim_{n\to\infty}(2/3)^n x_n$. The limit exists because $|x_{n+1}-\tfrac32x_n|\le\tfrac12$. Then
+\[
+x_0=\sum_{i\ge0}\frac{e_i\,2^i}{3^{i+1}}\ \text{ in }\mathbb{Z}_2,
+\qquad
+x_0-c=\sum_{i\ge0}\frac{e_i\,2^i}{3^{i+1}}\ \text{ in }\mathbb{R},
+\]
+and $0\le x_n-c\,(3/2)^n<1$, so $x_n=\lceil c(3/2)^n\rceil$ whenever $c(3/2)^n\notin\mathbb Z$.
+\end{lemma}
+\begin{proof}
+From $x_i=(2x_{i+1}+e_i)/3$ we get the exact identity
+$x_0=\sum_{i<n}e_i2^i/3^{i+1}+(2/3)^nx_n$ in $\mathbb{Q}$. As $n\to\infty$, the term $(2/3)^nx_n$ tends to $0$
+2-adically (it has the factor $2^n$) and to $c$ in $\mathbb R$. For the last claim, multiply the tail of the real
+series by $(3/2)^n$. This gives $x_n-c(3/2)^n=\sum_{j\ge0}e_{n+j}2^j/3^{j+1}\in[0,1)$.
+\end{proof}
+For $x_0=10$, $c=9.50831550984170660144\ldots$; for $x_0=8$, $c=7.86417726\ldots$. Both identities were checked
+numerically to $2^{-100}$ and to double precision. The parity word is therefore the base-$3/2$ expansion of the integer
+$x_0$, read at two places at once.
+
+\begin{remark}[why integrality is the whole problem]
+The map from $x_0\bmod 2^n$ to $(e_0,\dots,e_{n-1})$ is a bijection. So for a Haar-random 2-adic start the parities are
+i.i.d.\ fair bits, and HD holds almost surely; but it fails, for any fixed $N_0$, on a set of positive measure. A
+proof must therefore use that $x_0$ is a (small) positive integer, i.e.\ that the same word sums to an integer in
+$\mathbb{Z}_2$ and to $x_0-c$ in $\mathbb{R}$.
+\end{remark}
+
+\section{The ladder}
+
+The table lists rungs from weakest to strongest, for the orbits from $8$ (Antihydra) and $3$ (Hydra). ``Relevant
+parity'' means even values for Antihydra and odd values for Hydra.
+
+\medskip
+\noindent
+\begin{tabularx}{\textwidth}{@{}l L L L@{}}
+\toprule
+Rung & Statement & What it proves about cryptids & Status / value as a stepping stone\\
+\midrule
+L0 & $E_n,O_n\ge c\log n$ & Nothing. & Known (Prop.\ above). The baseline. \\[3pt]
+L1 & $E_n,O_n\ge n^{\alpha}$ for some $\alpha>0$ & Nothing about halting. & Open. The first non-trivial frequency
+result for any single rational-base orbit, analogous to Bailey--Borwein--Crandall--Pomerance's $N^{1/D}$ bound for
+algebraic numbers. A real paper, and the realistic first target.\\[3pt]
+L2 & $\liminf E_n/n>0$ and $\liminf O_n/n>0$ & Nothing about halting: the walks need density $\ge 1/3$, not just $>0$. &
+Open. The first positive-density statement for any specific orbit. Comparable to ``$\sqrt2$ has positive density of
+1s in binary'', which is also open. A major result.\\[3pt]
+L3 & L2 with explicit $\delta$ and $N_0$ & Nothing yet if $\delta<1/3$. & Open. Turns L2 into something checkable, and is
+where effectivity techniques have to enter.\\[3pt]
+L4 & Relevant-parity density $\ge 1/3$ for $n\ge N_0$, with $N_0\le 2^{38}$ & \textbf{Antihydra, Hydra variant (BB(6)); Hydra (BB(2,5)).} & Open. Mahler-3/2-level. \\[3pt]
+L4$'$ & Base-$4/3$ analogue (Section 2) & \textbf{\tm{1RB1LD\_1RC1RE\ldots}, \tm{1RB0LD\_1RC1RF\ldots} and its twin (BB(6)); Bigfoot; Bonus Cryptid.} & Open. Same
+difficulty class as L4.\\[3pt]
+L5 & Full equidistribution mod $2^k$ (AEV Conj.~1.6), \emph{non-effective} & Settles none of them on its own (see the effectivity remark); with explicit rates it implies L4 and L4$'$. & Open. Named conjecture
+(Andrieu--Eliahou--Vivion, Math.\ Comp.\ 2026), equivalent to normality of minimal words; it implies Mahler's
+Z-number conjecture and Dubickas's 4/3 problem.\\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\paragraph{Why even L1 resists.} A long odd run at index $n$ means $x_n\equiv1 \pmod{2^k}$. That is a block of digits
+$0\cdots01$ inside the binary expansion of $c\cdot3^n$. For $c=1$, results on the binary digits of $3^n$
+(Senge--Straus, Stewart) come from linear forms in logarithms and give bounds of order $\log n/\log\log n$. Those
+methods need a closed form, and $c$ has none: it is not algebraic of low degree and satisfies no integer relation
+with standard constants that we could find. A proof of L1 most likely has to exploit the two-place identity, which
+nobody has yet turned into a frequency bound.
+
+\section{Other stepping stones for BB(6) cryptids}
+
+HD covers the random-walk cryptids (tier C of Section~\ref{sec:all}). The remaining BB(6) cryptids need different statements.
+
+\medskip
+\noindent
+\begin{tabularx}{\textwidth}{@{}L L L@{}}
+\toprule
+Statement & BB(6) cryptids it settles & Notes\\
+\midrule
+Fast digit extraction: the parity of $H^N(x_0)$ in time polylog$(N)$ & \tm{1RB0RE\_1LC1LD\ldots} (next decision at
+$10^{22.17}$ steps) by computation; the other ``single-bit'' tetrational machines reset by reset & No method known;
+Knuth (2022) asks the base $-3/2$ analogue. Our hydra point (\tm{1RB1RE\_1LC1LD\ldots}, settled HALTS 29 Nov 2026)
+was the one case within brute-force reach.\\[3pt]
+Sparse-index digit control: the decisive parity at the reset indices is not the ``safe'' value forever & Proves
+halting for the six tetrational single-bit machines without computing & Harder than HD: control along a super-sparse
+index set.\\[3pt]
+Disjunctiveness of a base-$8/3$ residue word & \#85 \tm{1RB---\_0RC0RE\ldots} (needs one specific word of length
+$\approx108$) & Normality-type; the halting words are proved in Lean (int-y1). One must still check that a halting word
+can be aligned to a reset.\\[3pt]
+Exact avoidance of $2^k$ by an additive 2-adic orbit & Space Needle and its three relatives & A different problem
+from HD. Elementary partial results are available: $f(b)=2^k$ with $b=2^v m$ iff $m(2^{v+1}+3)=2^{k+1}-2v+3$, which
+has no solution for $v=1$ (since $2^{k+1}\not\equiv -1 \pmod 7$) or $v=4$ (look mod 5). The best ``crackable now'' sibling.\\
+\bottomrule
+\end{tabularx}
+
+\section{Assessment}
+
+\begin{itemize}
+\item \textbf{L4 / L4$'$:} at least as hard as Mahler's 3/2 problem (open since 1968). Proving it would be a landmark
+result in number theory.
+\item \textbf{L1:} the realistic research target. It is small and precise, would be new, and fits an
+AI-in-the-loop workflow: a mathematician directs, models propose lemmas, numerics filter them, and Lean checks the
+survivors.
+\item \textbf{First step:} confirm that L0/L1 are not already in print for orbits of $\lfloor 3n/2\rfloor$ or
+$\lceil 3n/2\rceil$ (the Josephus/$K(3)$ literature, OEIS A381677, Dubickas, Stephan 2026, AEV).
+\end{itemize}
+
+{\footnotesize\paragraph{Sources.} wiki.bbchallenge.org (Antihydra, Hydra, Hydra function, Cryptids, individual machine pages,
+retrieved 30 Nov 2026); S.~Ligocki, ``BB(6) is Hard (Antihydra)'' (2024); Andrieu--Eliahou--Vivion, arXiv:2510.11723;
+Akiyama--Frougny--Sakarovitch, Israel J.\ Math.\ 168 (2008); Flatto--Lagarias--Pollington, Acta Arith.\ 70 (1995);
+Bailey--Borwein--Crandall--Pomerance, J.\ Th\'eor.\ Nombres Bordeaux 16 (2004); Dubickas--Mossinghoff (2009);
+Stephan (2026, arXiv:2609.19007); Knuth, ``Ambidextrous numbers'' (2022). Machine rules and frontiers are from each machine's wiki page.\par}
+\end{document}
